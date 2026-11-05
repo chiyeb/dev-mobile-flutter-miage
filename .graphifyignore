@@ -1,0 +1,8 @@
+/sujet-tp/
+/.agents/
+/.claude/
+/skills-lock.json
+/firebase.json
+/lib/firebase_options.dart
+**/google-services.json
+**/GoogleService-Info.plist

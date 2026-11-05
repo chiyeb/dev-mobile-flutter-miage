@@ -1,0 +1,7 @@
+# Install the native Codex plugins first; see README.md.
+# Project configuration is loaded only for trusted projects.
+[plugins."ponytail@ponytail"]
+enabled = true
+
+[plugins."ecc@ecc"]
+enabled = true

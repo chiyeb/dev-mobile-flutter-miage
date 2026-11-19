@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 
 import 'package:dev_mobile_flutter_miage/activity_repository.dart';
 import 'package:dev_mobile_flutter_miage/cart_repository.dart';
+import 'package:dev_mobile_flutter_miage/theme/app_theme.dart';
 import 'package:dev_mobile_flutter_miage/widgets/activity_image.dart';
 
 class ActivityDetailPage extends StatefulWidget {
@@ -43,9 +44,7 @@ class _ActivityDetailPageState extends State<ActivityDetailPage> {
       ScaffoldMessenger.of(context)
         ..hideCurrentSnackBar()
         ..showSnackBar(
-          const SnackBar(
-            content: Text('Activité ajoutée au panier'),
-          ),
+          const SnackBar(content: Text('Activité ajoutée au panier')),
         );
     } catch (error) {
       debugPrint('Error adding activity to cart: $error');
@@ -75,146 +74,176 @@ class _ActivityDetailPageState extends State<ActivityDetailPage> {
     final colorScheme = theme.colorScheme;
 
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: colorScheme.inversePrimary,
-        title: Text(activity.title),
-        centerTitle: true,
-      ),
+      appBar: AppBar(title: const Text("Détail de l'activité")),
       body: SafeArea(
         child: SingleChildScrollView(
-          padding: const EdgeInsets.fromLTRB(16, 16, 16, 72),
+          padding: const EdgeInsets.all(AppSpacing.md),
           child: Center(
             child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 600),
+              constraints: const BoxConstraints(maxWidth: kContentMaxWidth),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   ClipRRect(
-                    borderRadius: BorderRadius.circular(12),
-                    child: SizedBox(
-                      height: 196,
+                    borderRadius: BorderRadius.circular(AppRadius.md),
+                    child: AspectRatio(
+                      aspectRatio: 16 / 10,
                       child: ActivityImage(imageUrl: activity.imageUrl),
                     ),
                   ),
-                  const SizedBox(height: 12),
-                  Text(
-                    activity.title,
-                    style: theme.textTheme.headlineSmall?.copyWith(
-                      fontWeight: FontWeight.bold,
+                  const SizedBox(height: AppSpacing.md),
+                  Align(
+                    alignment: Alignment.centerLeft,
+                    child: Chip(
+                      key: const Key('detail_category'),
+                      avatar: Icon(
+                        Icons.category_outlined,
+                        size: 18,
+                        color: colorScheme.onPrimaryContainer,
+                      ),
+                      label: Text(
+                        activity.category.isNotEmpty
+                            ? activity.category
+                            : 'Non précisée',
+                      ),
                     ),
                   ),
-                  const SizedBox(height: 8),
-                  Wrap(
-                    spacing: 8,
-                    runSpacing: 8,
-                    crossAxisAlignment: WrapCrossAlignment.center,
-                    children: [
-                      Text(
-                        'Catégorie',
-                        style: theme.textTheme.labelLarge?.copyWith(
-                          color: colorScheme.onSurfaceVariant,
-                        ),
-                      ),
-                      Chip(
-                        key: const Key('detail_category'),
-                        avatar: Icon(
-                          Icons.category_outlined,
-                          size: 18,
-                          color: colorScheme.primary,
-                        ),
-                        label: Text(
-                          activity.category.isNotEmpty
-                              ? activity.category
-                              : 'Non précisée',
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  Row(
-                    children: [
-                      Icon(
-                        Icons.place_outlined,
-                        size: 20,
-                        color: colorScheme.onSurfaceVariant,
-                      ),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Text(
-                          activity.location,
-                          key: const Key('detail_location'),
-                          style: theme.textTheme.bodyLarge,
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 8),
-                  Row(
-                    children: [
-                      Icon(
-                        Icons.group_outlined,
-                        size: 20,
-                        color: colorScheme.onSurfaceVariant,
-                      ),
-                      const SizedBox(width: 8),
-                      Expanded(
-                        child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
-                          children: [
-                            Text(
-                              'Nombre maximum de personnes',
-                              style: theme.textTheme.bodySmall?.copyWith(
-                                color: colorScheme.onSurfaceVariant,
-                              ),
-                            ),
-                            Text(
-                              '${activity.maxPeople} personnes',
-                              key: const Key('detail_max_people'),
-                              style: theme.textTheme.bodyLarge,
-                            ),
-                          ],
-                        ),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: 12),
+                  const SizedBox(height: AppSpacing.sm),
+                  Text(activity.title, style: theme.textTheme.headlineSmall),
+                  const SizedBox(height: AppSpacing.sm),
                   Text(
                     activity.formattedPrice,
                     key: const Key('detail_price'),
-                    style: theme.textTheme.headlineSmall?.copyWith(
-                      color: colorScheme.primary,
-                      fontWeight: FontWeight.bold,
+                    style: theme.textTheme.headlineMedium?.copyWith(
+                      color: colorScheme.tertiary,
+                      fontWeight: FontWeight.w800,
                     ),
                   ),
-                  const SizedBox(height: 16),
-                  Row(
-                    children: [
-                      OutlinedButton(
-                        key: const Key('detail_back_button'),
-                        onPressed: () => Navigator.of(context).pop(),
-                        style: OutlinedButton.styleFrom(
-                          minimumSize: const Size(0, 48),
-                        ),
-                        child: const Text('Retour'),
-                      ),
-                      const SizedBox(width: 12),
-                      Expanded(
-                        child: FilledButton.icon(
-                          key: const Key('detail_add_to_cart_button'),
-                          onPressed: _isAdding ? null : _onAddToCart,
-                          style: FilledButton.styleFrom(
-                            minimumSize: const Size(0, 48),
-                          ),
-                          icon: const Icon(Icons.add_shopping_cart),
-                          label: const Text('Ajouter au panier'),
-                        ),
-                      ),
-                    ],
+                  const SizedBox(height: AppSpacing.lg),
+                  _InfoTile(
+                    icon: Icons.place_outlined,
+                    label: 'Lieu',
+                    value: activity.location,
+                    valueKey: const Key('detail_location'),
+                  ),
+                  const SizedBox(height: AppSpacing.sm),
+                  _InfoTile(
+                    icon: Icons.group_outlined,
+                    label: 'Nombre maximum de personnes',
+                    value: '${activity.maxPeople} personnes',
+                    valueKey: const Key('detail_max_people'),
                   ),
                 ],
               ),
             ),
           ),
+        ),
+      ),
+      bottomNavigationBar: DecoratedBox(
+        decoration: BoxDecoration(
+          color: colorScheme.surfaceContainerLowest,
+          border: Border(top: BorderSide(color: colorScheme.outlineVariant)),
+        ),
+        child: SafeArea(
+          child: Center(
+            heightFactor: 1,
+            child: ConstrainedBox(
+              constraints: const BoxConstraints(maxWidth: kContentMaxWidth),
+              child: Padding(
+                padding: const EdgeInsets.all(AppSpacing.md),
+                child: Row(
+                  children: [
+                    OutlinedButton(
+                      key: const Key('detail_back_button'),
+                      onPressed: () => Navigator.of(context).pop(),
+                      child: const Text('Retour'),
+                    ),
+                    const SizedBox(width: AppSpacing.md),
+                    Expanded(
+                      child: FilledButton.icon(
+                        key: const Key('detail_add_to_cart_button'),
+                        onPressed: _isAdding ? null : _onAddToCart,
+                        icon: _isAdding
+                            ? const SizedBox(
+                                width: 18,
+                                height: 18,
+                                child: CircularProgressIndicator(
+                                  strokeWidth: 2.5,
+                                ),
+                              )
+                            : const Icon(Icons.add_shopping_cart),
+                        label: const Text(
+                          'Ajouter au panier',
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _InfoTile extends StatelessWidget {
+  const _InfoTile({
+    required this.icon,
+    required this.label,
+    required this.value,
+    required this.valueKey,
+  });
+
+  final IconData icon;
+  final String label;
+  final String value;
+  final Key valueKey;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final colorScheme = theme.colorScheme;
+
+    return Card(
+      child: Padding(
+        padding: const EdgeInsets.all(AppSpacing.md),
+        child: Row(
+          children: [
+            Container(
+              width: 40,
+              height: 40,
+              decoration: BoxDecoration(
+                color: colorScheme.primaryContainer,
+                borderRadius: BorderRadius.circular(AppRadius.sm),
+              ),
+              child: Icon(icon, color: colorScheme.onPrimaryContainer),
+            ),
+            const SizedBox(width: AppSpacing.md),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    label,
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: colorScheme.onSurfaceVariant,
+                    ),
+                  ),
+                  Text(
+                    value,
+                    key: valueKey,
+                    style: theme.textTheme.bodyLarge?.copyWith(
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
         ),
       ),
     );

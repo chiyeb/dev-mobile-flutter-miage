@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:dev_mobile_flutter_miage/activity_repository.dart';
 import 'package:dev_mobile_flutter_miage/image_classifier.dart';
 import 'package:dev_mobile_flutter_miage/image_picker_service.dart';
+import 'package:dev_mobile_flutter_miage/theme/app_theme.dart';
 
 class AddActivityPage extends StatefulWidget {
   const AddActivityPage({
@@ -73,10 +74,7 @@ class _AddActivityPageState extends State<AddActivityPage> {
 
     String dataUri;
     try {
-      dataUri = encodeImageToDataUri(
-        picked.bytes,
-        mimeType: picked.mimeType,
-      );
+      dataUri = encodeImageToDataUri(picked.bytes, mimeType: picked.mimeType);
     } on FormatException catch (error) {
       debugPrint('Error encoding image: $error');
       if (mounted) {
@@ -195,13 +193,13 @@ class _AddActivityPageState extends State<AddActivityPage> {
   Widget _buildImagePreview(ColorScheme colorScheme, ThemeData theme) {
     final selected = _selectedImage;
     return ClipRRect(
-      borderRadius: BorderRadius.circular(12),
+      borderRadius: BorderRadius.circular(AppRadius.md),
       child: Container(
-        height: 180,
+        height: 200,
         decoration: BoxDecoration(
-          color: colorScheme.surfaceContainerHighest.withValues(alpha: 0.45),
+          color: colorScheme.primaryContainer.withValues(alpha: 0.35),
           border: Border.all(color: colorScheme.outlineVariant),
-          borderRadius: BorderRadius.circular(12),
+          borderRadius: BorderRadius.circular(AppRadius.md),
         ),
         child: selected == null
             ? Column(
@@ -210,7 +208,7 @@ class _AddActivityPageState extends State<AddActivityPage> {
                   Icon(
                     Icons.add_photo_alternate_outlined,
                     size: 44,
-                    color: colorScheme.onSurfaceVariant,
+                    color: colorScheme.primary,
                   ),
                   const SizedBox(height: 8),
                   Text(
@@ -225,7 +223,7 @@ class _AddActivityPageState extends State<AddActivityPage> {
                 selected.bytes,
                 fit: BoxFit.cover,
                 width: double.infinity,
-                height: 180,
+                height: 200,
                 errorBuilder: (context, error, stackTrace) => Center(
                   child: Icon(
                     Icons.broken_image_outlined,
@@ -244,30 +242,23 @@ class _AddActivityPageState extends State<AddActivityPage> {
     final colorScheme = theme.colorScheme;
 
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: colorScheme.inversePrimary,
-        title: const Text('Ajouter une activité'),
-        centerTitle: true,
-      ),
+      appBar: AppBar(title: const Text('Ajouter une activité')),
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
-            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+            padding: const EdgeInsets.all(AppSpacing.lg),
             child: ConstrainedBox(
-              constraints: const BoxConstraints(maxWidth: 500),
+              constraints: const BoxConstraints(maxWidth: kContentMaxWidth),
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   _buildImagePreview(colorScheme, theme),
                   const SizedBox(height: 12),
-                  SizedBox(
-                    height: 48,
-                    child: OutlinedButton.icon(
-                      key: const Key('add_activity_pick_image_button'),
-                      onPressed: _isSubmitting ? null : _onPickImagePressed,
-                      icon: const Icon(Icons.photo_library_outlined),
-                      label: const Text('Choisir une image'),
-                    ),
+                  OutlinedButton.icon(
+                    key: const Key('add_activity_pick_image_button'),
+                    onPressed: _isSubmitting ? null : _onPickImagePressed,
+                    icon: const Icon(Icons.photo_library_outlined),
+                    label: const Text('Choisir une image'),
                   ),
                   if (_isClassifying) ...[
                     const SizedBox(height: 10),
@@ -285,10 +276,7 @@ class _AddActivityPageState extends State<AddActivityPage> {
                     key: const Key('add_activity_title_field'),
                     controller: _titleController,
                     textInputAction: TextInputAction.next,
-                    decoration: const InputDecoration(
-                      labelText: 'Titre',
-                      border: OutlineInputBorder(),
-                    ),
+                    decoration: const InputDecoration(labelText: 'Titre'),
                   ),
                   const SizedBox(height: 16),
                   TextField(
@@ -300,7 +288,6 @@ class _AddActivityPageState extends State<AddActivityPage> {
                       labelText: 'Catégorie',
                       hintText:
                           "Définie automatiquement lors de l'envoi de l'image",
-                      border: const OutlineInputBorder(),
                       filled: true,
                       fillColor: colorScheme.surfaceContainerHighest.withValues(
                         alpha: 0.4,
@@ -312,10 +299,7 @@ class _AddActivityPageState extends State<AddActivityPage> {
                     key: const Key('add_activity_location_field'),
                     controller: _locationController,
                     textInputAction: TextInputAction.next,
-                    decoration: const InputDecoration(
-                      labelText: 'Lieu',
-                      border: OutlineInputBorder(),
-                    ),
+                    decoration: const InputDecoration(labelText: 'Lieu'),
                   ),
                   const SizedBox(height: 16),
                   TextField(
@@ -326,7 +310,6 @@ class _AddActivityPageState extends State<AddActivityPage> {
                     textInputAction: TextInputAction.next,
                     decoration: const InputDecoration(
                       labelText: 'Nombre maximum de personnes',
-                      border: OutlineInputBorder(),
                     ),
                   ),
                   const SizedBox(height: 16),
@@ -339,19 +322,21 @@ class _AddActivityPageState extends State<AddActivityPage> {
                     decoration: const InputDecoration(
                       labelText: 'Prix',
                       suffixText: '€',
-                      border: OutlineInputBorder(),
                     ),
                   ),
                   const SizedBox(height: 24),
-                  SizedBox(
-                    height: 48,
-                    child: ElevatedButton(
-                      key: const Key('add_activity_submit_button'),
-                      onPressed: (_isSubmitting || _isClassifying)
-                          ? null
-                          : _onSubmitPressed,
-                      child: const Text('Valider'),
-                    ),
+                  ElevatedButton(
+                    key: const Key('add_activity_submit_button'),
+                    onPressed: (_isSubmitting || _isClassifying)
+                        ? null
+                        : _onSubmitPressed,
+                    child: _isSubmitting
+                        ? const SizedBox(
+                            width: 22,
+                            height: 22,
+                            child: CircularProgressIndicator(strokeWidth: 2.5),
+                          )
+                        : const Text('Valider'),
                   ),
                 ],
               ),

@@ -1,7 +1,9 @@
 import 'package:flutter/material.dart';
 
 import 'package:dev_mobile_flutter_miage/cart_repository.dart';
+import 'package:dev_mobile_flutter_miage/theme/app_theme.dart';
 import 'package:dev_mobile_flutter_miage/widgets/activity_image.dart';
+import 'package:dev_mobile_flutter_miage/widgets/state_message.dart';
 
 class CartPage extends StatefulWidget {
   const CartPage({
@@ -96,36 +98,25 @@ class _CartPageState extends State<CartPage> {
     }
 
     if (_hasError) {
-      return Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Text(
-            'Impossible de charger le panier.',
-            textAlign: TextAlign.center,
-            style: theme.textTheme.bodyLarge,
-          ),
-        ),
+      return const StateMessage(
+        icon: Icons.cloud_off_outlined,
+        message: 'Impossible de charger le panier.',
+        isError: true,
       );
     }
 
     if (_items.isEmpty) {
-      return Center(
-        child: Padding(
-          padding: const EdgeInsets.all(24),
-          child: Text(
-            'Votre panier est vide.',
-            textAlign: TextAlign.center,
-            style: theme.textTheme.bodyLarge,
-          ),
-        ),
+      return const StateMessage(
+        icon: Icons.shopping_cart_outlined,
+        message: 'Votre panier est vide.',
       );
     }
 
     return ListView.separated(
       key: const Key('cart_list'),
-      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+      padding: const EdgeInsets.all(AppSpacing.md),
       itemCount: _items.length,
-      separatorBuilder: (_, _) => const SizedBox(height: 12),
+      separatorBuilder: (_, _) => const SizedBox(height: AppSpacing.md),
       itemBuilder: (context, index) {
         final item = _items[index];
         final isRemoving = _removingIds.contains(item.id);
@@ -147,36 +138,43 @@ class _CartPageState extends State<CartPage> {
       CartRepository.calculateTotal(_items),
     );
 
-    return Column(
-      children: [
-        Expanded(child: _buildContent(theme)),
-        const Divider(height: 1),
-        Container(
-          key: const Key('cart_total_section'),
-          width: double.infinity,
-          color: colorScheme.surfaceContainerLow,
-          padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 16),
-          child: Row(
-            mainAxisAlignment: MainAxisAlignment.spaceBetween,
-            children: [
-              Text(
-                'Total général',
-                style: theme.textTheme.titleMedium?.copyWith(
-                  fontWeight: FontWeight.w600,
+    return Center(
+      child: ConstrainedBox(
+        constraints: const BoxConstraints(maxWidth: kContentMaxWidth),
+        child: Column(
+          children: [
+            Expanded(child: _buildContent(theme)),
+            Container(
+              key: const Key('cart_total_section'),
+              width: double.infinity,
+              decoration: BoxDecoration(
+                color: colorScheme.surfaceContainerLowest,
+                border: Border(
+                  top: BorderSide(color: colorScheme.outlineVariant),
                 ),
               ),
-              Text(
-                totalFormatted,
-                key: const Key('cart_total'),
-                style: theme.textTheme.titleLarge?.copyWith(
-                  color: colorScheme.primary,
-                  fontWeight: FontWeight.bold,
-                ),
+              padding: const EdgeInsets.symmetric(
+                horizontal: AppSpacing.lg,
+                vertical: AppSpacing.md,
               ),
-            ],
-          ),
+              child: Row(
+                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                children: [
+                  Text('Total général', style: theme.textTheme.titleMedium),
+                  Text(
+                    totalFormatted,
+                    key: const Key('cart_total'),
+                    style: theme.textTheme.headlineSmall?.copyWith(
+                      color: colorScheme.tertiary,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
         ),
-      ],
+      ),
     );
   }
 }
@@ -199,22 +197,20 @@ class _CartItemCard extends StatelessWidget {
     final colorScheme = theme.colorScheme;
 
     return Card(
-      clipBehavior: Clip.antiAlias,
-      elevation: 1,
       child: Padding(
-        padding: const EdgeInsets.all(12),
+        padding: const EdgeInsets.all(AppSpacing.sm),
         child: Row(
           crossAxisAlignment: CrossAxisAlignment.center,
           children: [
             ClipRRect(
-              borderRadius: BorderRadius.circular(8),
+              borderRadius: BorderRadius.circular(AppRadius.sm),
               child: SizedBox(
-                width: 80,
-                height: 80,
+                width: 84,
+                height: 84,
                 child: ActivityImage(imageUrl: item.imageUrl),
               ),
             ),
-            const SizedBox(width: 14),
+            const SizedBox(width: AppSpacing.md),
             Expanded(
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
@@ -222,13 +218,11 @@ class _CartItemCard extends StatelessWidget {
                 children: [
                   Text(
                     item.title,
-                    style: theme.textTheme.titleMedium?.copyWith(
-                      fontWeight: FontWeight.w600,
-                    ),
+                    style: theme.textTheme.titleMedium,
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                   ),
-                  const SizedBox(height: 6),
+                  const SizedBox(height: AppSpacing.xs),
                   Row(
                     children: [
                       Icon(
@@ -236,7 +230,7 @@ class _CartItemCard extends StatelessWidget {
                         size: 16,
                         color: colorScheme.onSurfaceVariant,
                       ),
-                      const SizedBox(width: 4),
+                      const SizedBox(width: AppSpacing.xs),
                       Expanded(
                         child: Text(
                           item.location,
@@ -249,12 +243,12 @@ class _CartItemCard extends StatelessWidget {
                       ),
                     ],
                   ),
-                  const SizedBox(height: 8),
+                  const SizedBox(height: AppSpacing.sm),
                   Text(
                     item.formattedPrice,
                     style: theme.textTheme.titleSmall?.copyWith(
                       color: colorScheme.primary,
-                      fontWeight: FontWeight.bold,
+                      fontWeight: FontWeight.w800,
                     ),
                   ),
                 ],

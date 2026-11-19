@@ -10,6 +10,13 @@ Une section par fonctionnalité ou changement, ajouté ou proposé.
 - **Hors périmètre** :
 -->
 
+## Refonte UI/UX globale — 2026-11-19 — statut: livré
+
+- **Besoin** : moderniser l’interface de toute l’application (login, liste, détail, panier, profil, ajout d’activité) avec une identité visuelle cohérente, sans changer le comportement des [[US-01-Interface-de-login|US#1]] à [[US-06-Ajouter-une-activite|US#6]].
+- **Règles métier** : thème Material 3 centralisé (`lib/theme/app_theme.dart`) avec jetons de couleur, d’espacement et de rayon ; palette indigo (marque) + orange foncé (action de réservation, contraste ≥ 4,5:1) ; thème clair et sombre suivant le système ; contenu centré et limité à 640 px sur grand écran ; états vide et erreur via un widget partagé (`StateMessage`) ; login avec message d’erreur visible, bascule d’affichage du mot de passe et indicateur de chargement ; liste avec accueil, cartes compactes et prix en pastille ; détail avec image, catégorie, infos en cartes et barre d’actions fixe ; panier avec total mis en avant ; formulaires sur champs arrondis à libellé toujours flottant.
+- **Critères d’acceptation** : clés (`Key`), libellés, icônes de navigation et types de widgets utilisés par les tests inchangés ; 51 tests verts ; aucun débordement visuel vérifié dans Chrome à 375 px (login, erreur, liste, détail, panier, profil, ajout) et 1280 px (détail).
+- **Hors périmètre** : nouvelles fonctionnalités, nouvelles dépendances (polices personnalisées), animations, refonte de la navigation, vérification iOS/Android natifs.
+
 ## Ajout d’une activité ([[US-06-Ajouter-une-activite|US#6]]) — 2026-11-19 — statut: livré
 
 - **Besoin** : permettre à l’utilisateur connecté d’ajouter une nouvelle activité depuis son profil, avec classification automatique de la catégorie à partir de l’image sélectionnée.

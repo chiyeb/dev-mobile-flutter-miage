@@ -1,17 +1,17 @@
 # Graph Report - dev-mobile  (2026-11-19)
 
 ## Corpus Check
-- 71 files · ~30,937 words
+- 73 files · ~32,007 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 53 file(s) not represented in the graph (top: (none) 8, .xcconfig 8, .xml 7)
 
 ## Summary
-- 706 nodes · 959 edges · 59 communities (44 shown, 15 thin omitted)
+- 743 nodes · 1006 edges · 58 communities (44 shown, 14 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 14 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `35b838b1`
+- Built from commit: `7fc70ff6`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -23,7 +23,7 @@
 - AppDelegate
 - widget_test.dart
 - main.dart
-- US-02-Liste-des-activites.md
+- Index.md
 - manifest.json
 - Cahier des charges
 - Agent Instructions — Flutter MIAGE — Claude Code & Codex
@@ -32,14 +32,14 @@
 - Claude Code
 - LaunchImage.imageset/README.md
 - RTK.md
-- Index.md
+- Accueil.md
 - Lancer l’application sur macOS
 - User Stories
 - [MVP] Le panier
 - [MVP] Profil utilisateur
 - State
 - StatelessWidget
-- _onActivityTapped
+- app_theme.dart
 - profile_page.dart
 - add_activity_page.dart
 - image_classifier.dart
@@ -65,15 +65,14 @@
 - ActivityRepository
 - user_repository.dart
 - CartRepository
-- UserRepository
-- [MVP] Interface de login
+- state_message.dart
 - Mise en place des agents
 - Ajouter une nouvelle activité
 - TP Développement mobile MIAGE
 
 ## God Nodes (most connected - your core abstractions)
 1. `Win32Window` - 21 edges
-2. `Cahier des charges` - 13 edges
+2. `Cahier des charges` - 14 edges
 3. `ActivityRepository` - 11 edges
 4. `CartRepository` - 11 edges
 5. `FlutterWindow` - 10 edges
@@ -98,15 +97,15 @@
 ## Import Cycles
 - None detected.
 
-## Communities (59 total, 15 thin omitted)
+## Communities (58 total, 14 thin omitted)
 
 ### Community 0 - "win32_window.cpp"
 Cohesion: 0.05
 Nodes (20): FlutterWindow, flutter_controller_, FlutterWindow::FlutterWindow(), project_, EnableFullDpiSupportIfAvailable(), Point, x, y (+12 more)
 
 ### Community 1 - "cart_repository.dart"
-Cohesion: 0.10
-Nodes (20): activityId, addToCart, calculateTotal, _cartCollection, category, _db, fetchCart, firestore (+12 more)
+Cohesion: 0.09
+Nodes (21): activityId, addToCart, calculateTotal, _cartCollection, CartItem, category, _db, fetchCart (+13 more)
 
 ### Community 2 - "my_application.cc"
 Cohesion: 0.10
@@ -125,23 +124,23 @@ Cohesion: 0.17
 Nodes (6): _activities, addActivity, authenticate, fetchActivities, main, _users
 
 ### Community 6 - "main.dart"
-Cohesion: 0.06
-Nodes (28): _activitiesFuture, activity, activityRepository, authRepository, build, _buildActivitiesTab, _buildBody, _cartReloadToken (+20 more)
+Cohesion: 0.05
+Nodes (32): _activitiesFuture, activity, activityRepository, authRepository, build, _buildActivitiesTab, _buildBody, _cartReloadToken (+24 more)
 
-### Community 7 - "US-02-Liste-des-activites.md"
-Cohesion: 0.25
-Nodes (6): Critères d’acceptation, [MVP] Liste des activités, Source, Critères d’acceptation, [MVP] Détail d’une activité, Source
+### Community 7 - "Index.md"
+Cohesion: 0.17
+Nodes (9): Critères d’acceptation, [MVP] Interface de login, Source, Critères d’acceptation, [MVP] Liste des activités, Source, Critères d’acceptation, [MVP] Détail d’une activité (+1 more)
 
 ### Community 8 - "manifest.json"
 Cohesion: 0.18
 Nodes (10): background_color, description, display, icons, name, orientation, prefer_related_applications, short_name (+2 more)
 
 ### Community 9 - "Cahier des charges"
-Cohesion: 0.15
-Nodes (13): Accès au sujet du TP — 2026-11-05 — statut: livré, Ajout d’une activité ([[US-06-Ajouter-une-activite|US#6]]) — 2026-11-19 — statut: livré, Cahier des charges, Détail d’une activité ([[US-03-Detail-d-une-activite|US#3]]) — 2026-11-19 — statut: livré, <Fonctionnalité> — <AAAA-MM-JJ> — statut: proposé | en cours | livré, Graphe de connaissances Graphify — 2026-11-05 — statut: livré, Guide de lancement macOS — 2026-11-05 — statut: livré, Interface de login ([[US-01-Interface-de-login|US#1]]) — 2026-11-05 — statut: livré (+5 more)
+Cohesion: 0.14
+Nodes (14): Accès au sujet du TP — 2026-11-05 — statut: livré, Ajout d’une activité ([[US-06-Ajouter-une-activite|US#6]]) — 2026-11-19 — statut: livré, Cahier des charges, Détail d’une activité ([[US-03-Detail-d-une-activite|US#3]]) — 2026-11-19 — statut: livré, <Fonctionnalité> — <AAAA-MM-JJ> — statut: proposé | en cours | livré, Graphe de connaissances Graphify — 2026-11-05 — statut: livré, Guide de lancement macOS — 2026-11-05 — statut: livré, Interface de login ([[US-01-Interface-de-login|US#1]]) — 2026-11-05 — statut: livré (+6 more)
 
 ### Community 10 - "Agent Instructions — Flutter MIAGE — Claude Code & Codex"
-Cohesion: 0.29
+Cohesion: 0.25
 Nodes (7): Agent Instructions — Flutter MIAGE — Claude Code & Codex, Commit workflow — ponytail · ecc · graphify, Développement et vérification visuelle, Project context, Specs — Obsidian, Tooling, Working style — Ponytail
 
 ### Community 21 - "Lancer l’application sur macOS"
@@ -161,36 +160,40 @@ Cohesion: 0.50
 Nodes (3): Critères d’acceptation, [MVP] Profil utilisateur, Source
 
 ### Community 25 - "State"
-Cohesion: 0.32
-Nodes (6): LoginPage, _LoginPageState, NextPage, _NextPageState, CartPage, _CartPageState
+Cohesion: 0.27
+Nodes (8): LoginPage, _LoginPageState, NextPage, _NextPageState, AddActivityPage, _AddActivityPageState, ProfilePage, _ProfilePageState
 
 ### Community 26 - "StatelessWidget"
-Cohesion: 0.40
-Nodes (4): ActivityListItem, MyApp, _CartItemCard, ActivityImage
+Cohesion: 0.29
+Nodes (6): ActivityListItem, MyApp, _InfoTile, _CartItemCard, ActivityImage, StateMessage
+
+### Community 27 - "app_theme.dart"
+Cohesion: 0.11
+Nodes (15): AppColors, AppRadius, AppSpacing, AppTheme, _build, dark, indigo, kContentMaxWidth (+7 more)
 
 ### Community 28 - "profile_page.dart"
 Cohesion: 0.08
-Nodes (25): _addressController, _birthdayController, build, _cityController, createState, dispose, initState, _isLoading (+17 more)
+Nodes (23): _addressController, _birthdayController, build, _cityController, createState, dispose, initState, _isLoading (+15 more)
 
 ### Community 29 - "add_activity_page.dart"
-Cohesion: 0.08
-Nodes (22): activityRepository, AddActivityPage, _AddActivityPageState, build, _buildImagePreview, _categoryController, _classifyGeneration, createState (+14 more)
+Cohesion: 0.09
+Nodes (20): activityRepository, build, _buildImagePreview, _categoryController, _classifyGeneration, createState, dispose, _encodedImageUrl (+12 more)
 
 ### Community 30 - "image_classifier.dart"
 Cohesion: 0.09
 Nodes (19): accents, ActivityImageClassifier, buffer, _categoryKeywords, classify, DefaultActivityImageClassifier, detectImageMimeType, fallback (+11 more)
 
 ### Community 31 - "activity_repository.dart"
-Cohesion: 0.14
-Nodes (13): addActivity, category, _db, fetchActivities, firestore, fromFirestore, id, imageUrl (+5 more)
+Cohesion: 0.13
+Nodes (14): Activity, addActivity, category, _db, fetchActivities, firestore, fromFirestore, id (+6 more)
 
 ### Community 32 - "us4_cart_integration_test.dart"
 Cohesion: 0.11
 Nodes (16): addToCart, cartPageFinder, _expectOnlyCloseIconButtonsInsideCartPage, fetchCallCount, fetchCart, iconButtonFinder, item1, item2 (+8 more)
 
 ### Community 33 - "cart_page.dart"
-Cohesion: 0.11
-Nodes (16): CartItem, build, _buildContent, cartRepository, createState, _hasError, initState, _isLoading (+8 more)
+Cohesion: 0.10
+Nodes (17): build, _buildContent, CartPage, _CartPageState, cartRepository, createState, _hasError, initState (+9 more)
 
 ### Community 34 - "us6_add_activity_integration_test.dart"
 Cohesion: 0.12
@@ -225,8 +228,8 @@ Cohesion: 0.15
 Nodes (11): _activities, addActivity, addToCart, authenticate, _cartsByUser, fetchActivities, fetchCart, main (+3 more)
 
 ### Community 42 - "activity_detail_page.dart"
-Cohesion: 0.18
-Nodes (10): Activity, activity, ActivityDetailPage, _ActivityDetailPageState, build, cartRepository, createState, _isAdding (+2 more)
+Cohesion: 0.13
+Nodes (13): activity, ActivityDetailPage, _ActivityDetailPageState, build, cartRepository, createState, icon, _isAdding (+5 more)
 
 ### Community 43 - "us3_cart_model_test.dart"
 Cohesion: 0.22
@@ -249,20 +252,16 @@ Cohesion: 0.22
 Nodes (9): ActivityRepository, FirestoreActivityRepository, _FakeActivityRepository, _FakeActivityRepository, _FakeActivityRepository, _FakeActivityRepository, _FakeActivityRepository, _FakeActivityRepository (+1 more)
 
 ### Community 52 - "user_repository.dart"
-Cohesion: 0.25
-Nodes (4): _db, fetchUser, firestore, updateUser
+Cohesion: 0.15
+Nodes (10): _db, fetchUser, firestore, FirestoreUserRepository, updateUser, UserRepository, _FakeUserRepository, _FakeUserRepository (+2 more)
 
 ### Community 53 - "CartRepository"
 Cohesion: 0.25
 Nodes (8): CartRepository, FirestoreCartRepository, _FakeCartRepository, _FakeCartRepository, _FakeCartRepository, _FakeCartRepository, _FakeCartRepository, _FakeCartRepository
 
-### Community 54 - "UserRepository"
-Cohesion: 0.33
-Nodes (6): FirestoreUserRepository, UserRepository, _FakeUserRepository, _FakeUserRepository, FakeUserRepository, _FakeUserRepository
-
-### Community 55 - "[MVP] Interface de login"
-Cohesion: 0.50
-Nodes (3): Critères d’acceptation, [MVP] Interface de login, Source
+### Community 54 - "state_message.dart"
+Cohesion: 0.29
+Nodes (4): build, icon, isError, message
 
 ### Community 93 - "Mise en place des agents"
 Cohesion: 0.50
@@ -277,24 +276,24 @@ Cohesion: 0.50
 Nodes (4): Agents IA, Documentation, Démarrer, TP Développement mobile MIAGE
 
 ## Knowledge Gaps
-- **381 isolated node(s):** `id`, `title`, `location`, `price`, `imageUrl` (+376 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 462 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
-- **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **407 isolated node(s):** `id`, `title`, `location`, `price`, `imageUrl` (+402 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 492 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **14 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Win32Window` connect `win32_window.cpp` to `utils.cpp`?**
-  _High betweenness centrality (0.058) - this node is a cross-community bridge._
+  _High betweenness centrality (0.056) - this node is a cross-community bridge._
 - **What connects `id`, `title`, `location` to the rest of the system?**
-  _381 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _407 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `win32_window.cpp` be split into smaller, more focused modules?**
   _Cohesion score 0.05268065268065268 - nodes in this community are weakly interconnected._
 - **Why does `AppUser` connect `us5_profile_integration_test.dart` to `us6_add_activity_integration_test.dart`, `us6_e2e_test.dart`, `auth_repository.dart`, `main.dart`, `profile_page.dart`?**
-  _High betweenness centrality (0.032) - this node is a cross-community bridge._
+  _High betweenness centrality (0.034) - this node is a cross-community bridge._
 - **Should `cart_repository.dart` be split into smaller, more focused modules?**
-  _Cohesion score 0.09523809523809523 - nodes in this community are weakly interconnected._
+  _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._
 - **Why does `ActivityRepository` connect `ActivityRepository` to `add_activity_page.dart`, `main.dart`, `activity_repository.dart`?**
-  _High betweenness centrality (0.029) - this node is a cross-community bridge._
+  _High betweenness centrality (0.024) - this node is a cross-community bridge._
 - **Should `my_application.cc` be split into smaller, more focused modules?**
   _Cohesion score 0.09846153846153846 - nodes in this community are weakly interconnected._

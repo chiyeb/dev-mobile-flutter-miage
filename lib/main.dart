@@ -13,8 +13,10 @@ import 'package:dev_mobile_flutter_miage/pages/activity_detail_page.dart';
 import 'package:dev_mobile_flutter_miage/pages/add_activity_page.dart';
 import 'package:dev_mobile_flutter_miage/pages/cart_page.dart';
 import 'package:dev_mobile_flutter_miage/pages/profile_page.dart';
+import 'package:dev_mobile_flutter_miage/theme/app_theme.dart';
 import 'package:dev_mobile_flutter_miage/user_repository.dart';
 import 'package:dev_mobile_flutter_miage/widgets/activity_image.dart';
+import 'package:dev_mobile_flutter_miage/widgets/state_message.dart';
 
 export 'package:dev_mobile_flutter_miage/pages/activity_detail_page.dart';
 export 'package:dev_mobile_flutter_miage/pages/add_activity_page.dart';
@@ -64,10 +66,8 @@ class MyApp extends StatelessWidget {
     return MaterialApp(
       title: kAppTitle,
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        colorScheme: ColorScheme.fromSeed(seedColor: Colors.indigo),
-        useMaterial3: true,
-      ),
+      theme: AppTheme.light,
+      darkTheme: AppTheme.dark,
       home: LoginPage(
         authRepository: authRepository ?? FirestoreAuthRepository(),
         activityRepository: activityRepository,
@@ -106,12 +106,22 @@ class _LoginPageState extends State<LoginPage> {
   final TextEditingController _loginController = TextEditingController();
   final TextEditingController _passwordController = TextEditingController();
   bool _isLoading = false;
+  bool _obscurePassword = true;
+  String? _errorMessage;
 
   @override
   void dispose() {
     _loginController.dispose();
     _passwordController.dispose();
     super.dispose();
+  }
+
+  void _clearError() {
+    if (_errorMessage != null) {
+      setState(() {
+        _errorMessage = null;
+      });
+    }
   }
 
   Future<void> _onConnectPressed() async {
@@ -130,6 +140,7 @@ class _LoginPageState extends State<LoginPage> {
 
     setState(() {
       _isLoading = true;
+      _errorMessage = null;
     });
 
     try {
@@ -156,9 +167,17 @@ class _LoginPageState extends State<LoginPage> {
         );
       } else {
         debugPrint('Login failed: user "$login" not found in database.');
+        setState(() {
+          _errorMessage = 'Identifiants incorrects.';
+        });
       }
     } on Exception catch (error) {
       debugPrint('Login error while querying database: $error');
+      if (mounted) {
+        setState(() {
+          _errorMessage = 'Connexion impossible. Réessayez plus tard.';
+        });
+      }
     } finally {
       if (mounted) {
         setState(() {
@@ -170,55 +189,136 @@ class _LoginPageState extends State<LoginPage> {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
+    final theme = Theme.of(context);
+    final colorScheme = theme.colorScheme;
 
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: colorScheme.inversePrimary,
-        title: const Text(kAppTitle),
-        centerTitle: true,
-      ),
+      appBar: AppBar(title: const Text(kAppTitle)),
       body: SafeArea(
         child: Center(
           child: SingleChildScrollView(
-            padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 32),
+            padding: const EdgeInsets.symmetric(
+              horizontal: AppSpacing.lg,
+              vertical: AppSpacing.xl,
+            ),
             child: ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 400),
-              child: Column(
-                mainAxisSize: MainAxisSize.min,
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  TextField(
-                    key: const Key('login_field'),
-                    controller: _loginController,
-                    textInputAction: TextInputAction.next,
-                    decoration: const InputDecoration(
-                      labelText: 'Login',
-                      border: OutlineInputBorder(),
+              child: AutofillGroup(
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    Center(
+                      child: Container(
+                        width: 88,
+                        height: 88,
+                        decoration: BoxDecoration(
+                          color: colorScheme.primaryContainer,
+                          borderRadius: BorderRadius.circular(AppRadius.lg),
+                        ),
+                        child: Icon(
+                          Icons.local_activity,
+                          size: 44,
+                          color: colorScheme.onPrimaryContainer,
+                          semanticLabel: 'Logo $kAppTitle',
+                        ),
+                      ),
                     ),
-                  ),
-                  const SizedBox(height: 16),
-                  TextField(
-                    key: const Key('password_field'),
-                    controller: _passwordController,
-                    obscureText: true,
-                    textInputAction: TextInputAction.done,
-                    onSubmitted: (_) => _onConnectPressed(),
-                    decoration: const InputDecoration(
-                      labelText: 'Password',
-                      border: OutlineInputBorder(),
+                    const SizedBox(height: AppSpacing.lg),
+                    Text(
+                      'Bon retour parmi nous',
+                      textAlign: TextAlign.center,
+                      style: theme.textTheme.headlineSmall,
                     ),
-                  ),
-                  const SizedBox(height: 24),
-                  SizedBox(
-                    height: 48,
-                    child: ElevatedButton(
+                    const SizedBox(height: AppSpacing.sm),
+                    Text(
+                      'Connectez-vous pour découvrir et réserver vos activités.',
+                      textAlign: TextAlign.center,
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: colorScheme.onSurfaceVariant,
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.xl),
+                    TextField(
+                      key: const Key('login_field'),
+                      controller: _loginController,
+                      textInputAction: TextInputAction.next,
+                      autofillHints: const [AutofillHints.username],
+                      onChanged: (_) => _clearError(),
+                      decoration: const InputDecoration(
+                        labelText: 'Login',
+                        prefixIcon: Icon(Icons.person_outline),
+                      ),
+                    ),
+                    const SizedBox(height: AppSpacing.md),
+                    TextField(
+                      key: const Key('password_field'),
+                      controller: _passwordController,
+                      obscureText: _obscurePassword,
+                      textInputAction: TextInputAction.done,
+                      autofillHints: const [AutofillHints.password],
+                      onChanged: (_) => _clearError(),
+                      onSubmitted: (_) => _onConnectPressed(),
+                      decoration: InputDecoration(
+                        labelText: 'Password',
+                        prefixIcon: const Icon(Icons.lock_outline),
+                        suffixIcon: IconButton(
+                          tooltip: _obscurePassword
+                              ? 'Afficher le mot de passe'
+                              : 'Masquer le mot de passe',
+                          icon: Icon(
+                            _obscurePassword
+                                ? Icons.visibility_outlined
+                                : Icons.visibility_off_outlined,
+                          ),
+                          onPressed: () => setState(() {
+                            _obscurePassword = !_obscurePassword;
+                          }),
+                        ),
+                      ),
+                    ),
+                    if (_errorMessage != null) ...[
+                      const SizedBox(height: AppSpacing.md),
+                      Semantics(
+                        liveRegion: true,
+                        child: Row(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Icon(
+                              Icons.error_outline,
+                              size: 18,
+                              color: colorScheme.error,
+                            ),
+                            const SizedBox(width: AppSpacing.sm),
+                            Expanded(
+                              child: Text(
+                                _errorMessage!,
+                                key: const Key('login_error'),
+                                style: theme.textTheme.bodyMedium?.copyWith(
+                                  color: colorScheme.error,
+                                ),
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                    ],
+                    const SizedBox(height: AppSpacing.lg),
+                    ElevatedButton(
                       key: const Key('login_button'),
                       onPressed: _isLoading ? null : _onConnectPressed,
-                      child: const Text('Se connecter'),
+                      child: _isLoading
+                          ? const SizedBox(
+                              width: 22,
+                              height: 22,
+                              child: CircularProgressIndicator(
+                                strokeWidth: 2.5,
+                              ),
+                            )
+                          : const Text('Se connecter'),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),
@@ -327,6 +427,7 @@ class _NextPageState extends State<NextPage> {
   }
 
   Widget _buildActivitiesTab() {
+    final theme = Theme.of(context);
     return FutureBuilder<List<Activity>>(
       future: _activitiesFuture,
       builder: (context, snapshot) {
@@ -334,40 +435,70 @@ class _NextPageState extends State<NextPage> {
           return const Center(child: CircularProgressIndicator());
         }
         if (snapshot.hasError) {
-          return Center(
-            child: Padding(
-              padding: const EdgeInsets.all(24),
-              child: Text(
-                'Impossible de charger les activités.',
-                textAlign: TextAlign.center,
-                style: Theme.of(context).textTheme.bodyLarge,
-              ),
-            ),
+          return const StateMessage(
+            icon: Icons.cloud_off_outlined,
+            message: 'Impossible de charger les activités.',
+            isError: true,
           );
         }
         final activities = snapshot.data ?? const <Activity>[];
         if (activities.isEmpty) {
-          return Center(
-            child: Text(
-              'Aucune activité disponible.',
-              style: Theme.of(context).textTheme.bodyLarge,
-            ),
+          return const StateMessage(
+            icon: Icons.event_busy_outlined,
+            message: 'Aucune activité disponible.',
           );
         }
 
-        return ListView.separated(
-          key: const Key('activities_list'),
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
-          itemCount: activities.length,
-          separatorBuilder: (_, _) => const SizedBox(height: 12),
-          itemBuilder: (context, index) {
-            final activity = activities[index];
-            return ActivityListItem(
-              key: Key('activity_item_${activity.id}'),
-              activity: activity,
-              onTap: () => _onActivityTapped(activity),
-            );
-          },
+        return Center(
+          child: ConstrainedBox(
+            constraints: const BoxConstraints(maxWidth: kContentMaxWidth),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(
+                    AppSpacing.md,
+                    AppSpacing.sm,
+                    AppSpacing.md,
+                    AppSpacing.xs,
+                  ),
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'Bonjour ${_currentUser.login}',
+                        style: theme.textTheme.headlineSmall,
+                      ),
+                      const SizedBox(height: AppSpacing.xs),
+                      Text(
+                        '${activities.length} activités à découvrir',
+                        style: theme.textTheme.bodyMedium?.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                Expanded(
+                  child: ListView.separated(
+                    key: const Key('activities_list'),
+                    padding: const EdgeInsets.all(AppSpacing.md),
+                    itemCount: activities.length,
+                    separatorBuilder: (_, _) =>
+                        const SizedBox(height: AppSpacing.md),
+                    itemBuilder: (context, index) {
+                      final activity = activities[index];
+                      return ActivityListItem(
+                        key: Key('activity_item_${activity.id}'),
+                        activity: activity,
+                        onTap: () => _onActivityTapped(activity),
+                      );
+                    },
+                  ),
+                ),
+              ],
+            ),
+          ),
         );
       },
     );
@@ -405,41 +536,39 @@ class _NextPageState extends State<NextPage> {
     final colorScheme = Theme.of(context).colorScheme;
 
     return Scaffold(
-      appBar: AppBar(
-        backgroundColor: colorScheme.inversePrimary,
-        title: const Text(kAppTitle),
-        centerTitle: true,
-      ),
+      appBar: AppBar(title: const Text(kAppTitle)),
       body: SafeArea(child: _buildBody()),
-      bottomNavigationBar: BottomNavigationBar(
-        key: const Key('bottom_navigation_bar'),
-        currentIndex: _selectedIndex,
-        type: BottomNavigationBarType.fixed,
-        selectedItemColor: colorScheme.primary,
-        unselectedItemColor: colorScheme.onSurfaceVariant,
-        showUnselectedLabels: true,
-        onTap: (index) {
-          setState(() {
-            _selectedIndex = index;
-            if (index == 1) {
-              _cartReloadToken++;
-            }
-          });
-        },
-        items: const [
-          BottomNavigationBarItem(
-            icon: Icon(Icons.local_activity),
-            label: 'Activités',
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.shopping_cart),
-            label: 'Panier',
-          ),
-          BottomNavigationBarItem(
-            icon: Icon(Icons.person),
-            label: 'Profil',
-          ),
-        ],
+      bottomNavigationBar: DecoratedBox(
+        decoration: BoxDecoration(
+          border: Border(top: BorderSide(color: colorScheme.outlineVariant)),
+        ),
+        child: BottomNavigationBar(
+          key: const Key('bottom_navigation_bar'),
+          currentIndex: _selectedIndex,
+          type: BottomNavigationBarType.fixed,
+          selectedItemColor: colorScheme.primary,
+          unselectedItemColor: colorScheme.onSurfaceVariant,
+          showUnselectedLabels: true,
+          onTap: (index) {
+            setState(() {
+              _selectedIndex = index;
+              if (index == 1) {
+                _cartReloadToken++;
+              }
+            });
+          },
+          items: const [
+            BottomNavigationBarItem(
+              icon: Icon(Icons.local_activity),
+              label: 'Activités',
+            ),
+            BottomNavigationBarItem(
+              icon: Icon(Icons.shopping_cart),
+              label: 'Panier',
+            ),
+            BottomNavigationBarItem(icon: Icon(Icons.person), label: 'Profil'),
+          ],
+        ),
       ),
     );
   }
@@ -461,24 +590,22 @@ class ActivityListItem extends StatelessWidget {
     final colorScheme = theme.colorScheme;
 
     return Card(
-      clipBehavior: Clip.antiAlias,
-      elevation: 1,
       child: InkWell(
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.all(12),
+          padding: const EdgeInsets.all(AppSpacing.sm),
           child: Row(
             crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               ClipRRect(
-                borderRadius: BorderRadius.circular(8),
+                borderRadius: BorderRadius.circular(AppRadius.sm),
                 child: SizedBox(
-                  width: 88,
-                  height: 88,
+                  width: 100,
+                  height: 100,
                   child: ActivityImage(imageUrl: activity.imageUrl),
                 ),
               ),
-              const SizedBox(width: 14),
+              const SizedBox(width: AppSpacing.md),
               Expanded(
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
@@ -486,13 +613,11 @@ class ActivityListItem extends StatelessWidget {
                   children: [
                     Text(
                       activity.title,
-                      style: theme.textTheme.titleMedium?.copyWith(
-                        fontWeight: FontWeight.w600,
-                      ),
+                      style: theme.textTheme.titleMedium,
                       maxLines: 2,
                       overflow: TextOverflow.ellipsis,
                     ),
-                    const SizedBox(height: 6),
+                    const SizedBox(height: AppSpacing.xs),
                     Row(
                       children: [
                         Icon(
@@ -500,7 +625,7 @@ class ActivityListItem extends StatelessWidget {
                           size: 16,
                           color: colorScheme.onSurfaceVariant,
                         ),
-                        const SizedBox(width: 4),
+                        const SizedBox(width: AppSpacing.xs),
                         Expanded(
                           child: Text(
                             activity.location,
@@ -513,21 +638,28 @@ class ActivityListItem extends StatelessWidget {
                         ),
                       ],
                     ),
-                    const SizedBox(height: 8),
-                    Text(
-                      activity.formattedPrice,
-                      style: theme.textTheme.titleSmall?.copyWith(
-                        color: colorScheme.primary,
-                        fontWeight: FontWeight.bold,
+                    const SizedBox(height: AppSpacing.sm),
+                    Container(
+                      padding: const EdgeInsets.symmetric(
+                        horizontal: AppSpacing.sm + 2,
+                        vertical: AppSpacing.xs,
+                      ),
+                      decoration: BoxDecoration(
+                        color: colorScheme.primaryContainer,
+                        borderRadius: BorderRadius.circular(AppRadius.sm),
+                      ),
+                      child: Text(
+                        activity.formattedPrice,
+                        style: theme.textTheme.titleSmall?.copyWith(
+                          color: colorScheme.onPrimaryContainer,
+                          fontWeight: FontWeight.w800,
+                        ),
                       ),
                     ),
                   ],
                 ),
               ),
-              Icon(
-                Icons.chevron_right,
-                color: colorScheme.onSurfaceVariant,
-              ),
+              Icon(Icons.chevron_right, color: colorScheme.onSurfaceVariant),
             ],
           ),
         ),

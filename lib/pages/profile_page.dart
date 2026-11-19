@@ -2,6 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import 'package:dev_mobile_flutter_miage/auth_repository.dart';
+import 'package:dev_mobile_flutter_miage/theme/app_theme.dart';
 import 'package:dev_mobile_flutter_miage/user_repository.dart';
 
 class ProfilePage extends StatefulWidget {
@@ -174,23 +175,43 @@ class _ProfilePageState extends State<ProfilePage> {
       return const Center(child: CircularProgressIndicator());
     }
 
-    final colorScheme = Theme.of(context).colorScheme;
+    final theme = Theme.of(context);
+    final colorScheme = theme.colorScheme;
+    final login = _loadedUser.login;
 
     return Center(
       child: SingleChildScrollView(
-        padding: const EdgeInsets.symmetric(horizontal: 24, vertical: 24),
+        padding: const EdgeInsets.all(AppSpacing.lg),
         child: ConstrainedBox(
-          constraints: const BoxConstraints(maxWidth: 500),
+          constraints: const BoxConstraints(maxWidth: kContentMaxWidth),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
+              Center(
+                child: CircleAvatar(
+                  radius: 40,
+                  backgroundColor: colorScheme.primaryContainer,
+                  child: Text(
+                    login.isEmpty ? '?' : login.characters.first.toUpperCase(),
+                    style: theme.textTheme.headlineMedium?.copyWith(
+                      color: colorScheme.onPrimaryContainer,
+                      fontWeight: FontWeight.w800,
+                    ),
+                  ),
+                ),
+              ),
+              const SizedBox(height: AppSpacing.lg),
+              Text(
+                'Informations personnelles',
+                style: theme.textTheme.titleMedium,
+              ),
+              const SizedBox(height: AppSpacing.md),
               TextField(
                 key: const Key('profile_login_field'),
                 controller: _loginController,
                 readOnly: true,
                 decoration: InputDecoration(
                   labelText: 'Login',
-                  border: const OutlineInputBorder(),
                   filled: true,
                   fillColor: colorScheme.surfaceContainerHighest.withValues(
                     alpha: 0.4,
@@ -203,10 +224,7 @@ class _ProfilePageState extends State<ProfilePage> {
                 controller: _passwordController,
                 obscureText: true,
                 textInputAction: TextInputAction.next,
-                decoration: const InputDecoration(
-                  labelText: 'Mot de passe',
-                  border: OutlineInputBorder(),
-                ),
+                decoration: const InputDecoration(labelText: 'Mot de passe'),
               ),
               const SizedBox(height: 16),
               TextField(
@@ -217,7 +235,6 @@ class _ProfilePageState extends State<ProfilePage> {
                 decoration: InputDecoration(
                   labelText: "Date d'anniversaire",
                   hintText: 'JJ/MM/AAAA',
-                  border: const OutlineInputBorder(),
                   suffixIcon: IconButton(
                     icon: const Icon(Icons.calendar_today),
                     tooltip: 'Choisir une date',
@@ -230,10 +247,7 @@ class _ProfilePageState extends State<ProfilePage> {
                 key: const Key('profile_address_field'),
                 controller: _addressController,
                 textInputAction: TextInputAction.next,
-                decoration: const InputDecoration(
-                  labelText: 'Adresse',
-                  border: OutlineInputBorder(),
-                ),
+                decoration: const InputDecoration(labelText: 'Adresse'),
               ),
               const SizedBox(height: 16),
               TextField(
@@ -242,49 +256,46 @@ class _ProfilePageState extends State<ProfilePage> {
                 keyboardType: TextInputType.number,
                 inputFormatters: [FilteringTextInputFormatter.digitsOnly],
                 textInputAction: TextInputAction.next,
-                decoration: const InputDecoration(
-                  labelText: 'Code postal',
-                  border: OutlineInputBorder(),
-                ),
+                decoration: const InputDecoration(labelText: 'Code postal'),
               ),
               const SizedBox(height: 16),
               TextField(
                 key: const Key('profile_city_field'),
                 controller: _cityController,
                 textInputAction: TextInputAction.done,
-                decoration: const InputDecoration(
-                  labelText: 'Ville',
-                  border: OutlineInputBorder(),
-                ),
+                decoration: const InputDecoration(labelText: 'Ville'),
               ),
-              const SizedBox(height: 24),
-              SizedBox(
-                height: 48,
-                child: ElevatedButton(
-                  key: const Key('profile_save_button'),
-                  onPressed: _isSaving ? null : _onSavePressed,
-                  child: const Text('Valider'),
-                ),
+              const SizedBox(height: AppSpacing.lg),
+              ElevatedButton(
+                key: const Key('profile_save_button'),
+                onPressed: _isSaving ? null : _onSavePressed,
+                child: _isSaving
+                    ? const SizedBox(
+                        width: 22,
+                        height: 22,
+                        child: CircularProgressIndicator(strokeWidth: 2.5),
+                      )
+                    : const Text('Valider'),
               ),
               if (widget.onAddActivityPressed != null) ...[
-                const SizedBox(height: 12),
-                SizedBox(
-                  height: 48,
-                  child: OutlinedButton(
-                    key: const Key('profile_add_activity_button'),
-                    onPressed: widget.onAddActivityPressed,
-                    child: const Text('Ajouter une activité'),
-                  ),
+                const SizedBox(height: AppSpacing.md),
+                OutlinedButton.icon(
+                  key: const Key('profile_add_activity_button'),
+                  onPressed: widget.onAddActivityPressed,
+                  icon: const Icon(Icons.add_circle_outline),
+                  label: const Text('Ajouter une activité'),
                 ),
               ],
-              const SizedBox(height: 12),
-              SizedBox(
-                height: 48,
-                child: OutlinedButton(
-                  key: const Key('profile_logout_button'),
-                  onPressed: widget.onLogout,
-                  child: const Text('Se déconnecter'),
+              const SizedBox(height: AppSpacing.md),
+              OutlinedButton.icon(
+                key: const Key('profile_logout_button'),
+                onPressed: widget.onLogout,
+                style: OutlinedButton.styleFrom(
+                  foregroundColor: colorScheme.error,
+                  side: BorderSide(color: colorScheme.error),
                 ),
+                icon: const Icon(Icons.logout),
+                label: const Text('Se déconnecter'),
               ),
             ],
           ),

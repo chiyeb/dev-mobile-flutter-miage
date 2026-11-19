@@ -10,6 +10,13 @@ Une section par fonctionnalité ou changement, ajouté ou proposé.
 - **Hors périmètre** :
 -->
 
+## README de lancement et compte de test — 2026-11-19 — statut: livré
+
+- **Besoin** : permettre à n’importe qui de lancer l’application et de la tester sans accès à la console Firebase.
+- **Règles métier** : le `README.md` décrit prérequis, lancement (Chrome, macOS, Android), tests, mode sombre, schéma Firestore et dépannage ; un compte `demo` (profil complet, 2 activités dans le panier) est créé dans la collection `users` du projet `tp2-miage`.
+- **Critères d’acceptation** : un clone suivi de `flutter pub get` et `flutter run -d chrome` permet de se connecter avec `demo` et de voir un panier non vide.
+- **Hors périmètre** : script de peuplement automatique, création de compte depuis l’application (interdite par les règles Firestore).
+
 ## Refonte UI/UX globale — 2026-11-19 — statut: livré
 
 - **Besoin** : moderniser l’interface de toute l’application (login, liste, détail, panier, profil, ajout d’activité) avec une identité visuelle cohérente, sans changer le comportement des [[US-01-Interface-de-login|US#1]] à [[US-06-Ajouter-une-activite|US#6]].

@@ -1,0 +1,20 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function isBeforeDeadline() {
+      return request.time < timestamp.date(2027, 6, 30);
+    }
+
+    match /users/{userId} {
+      allow read, update: if isBeforeDeadline();
+
+      match /cart/{itemId} {
+        allow read, write: if isBeforeDeadline();
+      }
+    }
+
+    match /activities/{activityId} {
+      allow read, create, delete: if isBeforeDeadline();
+    }
+  }
+}

@@ -25,13 +25,13 @@ End the reply with any skipped checks and material risks.
 
 Après chaque implémentation de fonctionnalité ou modification de l’interface utilisateur, l’agent doit effectuer une vérification visuelle avant de considérer le travail terminé :
 
-1. Lancer ou utiliser l’émulateur ou simulateur concerné.
-2. Capturer l’écran directement en mémoire, sans créer de fichier screenshot temporaire sur le disque. Pour Android, privilégier `adb exec-out screencap -p` et récupérer ses bytes en mémoire.
+1. Lancer ou utiliser l’application dans Chrome (`flutter run -d chrome`).
+2. Capturer l’écran de l’application rendue dans Chrome.
 3. Analyser réellement le screenshot avec ses capacités de vision.
 4. Vérifier le design, les alignements, espacements, couleurs, la typographie, les composants, le responsive et l’absence de débordement par rapport au résultat attendu.
 5. Identifier les problèmes visuels, les corriger, puis reprendre une capture et son analyse pour vérifier les corrections.
 
-La revue du code source, une compilation réussie ou le lancement de l’application ne remplacent pas cette vérification. Si l’émulateur est indisponible ou si la capture échoue, l’agent doit signaler explicitement que la vérification visuelle n’a pas pu être effectuée. Il ne doit jamais la déclarer réussie sans avoir analysé le screenshot.
+La revue du code source, une compilation réussie ou le lancement de l’application ne remplacent pas cette vérification. Si Chrome est indisponible ou si la capture échoue, l’agent doit signaler explicitement que la vérification visuelle n’a pas pu être effectuée. Il ne doit jamais la déclarer réussie sans avoir analysé le screenshot.
 
 ## Tooling
 

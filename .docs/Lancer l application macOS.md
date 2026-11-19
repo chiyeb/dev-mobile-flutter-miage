@@ -1,6 +1,15 @@
 # Lancer l’application sur macOS
 
-Cette note explique comment exécuter l’application Flutter sur un émulateur Android ou un simulateur iOS depuis macOS.
+Cette note explique comment exécuter l’application Flutter dans Chrome (par défaut en l’absence d’émulateur) ou sur un émulateur Android / simulateur iOS depuis macOS.
+
+## Navigateur Chrome (par défaut)
+
+Pour lancer et vérifier visuellement l’application sans émulateur mobile :
+
+```bash
+flutter pub get
+flutter run -d chrome
+```
 
 ## Vérifier l installation
 

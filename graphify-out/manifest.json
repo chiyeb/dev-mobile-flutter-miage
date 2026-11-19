@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "lib/main.dart": {
-    "mtime": 1793894390.7395804,
-    "seen": 1793894403.336543,
-    "ast_hash": "4165a2fbf283da083d9fb4de741666c9",
+    "mtime": 1795095661.2500253,
+    "seen": 1795097316.425853,
+    "ast_hash": "226cf550ddcf332eb5551193b807d761",
     "semantic_hash": ""
   },
   "linux/runner/main.cc": {
@@ -114,9 +114,9 @@
     "semantic_hash": ""
   },
   "test/widget_test.dart": {
-    "mtime": 1793893555.8436763,
-    "seen": 1793893615.779687,
-    "ast_hash": "da06e876746d0c8157ffdda1375eacce",
+    "mtime": 1795095640.270327,
+    "seen": 1795097316.4258702,
+    "ast_hash": "b36c58c6c2d73420ad4e30b30ac8a589",
     "semantic_hash": ""
   },
   "web/manifest.json": {
@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   ".docs/Cahier des charges.md": {
-    "mtime": 1793893587.1840303,
-    "seen": 1793893615.779744,
-    "ast_hash": "d86033a542d40bf9ad50947021f31d32",
+    "mtime": 1795098328.0694087,
+    "seen": 1795098330.508836,
+    "ast_hash": "8b81c9e95bf8c5dcf4922e00d8acb9e2",
     "semantic_hash": ""
   },
   ".docs/Mise en place des agents.md": {
@@ -210,39 +210,39 @@
     "semantic_hash": ""
   },
   ".docs/US/US-02-Liste-des-activites.md": {
-    "mtime": 1793884844.2879426,
-    "seen": 1793887730.219241,
-    "ast_hash": "f6ca48c1e972b0e7d22e2fb9dd3b5b8a",
+    "mtime": 1793895768.9557986,
+    "seen": 1793895803.525984,
+    "ast_hash": "b59fd92a273e27c5911695ad25d35710",
     "semantic_hash": ""
   },
   ".docs/US/US-03-Detail-d-une-activite.md": {
-    "mtime": 1793884844.288143,
-    "seen": 1793887730.219241,
-    "ast_hash": "d98b4dae2edca8a2fa77acd51545fe18",
+    "mtime": 1795094503.8883448,
+    "seen": 1795097316.425882,
+    "ast_hash": "65927ea6acbe01bf81104fb423a95872",
     "semantic_hash": ""
   },
   ".docs/US/US-04-Panier.md": {
-    "mtime": 1793884844.288305,
-    "seen": 1793887730.219242,
-    "ast_hash": "2de667cf63287e51f1ffa9764e071a45",
+    "mtime": 1795094856.7679656,
+    "seen": 1795097316.425882,
+    "ast_hash": "96c960d027d4c62586321fd8810534e8",
     "semantic_hash": ""
   },
   ".docs/US/US-05-Profil-utilisateur.md": {
-    "mtime": 1793884844.288448,
-    "seen": 1793887730.219242,
-    "ast_hash": "f0a8a68b5d873bbeb9accd9704852847",
+    "mtime": 1795095274.155824,
+    "seen": 1795097316.4258828,
+    "ast_hash": "429a4463b5f83db752561ab5088d2452",
     "semantic_hash": ""
   },
   ".docs/US/US-06-Ajouter-une-activite.md": {
-    "mtime": 1793884844.288589,
-    "seen": 1793887730.219243,
-    "ast_hash": "aec6af73fb276f4878c5b1a78af88991",
+    "mtime": 1795095764.5073426,
+    "seen": 1795097316.425884,
+    "ast_hash": "ec825b0a6f2504acd5c213a3f83c6beb",
     "semantic_hash": ""
   },
   "AGENTS.md": {
-    "mtime": 1793890525.8610168,
-    "seen": 1793893615.7797508,
-    "ast_hash": "589dbe7d7d068cb843e1dde7c593a0a5",
+    "mtime": 1793896052.4242036,
+    "seen": 1793896344.074356,
+    "ast_hash": "7d133c2bab795dc478e92d24dbc419a0",
     "semantic_hash": ""
   },
   "CLAUDE.md": {
@@ -294,15 +294,15 @@
     "semantic_hash": ""
   },
   "pubspec.yaml": {
-    "mtime": 1793893247.553681,
-    "seen": 1793893615.779756,
-    "ast_hash": "1fda65c68be79137169437cfe8c7a45c",
+    "mtime": 1795095535.3868508,
+    "seen": 1795097316.4258912,
+    "ast_hash": "d5574fc92e081bf9d216d56b12ca722c",
     "semantic_hash": ""
   },
   "web/index.html": {
-    "mtime": 1793884416.4734082,
-    "seen": 1793887730.219249,
-    "ast_hash": "b22546cffc381f532d793df08ecfb94b",
+    "mtime": 1795097943.7903664,
+    "seen": 1795098055.7343192,
+    "ast_hash": "ebb81f42039224bd5fd731b799cbf053",
     "semantic_hash": ""
   },
   "windows/CMakeLists.txt": {
@@ -534,15 +534,159 @@
     "semantic_hash": ""
   },
   "lib/auth_repository.dart": {
-    "mtime": 1793893478.031771,
-    "seen": 1793893615.779681,
-    "ast_hash": "9ed494f8989d5851098145db05fa7c4b",
+    "mtime": 1795095166.4442856,
+    "seen": 1795097316.4258492,
+    "ast_hash": "0768c6cfd785f6ed1753054c222a0032",
     "semantic_hash": ""
   },
   ".docs/Lancer l application macOS.md": {
-    "mtime": 1793890445.3692095,
-    "seen": 1793893615.779744,
-    "ast_hash": "2f18443a67877c69a1e6c2d94cde66c0",
+    "mtime": 1793896062.43813,
+    "seen": 1793896344.07435,
+    "ast_hash": "d79466ec9103ea5f9a62b1dae5c1f30b",
+    "semantic_hash": ""
+  },
+  "lib/activity_repository.dart": {
+    "mtime": 1795095606.5712838,
+    "seen": 1795097316.425848,
+    "ast_hash": "e9c8d1e1a2f866ac9371de6ba1bb57f3",
+    "semantic_hash": ""
+  },
+  "lib/cart_repository.dart": {
+    "mtime": 1795094447.5754247,
+    "seen": 1795097316.4258502,
+    "ast_hash": "1d22a12f6ae1a9b02aca913cce23ea17",
+    "semantic_hash": ""
+  },
+  "lib/image_classifier.dart": {
+    "mtime": 1795097949.3892033,
+    "seen": 1795098055.734276,
+    "ast_hash": "4847254ec75ba199f43853f941076cc7",
+    "semantic_hash": ""
+  },
+  "lib/image_classifier_stub.dart": {
+    "mtime": 1795095609.2596307,
+    "seen": 1795097316.4258509,
+    "ast_hash": "5d7c33120427e4b4785e0c62450a81e5",
+    "semantic_hash": ""
+  },
+  "lib/image_classifier_web.dart": {
+    "mtime": 1795095610.7388673,
+    "seen": 1795097316.4258518,
+    "ast_hash": "10a66479f193709e43a567bdb823a685",
+    "semantic_hash": ""
+  },
+  "lib/image_picker_service.dart": {
+    "mtime": 1795095712.6361158,
+    "seen": 1795097316.425853,
+    "ast_hash": "0d1ba4092a20540fd87f332540c1ee35",
+    "semantic_hash": ""
+  },
+  "lib/pages/activity_detail_page.dart": {
+    "mtime": 1795094471.8839676,
+    "seen": 1795097316.425854,
+    "ast_hash": "72dcebffdc8948decc5c7555ada638f9",
+    "semantic_hash": ""
+  },
+  "lib/pages/add_activity_page.dart": {
+    "mtime": 1795097951.2232518,
+    "seen": 1795098055.734281,
+    "ast_hash": "5e6da46a79541b1f81433fadd77a1aec",
+    "semantic_hash": ""
+  },
+  "lib/pages/cart_page.dart": {
+    "mtime": 1795094794.721126,
+    "seen": 1795097316.425855,
+    "ast_hash": "01e6d2d67d34bee480e3cf223b482795",
+    "semantic_hash": ""
+  },
+  "lib/pages/profile_page.dart": {
+    "mtime": 1795095168.5170548,
+    "seen": 1795097316.425856,
+    "ast_hash": "d7f72ebc1ac584dca532270077957984",
+    "semantic_hash": ""
+  },
+  "lib/user_repository.dart": {
+    "mtime": 1795095167.5544243,
+    "seen": 1795097316.425856,
+    "ast_hash": "a93ae52a5718d0fec7bece8b9dd411a1",
+    "semantic_hash": ""
+  },
+  "lib/widgets/activity_image.dart": {
+    "mtime": 1795094403.7233596,
+    "seen": 1795097316.425857,
+    "ast_hash": "71e267f3bdc02440022dc33efcd1c23e",
+    "semantic_hash": ""
+  },
+  "test/e2e/us3_e2e_test.dart": {
+    "mtime": 1795095642.7056642,
+    "seen": 1795097316.425863,
+    "ast_hash": "ff1133e0f613c2417ba2037da1432668",
+    "semantic_hash": ""
+  },
+  "test/e2e/us4_e2e_test.dart": {
+    "mtime": 1795095644.5917923,
+    "seen": 1795097316.425863,
+    "ast_hash": "cbc6152b08580f7a1e36452d3736343a",
+    "semantic_hash": ""
+  },
+  "test/e2e/us5_e2e_test.dart": {
+    "mtime": 1795095646.0156422,
+    "seen": 1795097316.425864,
+    "ast_hash": "014c22728d922410f393e01eb6afd23b",
+    "semantic_hash": ""
+  },
+  "test/e2e/us6_e2e_test.dart": {
+    "mtime": 1795097956.9638247,
+    "seen": 1795098055.734292,
+    "ast_hash": "7e4b30bba2e07072590f09c670980eeb",
+    "semantic_hash": ""
+  },
+  "test/integration/us3_activity_detail_integration_test.dart": {
+    "mtime": 1795095641.2630198,
+    "seen": 1795097316.425865,
+    "ast_hash": "2c7e3b33a16a144435bc068e2d215786",
+    "semantic_hash": ""
+  },
+  "test/integration/us4_cart_integration_test.dart": {
+    "mtime": 1795094824.9529572,
+    "seen": 1795097316.425866,
+    "ast_hash": "692de320c16c8c28a5c4160017fc41a9",
+    "semantic_hash": ""
+  },
+  "test/integration/us5_profile_integration_test.dart": {
+    "mtime": 1795095265.7556982,
+    "seen": 1795097316.425866,
+    "ast_hash": "2fa970e8c92d83220d49b4833bfb5862",
+    "semantic_hash": ""
+  },
+  "test/integration/us6_add_activity_integration_test.dart": {
+    "mtime": 1795097955.4060338,
+    "seen": 1795098055.7342951,
+    "ast_hash": "bfadd427810a7c027b4932c5adb77d86",
+    "semantic_hash": ""
+  },
+  "test/unit/us3_cart_model_test.dart": {
+    "mtime": 1795094449.0090723,
+    "seen": 1795097316.425867,
+    "ast_hash": "ff8fdaa4b7748c2f82138bed9cdfbb62",
+    "semantic_hash": ""
+  },
+  "test/unit/us4_cart_total_test.dart": {
+    "mtime": 1795094823.9358184,
+    "seen": 1795097316.425868,
+    "ast_hash": "c0e8dadf79c01b0c6a5cede67020f98f",
+    "semantic_hash": ""
+  },
+  "test/unit/us5_user_profile_test.dart": {
+    "mtime": 1795095214.2438273,
+    "seen": 1795097316.425868,
+    "ast_hash": "e837b2cfe2a9d98bd78522cc1084abd7",
+    "semantic_hash": ""
+  },
+  "test/unit/us6_activity_classifier_test.dart": {
+    "mtime": 1795097953.9889088,
+    "seen": 1795098055.734297,
+    "ast_hash": "492eea9d77d4929a2cfa5270b1f090f8",
     "semantic_hash": ""
   }
 }

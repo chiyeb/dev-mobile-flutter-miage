@@ -41,6 +41,79 @@
     For more details:
     * https://docs.flutter.dev/platform-integration/web/initialization
   -->
+  <script>
+    (function () {
+      var modelPromise = null;
+
+      function loadScript(src) {
+        return new Promise(function (resolve, reject) {
+          var existing = document.querySelector('script[src="' + src + '"]');
+          if (existing) {
+            if (existing.dataset.loaded === 'true') {
+              resolve();
+              return;
+            }
+            existing.addEventListener('load', resolve);
+            existing.addEventListener('error', reject);
+            return;
+          }
+          var script = document.createElement('script');
+          script.src = src;
+          script.async = true;
+          script.onload = function () {
+            script.dataset.loaded = 'true';
+            resolve();
+          };
+          script.onerror = reject;
+          document.head.appendChild(script);
+        });
+      }
+
+      function getModel() {
+        if (!modelPromise) {
+          modelPromise = loadScript('https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.22.0/dist/tf.min.js')
+            .then(function () {
+              return loadScript('https://cdn.jsdelivr.net/npm/@tensorflow-models/mobilenet@2.1.1/dist/mobilenet.min.js');
+            })
+            .then(function () {
+              return window.mobilenet.load({
+                version: 2,
+                alpha: 1.0,
+                modelUrl:
+                  'https://storage.googleapis.com/tfjs-models/savedmodel/mobilenet_v2_1.0_224/model.json'
+              });
+            })
+            .catch(function (err) {
+              modelPromise = null;
+              throw err;
+            });
+        }
+        return modelPromise;
+      }
+
+      window.classifyActivityImage = function (dataUrl) {
+        return getModel().then(function (model) {
+          return new Promise(function (resolve, reject) {
+            var img = new Image();
+            img.crossOrigin = 'anonymous';
+            img.onload = function () {
+              model.classify(img).then(function (predictions) {
+                var labels = (predictions || [])
+                  .map(function (prediction) {
+                    return prediction.className || '';
+                  })
+                  .filter(Boolean);
+                console.info('[MobileNet] predictions:', labels);
+                resolve(labels);
+              }).catch(reject);
+            };
+            img.onerror = reject;
+            img.src = dataUrl;
+          });
+        });
+      };
+    })();
+  </script>
   <script src="flutter_bootstrap.js" async></script>
 </body>
 </html>

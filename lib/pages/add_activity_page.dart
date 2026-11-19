@@ -286,8 +286,7 @@ class _AddActivityPageState extends State<AddActivityPage> {
                     enableInteractiveSelection: false,
                     decoration: InputDecoration(
                       labelText: 'Catégorie',
-                      hintText:
-                          "Définie automatiquement lors de l'envoi de l'image",
+                      hintText: "Définie d'après l'image",
                       filled: true,
                       fillColor: colorScheme.surfaceContainerHighest.withValues(
                         alpha: 0.4,

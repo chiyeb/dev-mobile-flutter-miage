@@ -86,3 +86,5 @@ graphify-out/cost.json
 
 # Local copy of the instructor's confidential assignment PDF
 /sujet-tp/
+
+graphify-out/

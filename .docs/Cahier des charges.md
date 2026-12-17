@@ -10,6 +10,13 @@ Une section par fonctionnalité ou changement, ajouté ou proposé.
 - **Hors périmètre** :
 -->
 
+## Page « Mon panier » d’après maquette ([[US-04-Panier|US#4]]) — 2026-12-17 — statut: livré
+
+- **Besoin** : aligner la page Panier sur la maquette fournie (style « My cart »).
+- **Règles métier** : titre « Mon panier (n) » ; cartes beige (`AppColors.sand`) très arrondies, vignette sur fond blanc, titre, lieu, prix en gris ; bouton rond ✕ « Retirer du panier » ; pied avec « Sous-total », séparateur pointillé et « Total général » en chiffres tabulaires.
+- **Critères d’acceptation** : image, titre, lieu et prix visibles ; seuls des `IconButton` ✕ dans la page ; clés `cart_total`, `cart_total_section`, `cart_item_*`, `remove_cart_item_*` conservées ; 51 tests verts ; vérifié dans Chrome à 375 px.
+- **Hors périmètre** (présents dans la maquette, hors US#4) : recherche, quantités +/−, suppression par balayage, code promo, bouton « Checkout », menu « … ».
+
 ## Bouton « Ajouter une activité » sur la page Activités ([[US-06-Ajouter-une-activite|US#6]]) — 2026-12-17 — statut: livré
 
 - **Besoin** : accéder à l’ajout d’activité depuis la page Activités plutôt que depuis le Profil.

@@ -13,6 +13,8 @@ abstract final class AppColors {
   static const Color slate200 = Color(0xFFE2E8F0);
   static const Color slate600 = Color(0xFF475569);
   static const Color slate900 = Color(0xFF0F172A);
+  // Warm neutral surface for cart items (cart mock-up).
+  static const Color sand = Color(0xFFF5F1EE);
 }
 
 abstract final class AppSpacing {

@@ -137,50 +137,67 @@ class _CartPageState extends State<CartPage> {
     final totalFormatted = CartRepository.formatPrice(
       CartRepository.calculateTotal(_items),
     );
+    final mutedStyle = theme.textTheme.bodyLarge?.copyWith(
+      color: colorScheme.onSurfaceVariant,
+    );
+    final amountStyle = theme.textTheme.titleLarge?.copyWith(
+      fontWeight: FontWeight.w700,
+      fontFeatures: const [FontFeature.tabularFigures()],
+    );
 
     return Center(
       child: ConstrainedBox(
         constraints: const BoxConstraints(maxWidth: kContentMaxWidth),
         child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.md,
+                AppSpacing.sm,
+                AppSpacing.md,
+                0,
+              ),
+              child: Text(
+                'Mon panier (${_items.length})',
+                style: theme.textTheme.headlineMedium,
+              ),
+            ),
             Expanded(child: _buildContent(theme)),
             Container(
               key: const Key('cart_total_section'),
-              width: double.infinity,
-              margin: const EdgeInsets.all(AppSpacing.md),
-              decoration: BoxDecoration(
-                color: colorScheme.surfaceContainerLowest,
-                borderRadius: BorderRadius.circular(AppRadius.md),
-                border: Border.all(color: colorScheme.outlineVariant),
-                boxShadow: appShadow(colorScheme),
+              padding: const EdgeInsets.fromLTRB(
+                AppSpacing.md,
+                AppSpacing.md,
+                AppSpacing.md,
+                AppSpacing.lg,
               ),
-              padding: const EdgeInsets.symmetric(
-                horizontal: AppSpacing.lg,
-                vertical: AppSpacing.md + 4,
-              ),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.spaceBetween,
+              child: Column(
                 children: [
-                  Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    mainAxisSize: MainAxisSize.min,
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                    children: [
+                      Text('Sous-total', style: mutedStyle),
+                      Text(totalFormatted, style: amountStyle),
+                    ],
+                  ),
+                  const Padding(
+                    padding: EdgeInsets.symmetric(vertical: AppSpacing.md),
+                    child: _DashedDivider(),
+                  ),
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.spaceBetween,
                     children: [
                       Text('Total général', style: theme.textTheme.titleMedium),
                       Text(
-                        '${_items.length} activité${_items.length > 1 ? 's' : ''}',
-                        style: theme.textTheme.bodySmall?.copyWith(
-                          color: colorScheme.onSurfaceVariant,
+                        totalFormatted,
+                        key: const Key('cart_total'),
+                        style: amountStyle?.copyWith(
+                          fontSize: 24,
+                          fontWeight: FontWeight.w800,
                         ),
                       ),
                     ],
-                  ),
-                  Text(
-                    totalFormatted,
-                    key: const Key('cart_total'),
-                    style: theme.textTheme.headlineSmall?.copyWith(
-                      color: colorScheme.tertiary,
-                      fontWeight: FontWeight.w800,
-                    ),
                   ),
                 ],
               ),
@@ -188,6 +205,28 @@ class _CartPageState extends State<CartPage> {
           ],
         ),
       ),
+    );
+  }
+}
+
+class _DashedDivider extends StatelessWidget {
+  const _DashedDivider();
+
+  @override
+  Widget build(BuildContext context) {
+    final color = Theme.of(context).colorScheme.outlineVariant;
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final count = (constraints.maxWidth / 10).floor();
+        return Row(
+          mainAxisAlignment: MainAxisAlignment.spaceBetween,
+          children: List.generate(
+            count,
+            (_) =>
+                SizedBox(width: 5, height: 1, child: ColoredBox(color: color)),
+          ),
+        );
+      },
     );
   }
 }
@@ -208,18 +247,27 @@ class _CartItemCard extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final colorScheme = theme.colorScheme;
+    final isLight = theme.brightness == Brightness.light;
 
-    return Card(
+    return DecoratedBox(
+      decoration: BoxDecoration(
+        color: isLight ? AppColors.sand : colorScheme.surfaceContainerHigh,
+        borderRadius: BorderRadius.circular(AppRadius.lg),
+      ),
       child: Padding(
-        padding: const EdgeInsets.all(AppSpacing.sm),
+        padding: const EdgeInsets.all(AppSpacing.md),
         child: Row(
-          crossAxisAlignment: CrossAxisAlignment.center,
           children: [
-            ClipRRect(
-              borderRadius: BorderRadius.circular(AppRadius.sm),
-              child: SizedBox(
-                width: 72,
-                height: 72,
+            Container(
+              width: 80,
+              height: 80,
+              padding: const EdgeInsets.all(AppSpacing.xs),
+              decoration: BoxDecoration(
+                color: colorScheme.surfaceContainerLowest,
+                borderRadius: BorderRadius.circular(AppRadius.md),
+              ),
+              child: ClipRRect(
+                borderRadius: BorderRadius.circular(AppRadius.sm),
                 child: ActivityImage(imageUrl: item.imageUrl),
               ),
             ),
@@ -231,37 +279,26 @@ class _CartItemCard extends StatelessWidget {
                 children: [
                   Text(
                     item.title,
-                    style: theme.textTheme.titleMedium,
+                    style: theme.textTheme.titleMedium?.copyWith(
+                      fontWeight: FontWeight.w600,
+                    ),
                     maxLines: 2,
                     overflow: TextOverflow.ellipsis,
                   ),
-                  const SizedBox(height: AppSpacing.xs),
-                  Row(
-                    children: [
-                      Icon(
-                        Icons.place_outlined,
-                        size: 16,
-                        color: colorScheme.onSurfaceVariant,
-                      ),
-                      const SizedBox(width: AppSpacing.xs),
-                      Expanded(
-                        child: Text(
-                          item.location,
-                          style: theme.textTheme.bodyMedium?.copyWith(
-                            color: colorScheme.onSurfaceVariant,
-                          ),
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                        ),
-                      ),
-                    ],
+                  Text(
+                    item.location,
+                    style: theme.textTheme.bodyMedium?.copyWith(
+                      color: colorScheme.onSurfaceVariant,
+                    ),
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
                   ),
-                  const SizedBox(height: AppSpacing.sm),
+                  const SizedBox(height: AppSpacing.xs),
                   Text(
                     item.formattedPrice,
-                    style: theme.textTheme.titleSmall?.copyWith(
-                      color: colorScheme.tertiary,
-                      fontWeight: FontWeight.w800,
+                    style: theme.textTheme.titleLarge?.copyWith(
+                      color: colorScheme.onSurfaceVariant,
+                      fontWeight: FontWeight.w500,
                     ),
                   ),
                 ],
@@ -271,6 +308,10 @@ class _CartItemCard extends StatelessWidget {
               key: Key('remove_cart_item_${item.id}'),
               icon: const Icon(Icons.close),
               tooltip: 'Retirer du panier',
+              style: IconButton.styleFrom(
+                backgroundColor: colorScheme.surfaceContainerLowest,
+                foregroundColor: colorScheme.onSurface,
+              ),
               onPressed: isRemoving ? null : onRemove,
             ),
           ],

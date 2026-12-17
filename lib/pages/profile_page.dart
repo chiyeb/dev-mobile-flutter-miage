@@ -12,14 +12,12 @@ class ProfilePage extends StatefulWidget {
     required this.userRepository,
     required this.onLogout,
     this.onUserUpdated,
-    this.onAddActivityPressed,
   });
 
   final AppUser user;
   final UserRepository userRepository;
   final VoidCallback onLogout;
   final ValueChanged<AppUser>? onUserUpdated;
-  final VoidCallback? onAddActivityPressed;
 
   @override
   State<ProfilePage> createState() => _ProfilePageState();
@@ -313,15 +311,6 @@ class _ProfilePageState extends State<ProfilePage> {
                       )
                     : const Text('Valider'),
               ),
-              if (widget.onAddActivityPressed != null) ...[
-                const SizedBox(height: AppSpacing.md),
-                OutlinedButton.icon(
-                  key: const Key('profile_add_activity_button'),
-                  onPressed: widget.onAddActivityPressed,
-                  icon: const Icon(Icons.add_circle_outline),
-                  label: const Text('Ajouter une activité'),
-                ),
-              ],
               const SizedBox(height: AppSpacing.xl),
               const Divider(),
               const SizedBox(height: AppSpacing.md),

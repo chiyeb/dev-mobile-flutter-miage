@@ -539,7 +539,6 @@ class _NextPageState extends State<NextPage> {
               _currentUser = updatedUser;
             });
           },
-          onAddActivityPressed: _onAddActivityPressed,
         );
       default:
         return _buildActivitiesTab();
@@ -551,7 +550,25 @@ class _NextPageState extends State<NextPage> {
     final colorScheme = Theme.of(context).colorScheme;
 
     return Scaffold(
-      appBar: AppBar(title: const Text(kAppTitle)),
+      appBar: AppBar(
+        title: const Text(kAppTitle),
+        actions: [
+          if (_selectedIndex == 0)
+            Padding(
+              padding: const EdgeInsets.only(right: AppSpacing.sm),
+              child: IconButton.filled(
+                key: const Key('activities_add_button'),
+                tooltip: 'Ajouter une activité',
+                onPressed: _onAddActivityPressed,
+                style: IconButton.styleFrom(
+                  backgroundColor: Theme.of(context).colorScheme.primary,
+                  foregroundColor: Theme.of(context).colorScheme.onPrimary,
+                ),
+                icon: const Icon(Icons.add),
+              ),
+            ),
+        ],
+      ),
       body: SafeArea(child: _buildBody()),
       bottomNavigationBar: DecoratedBox(
         decoration: BoxDecoration(

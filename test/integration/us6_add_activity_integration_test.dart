@@ -83,42 +83,26 @@ void main() {
   const testUser = AppUser(id: 'u1', login: 'alice', password: 'password123');
 
   testWidgets(
-    'US#6 integration: ProfilePage button navigates to AddActivityPage',
+    'US#6 integration: Activités top-right button navigates to AddActivityPage',
     (WidgetTester tester) async {
       final activityRepo = _FakeActivityRepository();
-      var navigated = false;
 
       await tester.pumpWidget(
         MaterialApp(
-          home: Scaffold(
-            body: Builder(
-              builder: (context) => ProfilePage(
-                user: testUser,
-                userRepository: _FakeUserRepository(testUser),
-                onLogout: () {},
-                onAddActivityPressed: () {
-                  navigated = true;
-                  Navigator.of(context).push(
-                    MaterialPageRoute<void>(
-                      builder: (_) =>
-                          AddActivityPage(activityRepository: activityRepo),
-                    ),
-                  );
-                },
-              ),
-            ),
+          home: NextPage(
+            user: testUser,
+            activityRepository: activityRepo,
+            userRepository: _FakeUserRepository(testUser),
           ),
         ),
       );
       await tester.pumpAndSettle();
 
-      final addBtn = find.byKey(const Key('profile_add_activity_button'));
+      final addBtn = find.byKey(const Key('activities_add_button'));
       expect(addBtn, findsOneWidget);
-      await tester.ensureVisible(addBtn);
       await tester.tap(addBtn);
       await tester.pumpAndSettle();
 
-      expect(navigated, isTrue);
       expect(find.byType(AddActivityPage), findsOneWidget);
     },
   );

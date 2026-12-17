@@ -142,19 +142,8 @@ void main() {
       await tester.tap(find.byKey(const Key('login_button')));
       await tester.pumpAndSettle();
 
-      // 2. Navigate to Profil
-      await tester.tap(
-        find.descendant(
-          of: find.byKey(const Key('bottom_navigation_bar')),
-          matching: find.text('Profil'),
-        ),
-      );
-      await tester.pumpAndSettle();
-      expect(find.byType(ProfilePage), findsOneWidget);
-
-      // 3. Tap Ajouter une activité
-      final addBtn = find.byKey(const Key('profile_add_activity_button'));
-      await tester.ensureVisible(addBtn);
+      // 2-3. Tap "Ajouter une activité" (top right of the Activités page)
+      final addBtn = find.byKey(const Key('activities_add_button'));
       await tester.tap(addBtn);
       await tester.pumpAndSettle();
       expect(find.byType(AddActivityPage), findsOneWidget);

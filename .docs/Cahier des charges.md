@@ -10,6 +10,13 @@ Une section par fonctionnalité ou changement, ajouté ou proposé.
 - **Hors périmètre** :
 -->
 
+## Bouton « Ajouter une activité » sur la page Activités ([[US-06-Ajouter-une-activite|US#6]]) — 2026-12-17 — statut: livré
+
+- **Besoin** : accéder à l’ajout d’activité depuis la page Activités plutôt que depuis le Profil.
+- **Règles métier** : bouton rond « + » en haut à droite de la barre d’app, visible uniquement sur l’onglet Activités, infobulle « Ajouter une activité », clé `activities_add_button` ; le bouton du Profil est retiré ; la liste se recharge après un ajout réussi.
+- **Critères d’acceptation** : le bouton ouvre `AddActivityPage` ; tests US#6 (intégration + E2E) passent par ce bouton ; 51 tests verts.
+- **Hors périmètre** : bouton flottant, ajout depuis les autres onglets.
+
 ## Refonte UI v2 (design system ui-ux-pro-max) — 2026-12-17 — statut: livré
 
 - **Besoin** : refaire toute l’interface à partir du design system généré par le skill ui-ux-pro-max (« leisure activity booking »), sans changer le comportement de [[US-01-Interface-de-login|US#1]] à [[US-06-Ajouter-une-activite|US#6]].

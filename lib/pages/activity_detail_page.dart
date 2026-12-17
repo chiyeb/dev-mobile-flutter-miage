@@ -5,6 +5,9 @@ import 'package:dev_mobile_flutter_miage/cart_repository.dart';
 import 'package:dev_mobile_flutter_miage/theme/app_theme.dart';
 import 'package:dev_mobile_flutter_miage/widgets/activity_image.dart';
 
+/// Hero tag shared by the activities carousel card and this page's image.
+String activityHeroTag(Activity activity) => 'activity-image-${activity.id}';
+
 class ActivityDetailPage extends StatefulWidget {
   const ActivityDetailPage({
     super.key,
@@ -88,7 +91,10 @@ class _ActivityDetailPageState extends State<ActivityDetailPage> {
                     borderRadius: BorderRadius.circular(AppRadius.lg),
                     child: AspectRatio(
                       aspectRatio: 16 / 10,
-                      child: ActivityImage(imageUrl: activity.imageUrl),
+                      child: Hero(
+                        tag: activityHeroTag(activity),
+                        child: ActivityImage(imageUrl: activity.imageUrl),
+                      ),
                     ),
                   ),
                   const SizedBox(height: AppSpacing.md),

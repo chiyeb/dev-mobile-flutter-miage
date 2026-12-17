@@ -1,3 +1,5 @@
+import 'dart:ui' show PointerDeviceKind;
+
 import 'package:firebase_core/firebase_core.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -495,20 +497,32 @@ class _NextPageState extends State<NextPage> {
                   ),
                 ),
                 Expanded(
-                  child: ListView.separated(
-                    key: const Key('activities_list'),
-                    padding: const EdgeInsets.all(AppSpacing.md),
-                    itemCount: activities.length,
-                    separatorBuilder: (_, _) =>
-                        const SizedBox(height: AppSpacing.md),
-                    itemBuilder: (context, index) {
-                      final activity = activities[index];
-                      return ActivityListItem(
-                        key: Key('activity_item_${activity.id}'),
-                        activity: activity,
-                        onTap: () => _onActivityTapped(activity),
-                      );
-                    },
+                  // Mouse drag too, so the carousel scrolls on desktop web.
+                  child: ScrollConfiguration(
+                    behavior: ScrollConfiguration.of(
+                      context,
+                    ).copyWith(dragDevices: PointerDeviceKind.values.toSet()),
+                    child: ListView.separated(
+                      key: const Key('activities_list'),
+                      scrollDirection: Axis.horizontal,
+                      padding: const EdgeInsets.fromLTRB(
+                        AppSpacing.md,
+                        AppSpacing.md,
+                        AppSpacing.md,
+                        AppSpacing.lg,
+                      ),
+                      itemCount: activities.length,
+                      separatorBuilder: (_, _) =>
+                          const SizedBox(width: AppSpacing.md),
+                      itemBuilder: (context, index) {
+                        final activity = activities[index];
+                        return ActivityListItem(
+                          key: Key('activity_item_${activity.id}'),
+                          activity: activity,
+                          onTap: () => _onActivityTapped(activity),
+                        );
+                      },
+                    ),
                   ),
                 ),
               ],
@@ -606,6 +620,7 @@ class _NextPageState extends State<NextPage> {
   }
 }
 
+/// Tall dark carousel card: large image, title, location, price and arrow.
 class ActivityListItem extends StatelessWidget {
   const ActivityListItem({
     super.key,
@@ -616,94 +631,105 @@ class ActivityListItem extends StatelessWidget {
   final Activity activity;
   final VoidCallback onTap;
 
+  static const double width = 248;
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final colorScheme = theme.colorScheme;
+    const onCard = Colors.white;
 
-    return Card(
-      child: InkWell(
-        onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.all(AppSpacing.sm + 2),
-          child: Row(
-            children: [
-              ClipRRect(
-                borderRadius: BorderRadius.circular(AppRadius.sm),
-                child: SizedBox(
-                  width: 96,
-                  height: 96,
-                  child: ActivityImage(imageUrl: activity.imageUrl),
-                ),
-              ),
-              const SizedBox(width: AppSpacing.md),
-              Expanded(
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  mainAxisSize: MainAxisSize.min,
-                  children: [
-                    Text(
-                      activity.title,
-                      style: theme.textTheme.titleMedium,
-                      maxLines: 2,
-                      overflow: TextOverflow.ellipsis,
-                    ),
-                    const SizedBox(height: AppSpacing.xs),
-                    Row(
-                      children: [
-                        Icon(
-                          Icons.place_outlined,
-                          size: 16,
-                          color: colorScheme.onSurfaceVariant,
+    return SizedBox(
+      width: width,
+      child: Material(
+        color: Colors.transparent,
+        borderRadius: BorderRadius.circular(AppRadius.lg + 4),
+        clipBehavior: Clip.antiAlias,
+        child: Ink(
+          decoration: const BoxDecoration(
+            gradient: LinearGradient(
+              begin: Alignment.topCenter,
+              end: Alignment.bottomCenter,
+              colors: [AppColors.navy, AppColors.navyDark],
+            ),
+          ),
+          child: InkWell(
+            onTap: onTap,
+            child: Padding(
+              padding: const EdgeInsets.all(AppSpacing.md),
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Expanded(
+                    child: Hero(
+                      tag: activityHeroTag(activity),
+                      child: ClipRRect(
+                        borderRadius: BorderRadius.circular(AppRadius.md),
+                        child: SizedBox.expand(
+                          child: ActivityImage(imageUrl: activity.imageUrl),
                         ),
-                        const SizedBox(width: AppSpacing.xs),
-                        Expanded(
-                          child: Text(
-                            activity.location,
-                            style: theme.textTheme.bodyMedium?.copyWith(
-                              color: colorScheme.onSurfaceVariant,
-                            ),
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: AppSpacing.md),
+                  Text(
+                    activity.title,
+                    style: theme.textTheme.titleLarge?.copyWith(
+                      color: onCard,
+                      fontWeight: FontWeight.w800,
+                    ),
+                    maxLines: 2,
+                    overflow: TextOverflow.ellipsis,
+                  ),
+                  const SizedBox(height: AppSpacing.xs),
+                  Row(
+                    children: [
+                      Icon(
+                        Icons.place_outlined,
+                        size: 16,
+                        color: onCard.withValues(alpha: 0.8),
+                      ),
+                      const SizedBox(width: AppSpacing.xs),
+                      Expanded(
+                        child: Text(
+                          activity.location,
+                          style: theme.textTheme.bodyMedium?.copyWith(
+                            color: onCard.withValues(alpha: 0.85),
                           ),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
                         ),
-                      ],
-                    ),
-                    const SizedBox(height: AppSpacing.sm),
-                    Container(
-                      padding: const EdgeInsets.symmetric(
-                        horizontal: AppSpacing.sm + 4,
-                        vertical: AppSpacing.xs,
                       ),
-                      decoration: BoxDecoration(
-                        color: colorScheme.tertiary,
-                        borderRadius: BorderRadius.circular(AppRadius.lg),
-                      ),
-                      child: Text(
+                    ],
+                  ),
+                  const SizedBox(height: AppSpacing.md),
+                  Row(
+                    children: [
+                      Text(
                         activity.formattedPrice,
-                        style: theme.textTheme.titleSmall?.copyWith(
-                          color: colorScheme.onTertiary,
-                          fontWeight: FontWeight.w800,
+                        style: theme.textTheme.headlineSmall?.copyWith(
+                          color: onCard,
+                          fontFeatures: const [FontFeature.tabularFigures()],
                         ),
                       ),
-                    ),
-                  ],
-                ),
+                      const Spacer(),
+                      Container(
+                        width: 48,
+                        height: 48,
+                        decoration: BoxDecoration(
+                          color: colorScheme.tertiary,
+                          borderRadius: BorderRadius.circular(AppRadius.sm),
+                        ),
+                        child: Icon(
+                          Icons.arrow_forward,
+                          color: colorScheme.onTertiary,
+                        ),
+                      ),
+                    ],
+                  ),
+                ],
               ),
-              const SizedBox(width: AppSpacing.sm),
-              Container(
-                width: 36,
-                height: 36,
-                decoration: BoxDecoration(
-                  color: colorScheme.primaryContainer,
-                  shape: BoxShape.circle,
-                ),
-                child: Icon(
-                  Icons.chevron_right,
-                  color: colorScheme.onPrimaryContainer,
-                ),
-              ),
-            ],
+            ),
           ),
         ),
       ),

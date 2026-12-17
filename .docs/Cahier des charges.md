@@ -10,6 +10,13 @@ Une section par fonctionnalité ou changement, ajouté ou proposé.
 - **Hors périmètre** :
 -->
 
+## Carrousel des activités (inspiration vidéo Pinterest) ([[US-02-Liste-des-activites|US#2]]) — 2026-12-17 — statut: livré
+
+- **Besoin** : présenter les activités comme dans la vidéo de référence (carrousel de produits avec grande carte mise en avant qui s’ouvre en détail).
+- **Règles métier** : liste horizontale défilante (`activities_list`) de grandes cartes navy (dégradé `navy`→`navyDark`) : image en haut, titre, lieu, prix et bouton orange ; la carte suivante dépasse pour signaler le défilement ; glisser au doigt et à la souris (web) ; transition partagée (`Hero`) de l’image vers la page détail.
+- **Critères d’acceptation** : image, titre, lieu et prix visibles par activité ; toucher une carte ouvre le détail ; 51 tests verts ; vérifié dans Chrome à 375 px (défilement jusqu’à la dernière carte, transition vers le détail).
+- **Hors périmètre** : aimantation des cartes au centre, indicateur de pagination, animation d’agrandissement en place de la vidéo.
+
 ## Page « Mon panier » d’après maquette ([[US-04-Panier|US#4]]) — 2026-12-17 — statut: livré
 
 - **Besoin** : aligner la page Panier sur la maquette fournie (style « My cart »).

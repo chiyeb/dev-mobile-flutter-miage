@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 /// style, navy primary (trust) + booking orange CTA, slate neutrals.
 abstract final class AppColors {
   static const Color navy = Color(0xFF1E3A8A);
+  static const Color navyDark = Color(0xFF172554);
   static const Color blue = Color(0xFF3B82F6);
   // #C2410C instead of #EA580C so white text keeps a 5:1 contrast.
   static const Color orange = Color(0xFFC2410C);

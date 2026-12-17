@@ -1,17 +1,17 @@
 # Graph Report - dev-mobile  (2026-12-17)
 
 ## Corpus Check
-- 73 files · ~33,524 words
+- 73 files · ~33,768 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 53 file(s) not represented in the graph (top: (none) 8, .xcconfig 8, .xml 7)
 
 ## Summary
-- 763 nodes · 1027 edges · 60 communities (45 shown, 15 thin omitted)
+- 768 nodes · 1033 edges · 60 communities (45 shown, 15 thin omitted)
 - Extraction: 99% EXTRACTED · 1% INFERRED · 0% AMBIGUOUS · INFERRED: 14 edges (avg confidence: 0.85)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `f01efa4f`
+- Built from commit: `f21e6c25`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -37,6 +37,7 @@
 - User Stories
 - [MVP] Le panier
 - [MVP] Profil utilisateur
+- us5_profile_integration_test.dart
 - StatelessWidget
 - app_theme.dart
 - profile_page.dart
@@ -59,7 +60,6 @@
 - package:dev_mobile_flutter_miage/auth_repository.dart
 - package:dev_mobile_flutter_miage/activity_repository.dart
 - package:flutter/material.dart
-- ImagePickerService
 - image_classifier_stub.dart
 - State
 - ActivityRepository
@@ -74,7 +74,7 @@
 
 ## God Nodes (most connected - your core abstractions)
 1. `Win32Window` - 21 edges
-2. `Cahier des charges` - 18 edges
+2. `Cahier des charges` - 19 edges
 3. `ActivityRepository` - 11 edges
 4. `CartRepository` - 11 edges
 5. `Miactivité — TP Développement mobile MIAGE` - 11 edges
@@ -127,7 +127,7 @@ Nodes (6): _activities, addActivity, authenticate, fetchActivities, main, _users
 
 ### Community 6 - "main.dart"
 Cohesion: 0.05
-Nodes (31): _activitiesFuture, activity, activityRepository, authRepository, build, _buildActivitiesTab, _buildBody, _cartReloadToken (+23 more)
+Nodes (32): _activitiesFuture, activity, activityRepository, authRepository, build, _buildActivitiesTab, _buildBody, _cartReloadToken (+24 more)
 
 ### Community 7 - "Index.md"
 Cohesion: 0.17
@@ -139,7 +139,7 @@ Nodes (10): background_color, description, display, icons, name, orientation, pr
 
 ### Community 9 - "Cahier des charges"
 Cohesion: 0.11
-Nodes (18): Accès au sujet du TP — 2026-11-05 — statut: livré, Ajout d’une activité ([[US-06-Ajouter-une-activite|US#6]]) — 2026-11-19 — statut: livré, Bouton « Ajouter une activité » sur la page Activités ([[US-06-Ajouter-une-activite|US#6]]) — 2026-12-17 — statut: livré, Cahier des charges, Détail d’une activité ([[US-03-Detail-d-une-activite|US#3]]) — 2026-11-19 — statut: livré, <Fonctionnalité> — <AAAA-MM-JJ> — statut: proposé | en cours | livré, Graphe de connaissances Graphify — 2026-11-05 — statut: livré, Guide de lancement macOS — 2026-11-05 — statut: livré (+10 more)
+Nodes (19): Accès au sujet du TP — 2026-11-05 — statut: livré, Ajout d’une activité ([[US-06-Ajouter-une-activite|US#6]]) — 2026-11-19 — statut: livré, Bouton « Ajouter une activité » sur la page Activités ([[US-06-Ajouter-une-activite|US#6]]) — 2026-12-17 — statut: livré, Cahier des charges, Carrousel des activités (inspiration vidéo Pinterest) ([[US-02-Liste-des-activites|US#2]]) — 2026-12-17 — statut: en cours, Détail d’une activité ([[US-03-Detail-d-une-activite|US#3]]) — 2026-11-19 — statut: livré, <Fonctionnalité> — <AAAA-MM-JJ> — statut: proposé | en cours | livré, Graphe de connaissances Graphify — 2026-11-05 — statut: livré (+11 more)
 
 ### Community 10 - "Agent Instructions — Flutter MIAGE — Claude Code & Codex"
 Cohesion: 0.25
@@ -161,17 +161,21 @@ Nodes (3): Critères d’acceptation, [MVP] Le panier, Source
 Cohesion: 0.50
 Nodes (3): Critères d’acceptation, [MVP] Profil utilisateur, Source
 
+### Community 25 - "us5_profile_integration_test.dart"
+Cohesion: 0.14
+Nodes (11): AppUser, fetchCallCount, fetchUser, initialUser, lastUpdatedUser, main, storedUser, throwOnFetch (+3 more)
+
 ### Community 26 - "StatelessWidget"
 Cohesion: 0.29
 Nodes (6): ActivityListItem, MyApp, _InfoTile, _CartItemCard, _DashedDivider, ActivityImage
 
 ### Community 27 - "app_theme.dart"
-Cohesion: 0.08
-Nodes (22): AppColors, AppRadius, appShadow, AppSpacing, AppTheme, blue, _build, dark (+14 more)
+Cohesion: 0.07
+Nodes (23): AppColors, AppRadius, appShadow, AppSpacing, AppTheme, blue, _build, dark (+15 more)
 
 ### Community 28 - "profile_page.dart"
-Cohesion: 0.05
-Nodes (35): AppUser, _addressController, _birthdayController, build, _cityController, createState, dispose, initState (+27 more)
+Cohesion: 0.08
+Nodes (24): _addressController, _birthdayController, build, _cityController, createState, dispose, initState, _isLoading (+16 more)
 
 ### Community 29 - "add_activity_page.dart"
 Cohesion: 0.08
@@ -202,8 +206,8 @@ Cohesion: 0.12
 Nodes (16): _activities, addActivity, addToCart, authenticate, _cartsByUser, fetchActivities, fetchCart, fetchUser (+8 more)
 
 ### Community 36 - "image_picker_service.dart"
-Cohesion: 0.11
-Nodes (12): bytes, dataUri, encoded, encodeImageToDataUri, fileName, inferImageMimeType, kMaxEncodedImageDataUriBytes, lower (+4 more)
+Cohesion: 0.10
+Nodes (16): bytes, dataUri, DefaultImagePickerService, encoded, encodeImageToDataUri, fileName, ImagePickerService, inferImageMimeType (+8 more)
 
 ### Community 37 - "us4_e2e_test.dart"
 Cohesion: 0.12
@@ -226,8 +230,8 @@ Cohesion: 0.15
 Nodes (11): _activities, addActivity, addToCart, authenticate, _cartsByUser, fetchActivities, fetchCart, main (+3 more)
 
 ### Community 42 - "activity_detail_page.dart"
-Cohesion: 0.14
-Nodes (11): activity, build, cartRepository, createState, icon, _isAdding, label, _onAddToCart (+3 more)
+Cohesion: 0.13
+Nodes (12): activity, activityHeroTag, build, cartRepository, createState, icon, _isAdding, label (+4 more)
 
 ### Community 43 - "package:flutter_test/flutter_test.dart"
 Cohesion: 0.17
@@ -240,10 +244,6 @@ Nodes (4): classifyDataUrlWithPlatformModel, _jsClassifyActivityImage, jsLabels,
 ### Community 47 - "package:flutter/material.dart"
 Cohesion: 0.29
 Nodes (4): build, _buildPlaceholder, imageUrl, _tryDecodeDataUri
-
-### Community 48 - "ImagePickerService"
-Cohesion: 0.50
-Nodes (4): DefaultImagePickerService, ImagePickerService, _FakeImagePickerService, _FakeImagePickerService
 
 ### Community 52 - "State"
 Cohesion: 0.27
@@ -282,8 +282,8 @@ Cohesion: 0.17
 Nodes (12): Agents IA, Compte de test, Documentation, Données Firestore, Dépannage, Lancer l'application, Miactivité — TP Développement mobile MIAGE, Mode sombre (+4 more)
 
 ## Knowledge Gaps
-- **426 isolated node(s):** `id`, `title`, `location`, `price`, `imageUrl` (+421 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 512 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+- **430 isolated node(s):** `id`, `title`, `location`, `price`, `imageUrl` (+425 more)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 516 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **15 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
@@ -292,10 +292,10 @@ _Questions this graph is uniquely positioned to answer:_
 - **Why does `Win32Window` connect `win32_window.cpp` to `utils.cpp`?**
   _High betweenness centrality (0.054) - this node is a cross-community bridge._
 - **What connects `id`, `title`, `location` to the rest of the system?**
-  _426 weakly-connected nodes found - possible documentation gaps or missing edges._
+  _430 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `win32_window.cpp` be split into smaller, more focused modules?**
   _Cohesion score 0.05268065268065268 - nodes in this community are weakly interconnected._
-- **Why does `AppUser` connect `profile_page.dart` to `us6_add_activity_integration_test.dart`, `us6_e2e_test.dart`, `auth_repository.dart`, `main.dart`?**
+- **Why does `AppUser` connect `us5_profile_integration_test.dart` to `us6_add_activity_integration_test.dart`, `us6_e2e_test.dart`, `auth_repository.dart`, `main.dart`, `profile_page.dart`?**
   _High betweenness centrality (0.032) - this node is a cross-community bridge._
 - **Should `cart_repository.dart` be split into smaller, more focused modules?**
   _Cohesion score 0.09090909090909091 - nodes in this community are weakly interconnected._

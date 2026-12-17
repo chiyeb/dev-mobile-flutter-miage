@@ -66,9 +66,9 @@
     "semantic_hash": ""
   },
   "lib/main.dart": {
-    "mtime": 1795101143.99915,
-    "seen": 1795101412.07922,
-    "ast_hash": "3952a5fab20efbbb340fd055d93cc22a",
+    "mtime": 1797514870.3910716,
+    "seen": 1797515030.110122,
+    "ast_hash": "9a07ae8cd9eaec4cf1068542b6ba1fa7",
     "semantic_hash": ""
   },
   "linux/runner/main.cc": {
@@ -180,9 +180,9 @@
     "semantic_hash": ""
   },
   ".docs/Cahier des charges.md": {
-    "mtime": 1795101392.3740594,
-    "seen": 1795101412.079246,
-    "ast_hash": "5252737684c598a306731abd4b433baf",
+    "mtime": 1797515023.5702267,
+    "seen": 1797515030.110143,
+    "ast_hash": "3af8f09ddbfc1b8cf161425b7708c36e",
     "semantic_hash": ""
   },
   ".docs/Mise en place des agents.md": {
@@ -252,9 +252,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1793888248.6650598,
-    "seen": 1793893615.779752,
-    "ast_hash": "1eba4817c9e13abff82ba5b31346b05c",
+    "mtime": 1795165134.4918306,
+    "seen": 1797515030.1101499,
+    "ast_hash": "e5dc0861d714985c127094d1c62b8e4f",
     "semantic_hash": ""
   },
   "RTK.md": {
@@ -558,9 +558,9 @@
     "semantic_hash": ""
   },
   "lib/image_classifier.dart": {
-    "mtime": 1795101392.3531485,
-    "seen": 1795101412.079218,
-    "ast_hash": "4847254ec75ba199f43853f941076cc7",
+    "mtime": 1797514856.3273425,
+    "seen": 1797515030.1101198,
+    "ast_hash": "6e86d97c05ec09b72c02eae5d8e8e0f4",
     "semantic_hash": ""
   },
   "lib/image_classifier_stub.dart": {
@@ -576,33 +576,33 @@
     "semantic_hash": ""
   },
   "lib/image_picker_service.dart": {
-    "mtime": 1795101392.3533258,
-    "seen": 1795101412.07922,
-    "ast_hash": "0d1ba4092a20540fd87f332540c1ee35",
+    "mtime": 1797514856.3274357,
+    "seen": 1797515030.110121,
+    "ast_hash": "2f8a6907884bb1f0377777e5ba88780a",
     "semantic_hash": ""
   },
   "lib/pages/activity_detail_page.dart": {
-    "mtime": 1795101093.8279793,
-    "seen": 1795101412.079221,
-    "ast_hash": "ecd9e90c324edfab6aff065d2285bc6f",
+    "mtime": 1797514870.3911974,
+    "seen": 1797515030.110122,
+    "ast_hash": "2a921e28808f5e02fbb5a562c591f031",
     "semantic_hash": ""
   },
   "lib/pages/add_activity_page.dart": {
-    "mtime": 1795101120.3841455,
-    "seen": 1795101412.079222,
-    "ast_hash": "64eac02ee1e9e98d58ced92a66fc20cf",
+    "mtime": 1795165134.4919677,
+    "seen": 1797515030.110123,
+    "ast_hash": "504193d417182f8fee2615f2a42342f5",
     "semantic_hash": ""
   },
   "lib/pages/cart_page.dart": {
-    "mtime": 1795101093.716471,
-    "seen": 1795101412.079222,
-    "ast_hash": "dec78a7f8ef4f9747ab4e506c60cfab9",
+    "mtime": 1797514856.3278067,
+    "seen": 1797515030.110123,
+    "ast_hash": "da0163f0f8f028b0973a01ba40df30fe",
     "semantic_hash": ""
   },
   "lib/pages/profile_page.dart": {
-    "mtime": 1795101120.392121,
-    "seen": 1795101412.0792232,
-    "ast_hash": "d45e87f8f5fdfb76c538a421a27a4f4f",
+    "mtime": 1797514856.3279378,
+    "seen": 1797515030.110124,
+    "ast_hash": "fd58e6647844ea8ad4cc1a1ff7a5f7f4",
     "semantic_hash": ""
   },
   "lib/user_repository.dart": {
@@ -612,9 +612,9 @@
     "semantic_hash": ""
   },
   "lib/widgets/activity_image.dart": {
-    "mtime": 1795101392.353453,
-    "seen": 1795101412.079225,
-    "ast_hash": "71e267f3bdc02440022dc33efcd1c23e",
+    "mtime": 1797514856.3281937,
+    "seen": 1797515030.110126,
+    "ast_hash": "d6c913a4af1f55991ce39da2dce79dbf",
     "semantic_hash": ""
   },
   "test/e2e/us3_e2e_test.dart": {
@@ -690,14 +690,14 @@
     "semantic_hash": ""
   },
   "lib/theme/app_theme.dart": {
-    "mtime": 1795101325.492023,
-    "seen": 1795101412.079224,
-    "ast_hash": "3e979e08364c8bc0780897db245f54eb",
+    "mtime": 1797514962.5787482,
+    "seen": 1797515030.110124,
+    "ast_hash": "071f2552a775a32c1ec7900555015bc1",
     "semantic_hash": ""
   },
   "lib/widgets/state_message.dart": {
-    "mtime": 1795101025.8310306,
-    "seen": 1795101412.079226,
+    "mtime": 1795101488.8940067,
+    "seen": 1797515030.110126,
     "ast_hash": "a477a11eca1365d3af55f9e913617abf",
     "semantic_hash": ""
   }

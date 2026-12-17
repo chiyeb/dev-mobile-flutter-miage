@@ -2,10 +2,17 @@ import 'package:flutter/material.dart';
 
 /// Design tokens and Material 3 themes for Miactivité.
 ///
-/// Palette: deep indigo (trust) + warm orange accent (booking CTA).
+/// Design system (ui-ux-pro-max, "leisure activity booking"): minimal Swiss
+/// style, navy primary (trust) + booking orange CTA, slate neutrals.
 abstract final class AppColors {
-  static const Color indigo = Color(0xFF3730A3);
+  static const Color navy = Color(0xFF1E3A8A);
+  static const Color blue = Color(0xFF3B82F6);
+  // #C2410C instead of #EA580C so white text keeps a 5:1 contrast.
   static const Color orange = Color(0xFFC2410C);
+  static const Color slate50 = Color(0xFFF8FAFC);
+  static const Color slate200 = Color(0xFFE2E8F0);
+  static const Color slate600 = Color(0xFF475569);
+  static const Color slate900 = Color(0xFF0F172A);
 }
 
 abstract final class AppSpacing {
@@ -22,6 +29,15 @@ abstract final class AppRadius {
   static const double lg = 24;
 }
 
+/// Soft, consistent elevation for cards and floating bars.
+List<BoxShadow> appShadow(ColorScheme scheme) => [
+  BoxShadow(
+    color: scheme.shadow.withValues(alpha: 0.06),
+    blurRadius: 16,
+    offset: const Offset(0, 4),
+  ),
+];
+
 /// Max content width so layouts stay readable on tablets and the web.
 const double kContentMaxWidth = 640;
 
@@ -31,19 +47,48 @@ abstract final class AppTheme {
 
   static ThemeData _build(Brightness brightness) {
     final isLight = brightness == Brightness.light;
-    final scheme =
-        ColorScheme.fromSeed(
-          seedColor: AppColors.indigo,
-          brightness: brightness,
-        ).copyWith(
-          tertiary: isLight ? AppColors.orange : const Color(0xFFFDBA74),
-          onTertiary: isLight ? Colors.white : const Color(0xFF431407),
-        );
+    final seeded = ColorScheme.fromSeed(
+      seedColor: AppColors.navy,
+      brightness: brightness,
+    );
+    final scheme = isLight
+        ? seeded.copyWith(
+            primary: AppColors.navy,
+            onPrimary: Colors.white,
+            secondary: AppColors.blue,
+            tertiary: AppColors.orange,
+            onTertiary: Colors.white,
+            surface: AppColors.slate50,
+            onSurface: AppColors.slate900,
+            onSurfaceVariant: AppColors.slate600,
+            surfaceContainerLowest: Colors.white,
+            outlineVariant: AppColors.slate200,
+          )
+        : seeded.copyWith(
+            tertiary: const Color(0xFFFDBA74),
+            onTertiary: const Color(0xFF431407),
+            surface: const Color(0xFF0B1220),
+            surfaceContainerLowest: const Color(0xFF131C2E),
+          );
 
     final base = ThemeData(brightness: brightness, useMaterial3: true);
-    final textTheme = base.textTheme.apply(
+    final t = base.textTheme.apply(
       bodyColor: scheme.onSurface,
       displayColor: scheme.onSurface,
+    );
+    final textTheme = t.copyWith(
+      headlineMedium: t.headlineMedium?.copyWith(
+        fontWeight: FontWeight.w800,
+        letterSpacing: -0.5,
+      ),
+      headlineSmall: t.headlineSmall?.copyWith(
+        fontWeight: FontWeight.w800,
+        letterSpacing: -0.4,
+      ),
+      titleLarge: t.titleLarge?.copyWith(fontWeight: FontWeight.w700),
+      titleMedium: t.titleMedium?.copyWith(fontWeight: FontWeight.w700),
+      bodyLarge: t.bodyLarge?.copyWith(height: 1.5),
+      bodyMedium: t.bodyMedium?.copyWith(height: 1.5),
     );
 
     final inputBorder = OutlineInputBorder(
@@ -55,34 +100,25 @@ abstract final class AppTheme {
       borderRadius: BorderRadius.all(Radius.circular(AppRadius.sm)),
     );
     const buttonSize = Size(64, 52);
-    const buttonText = TextStyle(fontSize: 16, fontWeight: FontWeight.w600);
+    const buttonText = TextStyle(fontSize: 16, fontWeight: FontWeight.w700);
 
     return ThemeData(
       useMaterial3: true,
       colorScheme: scheme,
       scaffoldBackgroundColor: scheme.surface,
-      textTheme: textTheme.copyWith(
-        headlineSmall: textTheme.headlineSmall?.copyWith(
-          fontWeight: FontWeight.w700,
-          letterSpacing: -0.2,
-        ),
-        titleLarge: textTheme.titleLarge?.copyWith(fontWeight: FontWeight.w700),
-        titleMedium: textTheme.titleMedium?.copyWith(
-          fontWeight: FontWeight.w600,
-        ),
-      ),
+      textTheme: textTheme,
       appBarTheme: AppBarTheme(
-        centerTitle: true,
+        centerTitle: false,
         elevation: 0,
         scrolledUnderElevation: 0,
         backgroundColor: scheme.surface,
         foregroundColor: scheme.onSurface,
         surfaceTintColor: Colors.transparent,
         titleTextStyle: TextStyle(
-          color: scheme.primary,
-          fontSize: 20,
+          color: scheme.onSurface,
+          fontSize: 22,
           fontWeight: FontWeight.w800,
-          letterSpacing: -0.2,
+          letterSpacing: -0.4,
         ),
       ),
       cardTheme: CardThemeData(
@@ -99,7 +135,8 @@ abstract final class AppTheme {
       inputDecorationTheme: InputDecorationTheme(
         filled: true,
         fillColor: scheme.surfaceContainerLowest,
-        floatingLabelBehavior: FloatingLabelBehavior.always,
+        // Keep hover close to the fill so editable fields never look read-only.
+        hoverColor: scheme.primary.withValues(alpha: 0.03),
         contentPadding: const EdgeInsets.symmetric(
           horizontal: AppSpacing.md,
           vertical: AppSpacing.md,
@@ -136,7 +173,9 @@ abstract final class AppTheme {
         style: OutlinedButton.styleFrom(
           minimumSize: buttonSize,
           shape: buttonShape,
-          side: BorderSide(color: scheme.outline),
+          foregroundColor: scheme.primary,
+          backgroundColor: scheme.surfaceContainerLowest,
+          side: BorderSide(color: scheme.outlineVariant),
           textStyle: buttonText,
         ),
       ),
@@ -146,7 +185,7 @@ abstract final class AppTheme {
         backgroundColor: scheme.primaryContainer,
         labelStyle: TextStyle(
           color: scheme.onPrimaryContainer,
-          fontWeight: FontWeight.w600,
+          fontWeight: FontWeight.w700,
         ),
       ),
       snackBarTheme: SnackBarThemeData(
@@ -166,9 +205,12 @@ abstract final class AppTheme {
         unselectedItemColor: scheme.onSurfaceVariant,
         selectedLabelStyle: const TextStyle(
           fontSize: 12,
-          fontWeight: FontWeight.w700,
+          fontWeight: FontWeight.w800,
         ),
-        unselectedLabelStyle: const TextStyle(fontSize: 12),
+        unselectedLabelStyle: const TextStyle(
+          fontSize: 12,
+          fontWeight: FontWeight.w500,
+        ),
         elevation: 0,
       ),
     );

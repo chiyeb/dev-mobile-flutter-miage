@@ -85,7 +85,7 @@ class _ActivityDetailPageState extends State<ActivityDetailPage> {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   ClipRRect(
-                    borderRadius: BorderRadius.circular(AppRadius.md),
+                    borderRadius: BorderRadius.circular(AppRadius.lg),
                     child: AspectRatio(
                       aspectRatio: 16 / 10,
                       child: ActivityImage(imageUrl: activity.imageUrl),
@@ -109,29 +109,34 @@ class _ActivityDetailPageState extends State<ActivityDetailPage> {
                     ),
                   ),
                   const SizedBox(height: AppSpacing.sm),
-                  Text(activity.title, style: theme.textTheme.headlineSmall),
-                  const SizedBox(height: AppSpacing.sm),
+                  Text(activity.title, style: theme.textTheme.headlineMedium),
+                  const SizedBox(height: AppSpacing.xs),
                   Text(
                     activity.formattedPrice,
                     key: const Key('detail_price'),
-                    style: theme.textTheme.headlineMedium?.copyWith(
+                    style: theme.textTheme.headlineSmall?.copyWith(
                       color: colorScheme.tertiary,
-                      fontWeight: FontWeight.w800,
                     ),
                   ),
                   const SizedBox(height: AppSpacing.lg),
-                  _InfoTile(
-                    icon: Icons.place_outlined,
-                    label: 'Lieu',
-                    value: activity.location,
-                    valueKey: const Key('detail_location'),
-                  ),
-                  const SizedBox(height: AppSpacing.sm),
-                  _InfoTile(
-                    icon: Icons.group_outlined,
-                    label: 'Nombre maximum de personnes',
-                    value: '${activity.maxPeople} personnes',
-                    valueKey: const Key('detail_max_people'),
+                  Card(
+                    child: Column(
+                      children: [
+                        _InfoTile(
+                          icon: Icons.place_outlined,
+                          label: 'Lieu',
+                          value: activity.location,
+                          valueKey: const Key('detail_location'),
+                        ),
+                        const Divider(indent: 72),
+                        _InfoTile(
+                          icon: Icons.group_outlined,
+                          label: 'Nombre maximum de personnes',
+                          value: '${activity.maxPeople} personnes',
+                          valueKey: const Key('detail_max_people'),
+                        ),
+                      ],
+                    ),
                   ),
                 ],
               ),
@@ -208,43 +213,41 @@ class _InfoTile extends StatelessWidget {
     final theme = Theme.of(context);
     final colorScheme = theme.colorScheme;
 
-    return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(AppSpacing.md),
-        child: Row(
-          children: [
-            Container(
-              width: 40,
-              height: 40,
-              decoration: BoxDecoration(
-                color: colorScheme.primaryContainer,
-                borderRadius: BorderRadius.circular(AppRadius.sm),
-              ),
-              child: Icon(icon, color: colorScheme.onPrimaryContainer),
+    return Padding(
+      padding: const EdgeInsets.all(AppSpacing.md),
+      child: Row(
+        children: [
+          Container(
+            width: 40,
+            height: 40,
+            decoration: BoxDecoration(
+              color: colorScheme.primaryContainer,
+              borderRadius: BorderRadius.circular(AppRadius.sm),
             ),
-            const SizedBox(width: AppSpacing.md),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(
-                    label,
-                    style: theme.textTheme.bodySmall?.copyWith(
-                      color: colorScheme.onSurfaceVariant,
-                    ),
+            child: Icon(icon, color: colorScheme.onPrimaryContainer),
+          ),
+          const SizedBox(width: AppSpacing.md),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  label,
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    color: colorScheme.onSurfaceVariant,
                   ),
-                  Text(
-                    value,
-                    key: valueKey,
-                    style: theme.textTheme.bodyLarge?.copyWith(
-                      fontWeight: FontWeight.w600,
-                    ),
+                ),
+                Text(
+                  value,
+                  key: valueKey,
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                    fontWeight: FontWeight.w600,
                   ),
-                ],
-              ),
+                ),
+              ],
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

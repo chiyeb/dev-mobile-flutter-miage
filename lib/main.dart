@@ -208,34 +208,49 @@ class _LoginPageState extends State<LoginPage> {
                   mainAxisSize: MainAxisSize.min,
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Center(
-                      child: Container(
-                        width: 88,
-                        height: 88,
-                        decoration: BoxDecoration(
-                          color: colorScheme.primaryContainer,
-                          borderRadius: BorderRadius.circular(AppRadius.lg),
+                    Container(
+                      padding: const EdgeInsets.all(AppSpacing.lg),
+                      decoration: BoxDecoration(
+                        gradient: LinearGradient(
+                          begin: Alignment.topLeft,
+                          end: Alignment.bottomRight,
+                          colors: [colorScheme.primary, AppColors.blue],
                         ),
-                        child: Icon(
-                          Icons.local_activity,
-                          size: 44,
-                          color: colorScheme.onPrimaryContainer,
-                          semanticLabel: 'Logo $kAppTitle',
-                        ),
+                        borderRadius: BorderRadius.circular(AppRadius.lg),
                       ),
-                    ),
-                    const SizedBox(height: AppSpacing.lg),
-                    Text(
-                      'Bon retour parmi nous',
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.headlineSmall,
-                    ),
-                    const SizedBox(height: AppSpacing.sm),
-                    Text(
-                      'Connectez-vous pour découvrir et réserver vos activités.',
-                      textAlign: TextAlign.center,
-                      style: theme.textTheme.bodyMedium?.copyWith(
-                        color: colorScheme.onSurfaceVariant,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Container(
+                            width: 56,
+                            height: 56,
+                            decoration: BoxDecoration(
+                              color: Colors.white.withValues(alpha: 0.16),
+                              borderRadius: BorderRadius.circular(AppRadius.md),
+                            ),
+                            child: Icon(
+                              Icons.local_activity,
+                              size: 30,
+                              color: Colors.white,
+                              semanticLabel: 'Logo $kAppTitle',
+                            ),
+                          ),
+                          const SizedBox(height: AppSpacing.lg),
+                          Text(
+                            'Bon retour parmi nous',
+                            style: theme.textTheme.headlineSmall?.copyWith(
+                              color: Colors.white,
+                            ),
+                          ),
+                          const SizedBox(height: AppSpacing.xs),
+                          Text(
+                            'Connectez-vous pour découvrir et réserver vos '
+                            'activités.',
+                            style: theme.textTheme.bodyMedium?.copyWith(
+                              color: Colors.white.withValues(alpha: 0.9),
+                            ),
+                          ),
+                        ],
                       ),
                     ),
                     const SizedBox(height: AppSpacing.xl),
@@ -593,15 +608,14 @@ class ActivityListItem extends StatelessWidget {
       child: InkWell(
         onTap: onTap,
         child: Padding(
-          padding: const EdgeInsets.all(AppSpacing.sm),
+          padding: const EdgeInsets.all(AppSpacing.sm + 2),
           child: Row(
-            crossAxisAlignment: CrossAxisAlignment.center,
             children: [
               ClipRRect(
                 borderRadius: BorderRadius.circular(AppRadius.sm),
                 child: SizedBox(
-                  width: 100,
-                  height: 100,
+                  width: 96,
+                  height: 96,
                   child: ActivityImage(imageUrl: activity.imageUrl),
                 ),
               ),
@@ -641,17 +655,17 @@ class ActivityListItem extends StatelessWidget {
                     const SizedBox(height: AppSpacing.sm),
                     Container(
                       padding: const EdgeInsets.symmetric(
-                        horizontal: AppSpacing.sm + 2,
+                        horizontal: AppSpacing.sm + 4,
                         vertical: AppSpacing.xs,
                       ),
                       decoration: BoxDecoration(
-                        color: colorScheme.primaryContainer,
-                        borderRadius: BorderRadius.circular(AppRadius.sm),
+                        color: colorScheme.tertiary,
+                        borderRadius: BorderRadius.circular(AppRadius.lg),
                       ),
                       child: Text(
                         activity.formattedPrice,
                         style: theme.textTheme.titleSmall?.copyWith(
-                          color: colorScheme.onPrimaryContainer,
+                          color: colorScheme.onTertiary,
                           fontWeight: FontWeight.w800,
                         ),
                       ),
@@ -659,7 +673,19 @@ class ActivityListItem extends StatelessWidget {
                   ],
                 ),
               ),
-              Icon(Icons.chevron_right, color: colorScheme.onSurfaceVariant),
+              const SizedBox(width: AppSpacing.sm),
+              Container(
+                width: 36,
+                height: 36,
+                decoration: BoxDecoration(
+                  color: colorScheme.primaryContainer,
+                  shape: BoxShape.circle,
+                ),
+                child: Icon(
+                  Icons.chevron_right,
+                  color: colorScheme.onPrimaryContainer,
+                ),
+              ),
             ],
           ),
         ),

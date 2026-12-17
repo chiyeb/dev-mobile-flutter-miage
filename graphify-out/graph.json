@@ -1210,6 +1210,17 @@
       "source_location": "L5"
     },
     {
+      "id": "lib_cart_repository_cartrepository",
+      "label": "CartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "cartrepository",
+      "source_file": "lib/cart_repository.dart",
+      "source_location": "L84"
+    },
+    {
       "id": "lib_cart_repository_category",
       "label": "category",
       "_origin": "ast",
@@ -1252,6 +1263,17 @@
       "norm_label": "firestore",
       "source_file": "lib/cart_repository.dart",
       "source_location": "L106"
+    },
+    {
+      "id": "lib_cart_repository_firestorecartrepository",
+      "label": "FirestoreCartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "firestorecartrepository",
+      "source_file": "lib/cart_repository.dart",
+      "source_location": "L103"
     },
     {
       "id": "lib_cart_repository_formatprice",
@@ -1386,6 +1408,72 @@
       "source_location": "L71"
     },
     {
+      "id": "test_e2e_us3_e2e_test_fakecartrepository",
+      "label": "_FakeCartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakecartrepository",
+      "source_file": "test/e2e/us3_e2e_test.dart",
+      "source_location": "L39"
+    },
+    {
+      "id": "test_e2e_us4_e2e_test_fakecartrepository",
+      "label": "_FakeCartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakecartrepository",
+      "source_file": "test/e2e/us4_e2e_test.dart",
+      "source_location": "L39"
+    },
+    {
+      "id": "test_e2e_us5_e2e_test_fakecartrepository",
+      "label": "_FakeCartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakecartrepository",
+      "source_file": "test/e2e/us5_e2e_test.dart",
+      "source_location": "L86"
+    },
+    {
+      "id": "test_e2e_us6_e2e_test_fakecartrepository",
+      "label": "_FakeCartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakecartrepository",
+      "source_file": "test/e2e/us6_e2e_test.dart",
+      "source_location": "L72"
+    },
+    {
+      "id": "test_integration_us3_activity_detail_integration_test_fakecartrepository",
+      "label": "_FakeCartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakecartrepository",
+      "source_file": "test/integration/us3_activity_detail_integration_test.dart",
+      "source_location": "L24"
+    },
+    {
+      "id": "test_integration_us4_cart_integration_test_fakecartrepository",
+      "label": "_FakeCartRepository",
+      "_origin": "ast",
+      "community": 1,
+      "community_name": "cart_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakecartrepository",
+      "source_file": "test/integration/us4_cart_integration_test.dart",
+      "source_location": "L12"
+    },
+    {
       "id": "agents",
       "label": "AGENTS.md",
       "_origin": "ast",
@@ -1486,48 +1574,144 @@
       "label": "Agents IA",
       "_origin": "ast",
       "community": 100,
-      "community_name": "TP D\u00e9veloppement mobile MIAGE",
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "agents ia",
       "source_file": "README.md",
-      "source_location": "L20"
+      "source_location": "L105"
+    },
+    {
+      "id": "readme_compte_de_test",
+      "label": "Compte de test",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "compte de test",
+      "source_file": "README.md",
+      "source_location": "L34"
     },
     {
       "id": "readme_documentation",
       "label": "Documentation",
       "_origin": "ast",
       "community": 100,
-      "community_name": "TP D\u00e9veloppement mobile MIAGE",
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "documentation",
       "source_file": "README.md",
-      "source_location": "L14"
+      "source_location": "L99"
     },
     {
-      "id": "readme_d\u00e9marrer",
-      "label": "D\u00e9marrer",
+      "id": "readme_donn\u00e9es_firestore",
+      "label": "Donn\u00e9es Firestore",
       "_origin": "ast",
       "community": 100,
-      "community_name": "TP D\u00e9veloppement mobile MIAGE",
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "demarrer",
+      "norm_label": "donnees firestore",
+      "source_file": "README.md",
+      "source_location": "L70"
+    },
+    {
+      "id": "readme_d\u00e9pannage",
+      "label": "D\u00e9pannage",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "depannage",
+      "source_file": "README.md",
+      "source_location": "L92"
+    },
+    {
+      "id": "readme_lancer_l_application",
+      "label": "Lancer l'application",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "lancer l'application",
+      "source_file": "README.md",
+      "source_location": "L19"
+    },
+    {
+      "id": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "label": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "miactivite \u2014 tp developpement mobile miage",
+      "source_file": "README.md",
+      "source_location": "L1"
+    },
+    {
+      "id": "readme_mode_sombre",
+      "label": "Mode sombre",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "mode sombre",
+      "source_file": "README.md",
+      "source_location": "L66"
+    },
+    {
+      "id": "readme_parcours_conseill\u00e9",
+      "label": "Parcours conseill\u00e9",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "parcours conseille",
+      "source_file": "README.md",
+      "source_location": "L47"
+    },
+    {
+      "id": "readme_pr\u00e9requis",
+      "label": "Pr\u00e9requis",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "prerequis",
       "source_file": "README.md",
       "source_location": "L5"
     },
     {
-      "id": "readme_tp_d\u00e9veloppement_mobile_miage",
-      "label": "TP D\u00e9veloppement mobile MIAGE",
+      "id": "readme_structure",
+      "label": "Structure",
       "_origin": "ast",
       "community": 100,
-      "community_name": "TP D\u00e9veloppement mobile MIAGE",
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
       "file_type": "document",
       "node_kind": "heading",
-      "norm_label": "tp developpement mobile miage",
+      "norm_label": "structure",
       "source_file": "README.md",
-      "source_location": "L1"
+      "source_location": "L80"
+    },
+    {
+      "id": "readme_tests",
+      "label": "Tests",
+      "_origin": "ast",
+      "community": 100,
+      "community_name": "Miactivit\u00e9 \u2014 TP D\u00e9veloppement mobile MIAGE",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "tests",
+      "source_file": "README.md",
+      "source_location": "L57"
     },
     {
       "id": "android_app_src_main_kotlin_com_example_dev_mobile_flutter_miage_mainactivity",
@@ -2160,114 +2344,56 @@
       "source_location": "L18"
     },
     {
-      "id": "lib_main_loginpage",
-      "label": "LoginPage",
+      "id": "docs_us_us_01_interface_de_login",
+      "label": "US-01-Interface-de-login.md",
       "_origin": "ast",
       "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "loginpage",
-      "source_file": "lib/main.dart",
-      "source_location": "L83"
+      "community_name": "[MVP] Interface de login",
+      "file_type": "document",
+      "frontmatter": {
+        "id": "US#1",
+        "mvp": "true"
+      },
+      "node_kind": "page",
+      "norm_label": "us-01-interface-de-login.md",
+      "source_file": ".docs/US/US-01-Interface-de-login.md",
+      "source_location": "L1"
     },
     {
-      "id": "lib_main_loginpagestate",
-      "label": "_LoginPageState",
+      "id": "docs_us_us_01_interface_de_login_crit\u00e8res_d_acceptation",
+      "label": "Crit\u00e8res d\u2019acceptation",
       "_origin": "ast",
       "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "_loginpagestate",
-      "source_file": "lib/main.dart",
-      "source_location": "L105"
+      "community_name": "[MVP] Interface de login",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "criteres d\u2019acceptation",
+      "source_file": ".docs/US/US-01-Interface-de-login.md",
+      "source_location": "L10"
     },
     {
-      "id": "lib_main_nextpage",
-      "label": "NextPage",
+      "id": "docs_us_us_01_interface_de_login_mvp_interface_de_login",
+      "label": "[MVP] Interface de login",
       "_origin": "ast",
       "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "nextpage",
-      "source_file": "lib/main.dart",
-      "source_location": "L314"
+      "community_name": "[MVP] Interface de login",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "[mvp] interface de login",
+      "source_file": ".docs/US/US-01-Interface-de-login.md",
+      "source_location": "L6"
     },
     {
-      "id": "lib_main_nextpagestate",
-      "label": "_NextPageState",
+      "id": "docs_us_us_01_interface_de_login_source",
+      "label": "Source",
       "_origin": "ast",
       "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "_nextpagestate",
-      "source_file": "lib/main.dart",
-      "source_location": "L338"
-    },
-    {
-      "id": "lib_pages_add_activity_page_addactivitypage",
-      "label": "AddActivityPage",
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "addactivitypage",
-      "source_file": "lib/pages/add_activity_page.dart",
-      "source_location": "L9"
-    },
-    {
-      "id": "lib_pages_add_activity_page_addactivitypagestate",
-      "label": "_AddActivityPageState",
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "_addactivitypagestate",
-      "source_file": "lib/pages/add_activity_page.dart",
-      "source_location": "L25"
-    },
-    {
-      "id": "lib_pages_profile_page_profilepage",
-      "label": "ProfilePage",
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "profilepage",
-      "source_file": "lib/pages/profile_page.dart",
-      "source_location": "L8"
-    },
-    {
-      "id": "lib_pages_profile_page_profilepagestate",
-      "label": "_ProfilePageState",
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "_profilepagestate",
-      "source_file": "lib/pages/profile_page.dart",
-      "source_location": "L28"
-    },
-    {
-      "id": "state",
-      "label": "State",
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "state",
-      "source_file": null,
-      "source_location": null
-    },
-    {
-      "id": "statefulwidget",
-      "label": "StatefulWidget",
-      "_origin": "ast",
-      "community": 25,
-      "community_name": "State",
-      "file_type": "code",
-      "norm_label": "statefulwidget",
-      "source_file": null,
-      "source_location": null
+      "community_name": "[MVP] Interface de login",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "source",
+      "source_file": ".docs/US/US-01-Interface-de-login.md",
+      "source_location": "L19"
     },
     {
       "id": "lib_main_activitylistitem",
@@ -2278,7 +2404,7 @@
       "file_type": "code",
       "norm_label": "activitylistitem",
       "source_file": "lib/main.dart",
-      "source_location": "L560"
+      "source_location": "L592"
     },
     {
       "id": "lib_main_myapp",
@@ -2300,7 +2426,7 @@
       "file_type": "code",
       "norm_label": "_infotile",
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L189"
+      "source_location": "L198"
     },
     {
       "id": "lib_pages_cart_page_cartitemcard",
@@ -2311,18 +2437,7 @@
       "file_type": "code",
       "norm_label": "_cartitemcard",
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L182"
-    },
-    {
-      "id": "lib_widgets_activity_image_activityimage",
-      "label": "ActivityImage",
-      "_origin": "ast",
-      "community": 26,
-      "community_name": "StatelessWidget",
-      "file_type": "code",
-      "norm_label": "activityimage",
-      "source_file": "lib/widgets/activity_image.dart",
-      "source_location": "L5"
+      "source_location": "L195"
     },
     {
       "id": "lib_widgets_state_message_statemessage",
@@ -2366,7 +2481,7 @@
       "file_type": "code",
       "norm_label": "appcolors",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L6"
+      "source_location": "L7"
     },
     {
       "id": "lib_theme_app_theme_appradius",
@@ -2377,7 +2492,18 @@
       "file_type": "code",
       "norm_label": "appradius",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L19"
+      "source_location": "L26"
+    },
+    {
+      "id": "lib_theme_app_theme_appshadow",
+      "label": "appShadow",
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "app_theme.dart",
+      "file_type": "code",
+      "norm_label": "appshadow",
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L33"
     },
     {
       "id": "lib_theme_app_theme_appspacing",
@@ -2388,7 +2514,7 @@
       "file_type": "code",
       "norm_label": "appspacing",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L11"
+      "source_location": "L18"
     },
     {
       "id": "lib_theme_app_theme_apptheme",
@@ -2399,7 +2525,18 @@
       "file_type": "code",
       "norm_label": "apptheme",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L28"
+      "source_location": "L44"
+    },
+    {
+      "id": "lib_theme_app_theme_blue",
+      "label": "blue",
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "app_theme.dart",
+      "file_type": "code",
+      "norm_label": "blue",
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L9"
     },
     {
       "id": "lib_theme_app_theme_build",
@@ -2410,7 +2547,7 @@
       "file_type": "code",
       "norm_label": "_build",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L32"
+      "source_location": "L48"
     },
     {
       "id": "lib_theme_app_theme_dark",
@@ -2421,18 +2558,7 @@
       "file_type": "code",
       "norm_label": "dark",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L30"
-    },
-    {
-      "id": "lib_theme_app_theme_indigo",
-      "label": "indigo",
-      "_origin": "ast",
-      "community": 27,
-      "community_name": "app_theme.dart",
-      "file_type": "code",
-      "norm_label": "indigo",
-      "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L7"
+      "source_location": "L46"
     },
     {
       "id": "lib_theme_app_theme_kcontentmaxwidth",
@@ -2443,7 +2569,7 @@
       "file_type": "code",
       "norm_label": "kcontentmaxwidth",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L26"
+      "source_location": "L42"
     },
     {
       "id": "lib_theme_app_theme_lg",
@@ -2454,7 +2580,7 @@
       "file_type": "code",
       "norm_label": "lg",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L15"
+      "source_location": "L22"
     },
     {
       "id": "lib_theme_app_theme_light",
@@ -2465,7 +2591,7 @@
       "file_type": "code",
       "norm_label": "light",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L29"
+      "source_location": "L45"
     },
     {
       "id": "lib_theme_app_theme_md",
@@ -2476,7 +2602,18 @@
       "file_type": "code",
       "norm_label": "md",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L14"
+      "source_location": "L21"
+    },
+    {
+      "id": "lib_theme_app_theme_navy",
+      "label": "navy",
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "app_theme.dart",
+      "file_type": "code",
+      "norm_label": "navy",
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L8"
     },
     {
       "id": "lib_theme_app_theme_orange",
@@ -2487,7 +2624,51 @@
       "file_type": "code",
       "norm_label": "orange",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L8"
+      "source_location": "L11"
+    },
+    {
+      "id": "lib_theme_app_theme_slate200",
+      "label": "slate200",
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "app_theme.dart",
+      "file_type": "code",
+      "norm_label": "slate200",
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L13"
+    },
+    {
+      "id": "lib_theme_app_theme_slate50",
+      "label": "slate50",
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "app_theme.dart",
+      "file_type": "code",
+      "norm_label": "slate50",
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L12"
+    },
+    {
+      "id": "lib_theme_app_theme_slate600",
+      "label": "slate600",
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "app_theme.dart",
+      "file_type": "code",
+      "norm_label": "slate600",
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L14"
+    },
+    {
+      "id": "lib_theme_app_theme_slate900",
+      "label": "slate900",
+      "_origin": "ast",
+      "community": 27,
+      "community_name": "app_theme.dart",
+      "file_type": "code",
+      "norm_label": "slate900",
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L15"
     },
     {
       "id": "lib_theme_app_theme_sm",
@@ -2498,7 +2679,7 @@
       "file_type": "code",
       "norm_label": "sm",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L13"
+      "source_location": "L20"
     },
     {
       "id": "lib_theme_app_theme_xl",
@@ -2509,7 +2690,7 @@
       "file_type": "code",
       "norm_label": "xl",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L16"
+      "source_location": "L23"
     },
     {
       "id": "lib_theme_app_theme_xs",
@@ -2520,7 +2701,7 @@
       "file_type": "code",
       "norm_label": "xs",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L12"
+      "source_location": "L19"
     },
     {
       "id": "static_const_color",
@@ -2545,15 +2726,26 @@
       "source_location": null
     },
     {
-      "id": "static_themedata_get",
-      "label": "static ThemeData get",
+      "id": "static_final_themedata",
+      "label": "static final ThemeData",
       "_origin": "ast",
       "community": 27,
       "community_name": "app_theme.dart",
       "file_type": "code",
-      "norm_label": "static themedata get",
+      "norm_label": "static final themedata",
       "source_file": null,
       "source_location": null
+    },
+    {
+      "id": "lib_auth_repository_appuser",
+      "label": "AppUser",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "appuser",
+      "source_file": "lib/auth_repository.dart",
+      "source_location": "L49"
     },
     {
       "id": "lib_pages_profile_page",
@@ -2787,6 +2979,28 @@
       "source_location": "L33"
     },
     {
+      "id": "lib_pages_profile_page_profilepage",
+      "label": "ProfilePage",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "profilepage",
+      "source_file": "lib/pages/profile_page.dart",
+      "source_location": "L8"
+    },
+    {
+      "id": "lib_pages_profile_page_profilepagestate",
+      "label": "_ProfilePageState",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "_profilepagestate",
+      "source_file": "lib/pages/profile_page.dart",
+      "source_location": "L28"
+    },
+    {
       "id": "lib_pages_profile_page_showsnackbar",
       "label": "_showSnackBar",
       "_origin": "ast",
@@ -2820,6 +3034,149 @@
       "source_location": "L19"
     },
     {
+      "id": "package_dev_mobile_flutter_miage_pages_profile_page_dart",
+      "label": "package:dev_mobile_flutter_miage/pages/profile_page.dart",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "package:dev_mobile_flutter_miage/pages/profile_page.dart",
+      "source_file": null,
+      "source_location": null
+    },
+    {
+      "id": "package_dev_mobile_flutter_miage_user_repository_dart",
+      "label": "package:dev_mobile_flutter_miage/user_repository.dart",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "package:dev_mobile_flutter_miage/user_repository.dart",
+      "source_file": null,
+      "source_location": null
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test",
+      "label": "us5_profile_integration_test.dart",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "us5_profile_integration_test.dart",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": null
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_fetchcallcount",
+      "label": "fetchCallCount",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "fetchcallcount",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L17"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_fetchuser",
+      "label": "fetchUser",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "fetchuser",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L22"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_initialuser",
+      "label": "initialUser",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "initialuser",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L42"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_lastupdateduser",
+      "label": "lastUpdatedUser",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "lastupdateduser",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L19"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_main",
+      "label": "main",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "main",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L41"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_storeduser",
+      "label": "storedUser",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "storeduser",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L14"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_throwonfetch",
+      "label": "throwOnFetch",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "throwonfetch",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L15"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_throwonupdate",
+      "label": "throwOnUpdate",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "throwonupdate",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L16"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_updatecallcount",
+      "label": "updateCallCount",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "updatecallcount",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L18"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_updateuser",
+      "label": "updateUser",
+      "_origin": "ast",
+      "community": 28,
+      "community_name": "profile_page.dart",
+      "file_type": "code",
+      "norm_label": "updateuser",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L31"
+    },
+    {
       "id": "valuechanged",
       "label": "ValueChanged",
       "_origin": "ast",
@@ -2851,6 +3208,28 @@
       "norm_label": "activityrepository",
       "source_file": "lib/pages/add_activity_page.dart",
       "source_location": "L17"
+    },
+    {
+      "id": "lib_pages_add_activity_page_addactivitypage",
+      "label": "AddActivityPage",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "add_activity_page.dart",
+      "file_type": "code",
+      "norm_label": "addactivitypage",
+      "source_file": "lib/pages/add_activity_page.dart",
+      "source_location": "L9"
+    },
+    {
+      "id": "lib_pages_add_activity_page_addactivitypagestate",
+      "label": "_AddActivityPageState",
+      "_origin": "ast",
+      "community": 29,
+      "community_name": "add_activity_page.dart",
+      "file_type": "code",
+      "norm_label": "_addactivitypagestate",
+      "source_file": "lib/pages/add_activity_page.dart",
+      "source_location": "L25"
     },
     {
       "id": "lib_pages_add_activity_page_build",
@@ -3279,7 +3658,7 @@
       "file_type": "code",
       "norm_label": "defaultactivityimageclassifier",
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L397"
+      "source_location": "L394"
     },
     {
       "id": "lib_image_classifier_detectimagemimetype",
@@ -3290,7 +3669,7 @@
       "file_type": "code",
       "norm_label": "detectimagemimetype",
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L361"
+      "source_location": "L358"
     },
     {
       "id": "lib_image_classifier_fallback",
@@ -3301,7 +3680,7 @@
       "file_type": "code",
       "norm_label": "fallback",
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L403"
+      "source_location": "L400"
     },
     {
       "id": "lib_image_classifier_fromlabels",
@@ -3312,7 +3691,7 @@
       "file_type": "code",
       "norm_label": "fromlabels",
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L319"
+      "source_location": "L316"
     },
     {
       "id": "lib_image_classifier_heuristicactivityimageclassifier",
@@ -3323,7 +3702,7 @@
       "file_type": "code",
       "norm_label": "heuristicactivityimageclassifier",
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L334"
+      "source_location": "L331"
     },
     {
       "id": "lib_image_classifier_kactivitycategories",
@@ -3411,7 +3790,7 @@
       "file_type": "code",
       "norm_label": "webtimeout",
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L404"
+      "source_location": "L401"
     },
     {
       "id": "package_dev_mobile_flutter_miage_image_classifier_stub_dart",
@@ -3458,6 +3837,28 @@
       "source_location": "L69"
     },
     {
+      "id": "firebasefirestore",
+      "label": "FirebaseFirestore?",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "firebasefirestore?",
+      "source_file": null,
+      "source_location": null
+    },
+    {
+      "id": "firebasefirestore_get",
+      "label": "FirebaseFirestore get",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "firebasefirestore get",
+      "source_file": null,
+      "source_location": null
+    },
+    {
       "id": "lib_activity_repository",
       "label": "activity_repository.dart",
       "_origin": "ast",
@@ -3478,6 +3879,17 @@
       "norm_label": "activity",
       "source_file": "lib/activity_repository.dart",
       "source_location": "L3"
+    },
+    {
+      "id": "lib_activity_repository_activityrepository",
+      "label": "ActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "activityrepository",
+      "source_file": "lib/activity_repository.dart",
+      "source_location": "L70"
     },
     {
       "id": "lib_activity_repository_addactivity",
@@ -3533,6 +3945,17 @@
       "norm_label": "firestore",
       "source_file": "lib/activity_repository.dart",
       "source_location": "L78"
+    },
+    {
+      "id": "lib_activity_repository_firestoreactivityrepository",
+      "label": "FirestoreActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "firestoreactivityrepository",
+      "source_file": "lib/activity_repository.dart",
+      "source_location": "L75"
     },
     {
       "id": "lib_activity_repository_fromfirestore",
@@ -3621,6 +4044,215 @@
       "norm_label": "tofirestoremap",
       "source_file": "lib/activity_repository.dart",
       "source_location": "L58"
+    },
+    {
+      "id": "lib_user_repository",
+      "label": "user_repository.dart",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "user_repository.dart",
+      "source_file": "lib/user_repository.dart",
+      "source_location": null
+    },
+    {
+      "id": "lib_user_repository_db",
+      "label": "_db",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_db",
+      "source_file": "lib/user_repository.dart",
+      "source_location": "L16"
+    },
+    {
+      "id": "lib_user_repository_fetchuser",
+      "label": "fetchUser",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "fetchuser",
+      "source_file": "lib/user_repository.dart",
+      "source_location": "L6"
+    },
+    {
+      "id": "lib_user_repository_firestore",
+      "label": "firestore",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "firestore",
+      "source_file": "lib/user_repository.dart",
+      "source_location": "L14"
+    },
+    {
+      "id": "lib_user_repository_firestoreuserrepository",
+      "label": "FirestoreUserRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "firestoreuserrepository",
+      "source_file": "lib/user_repository.dart",
+      "source_location": "L11"
+    },
+    {
+      "id": "lib_user_repository_updateuser",
+      "label": "updateUser",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "updateuser",
+      "source_file": "lib/user_repository.dart",
+      "source_location": "L8"
+    },
+    {
+      "id": "lib_user_repository_userrepository",
+      "label": "UserRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "userrepository",
+      "source_file": "lib/user_repository.dart",
+      "source_location": "L5"
+    },
+    {
+      "id": "package_cloud_firestore_cloud_firestore_dart",
+      "label": "package:cloud_firestore/cloud_firestore.dart",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "package:cloud_firestore/cloud_firestore.dart",
+      "source_file": null,
+      "source_location": null
+    },
+    {
+      "id": "test_e2e_us3_e2e_test_fakeactivityrepository",
+      "label": "_FakeActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeactivityrepository",
+      "source_file": "test/e2e/us3_e2e_test.dart",
+      "source_location": "L27"
+    },
+    {
+      "id": "test_e2e_us4_e2e_test_fakeactivityrepository",
+      "label": "_FakeActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeactivityrepository",
+      "source_file": "test/e2e/us4_e2e_test.dart",
+      "source_location": "L27"
+    },
+    {
+      "id": "test_e2e_us5_e2e_test_fakeactivityrepository",
+      "label": "_FakeActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeactivityrepository",
+      "source_file": "test/e2e/us5_e2e_test.dart",
+      "source_location": "L68"
+    },
+    {
+      "id": "test_e2e_us5_e2e_test_fakeuserrepository",
+      "label": "_FakeUserRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeuserrepository",
+      "source_file": "test/e2e/us5_e2e_test.dart",
+      "source_location": "L52"
+    },
+    {
+      "id": "test_e2e_us6_e2e_test_fakeactivityrepository",
+      "label": "_FakeActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeactivityrepository",
+      "source_file": "test/e2e/us6_e2e_test.dart",
+      "source_location": "L46"
+    },
+    {
+      "id": "test_e2e_us6_e2e_test_fakeuserrepository",
+      "label": "_FakeUserRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeuserrepository",
+      "source_file": "test/e2e/us6_e2e_test.dart",
+      "source_location": "L34"
+    },
+    {
+      "id": "test_integration_us3_activity_detail_integration_test_fakeactivityrepository",
+      "label": "_FakeActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeactivityrepository",
+      "source_file": "test/integration/us3_activity_detail_integration_test.dart",
+      "source_location": "L12"
+    },
+    {
+      "id": "test_integration_us5_profile_integration_test_fakeuserrepository",
+      "label": "FakeUserRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "fakeuserrepository",
+      "source_file": "test/integration/us5_profile_integration_test.dart",
+      "source_location": "L7"
+    },
+    {
+      "id": "test_integration_us6_add_activity_integration_test_fakeactivityrepository",
+      "label": "_FakeActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeactivityrepository",
+      "source_file": "test/integration/us6_add_activity_integration_test.dart",
+      "source_location": "L17"
+    },
+    {
+      "id": "test_integration_us6_add_activity_integration_test_fakeuserrepository",
+      "label": "_FakeUserRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "_fakeuserrepository",
+      "source_file": "test/integration/us6_add_activity_integration_test.dart",
+      "source_location": "L48"
+    },
+    {
+      "id": "test_widget_test_fakeactivityrepository",
+      "label": "FakeActivityRepository",
+      "_origin": "ast",
+      "community": 31,
+      "community_name": "activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "fakeactivityrepository",
+      "source_file": "test/widget_test.dart",
+      "source_location": "L23"
     },
     {
       "id": "completer",
@@ -3950,7 +4582,7 @@
       "file_type": "code",
       "norm_label": "isremoving",
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L191"
+      "source_location": "L204"
     },
     {
       "id": "lib_pages_cart_page_item",
@@ -3961,7 +4593,7 @@
       "file_type": "code",
       "norm_label": "item",
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L190"
+      "source_location": "L203"
     },
     {
       "id": "lib_pages_cart_page_items",
@@ -3994,7 +4626,7 @@
       "file_type": "code",
       "norm_label": "onremove",
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L192"
+      "source_location": "L205"
     },
     {
       "id": "lib_pages_cart_page_onremoveitem",
@@ -4239,6 +4871,17 @@
       "source_location": "L51"
     },
     {
+      "id": "uint8list",
+      "label": "Uint8List",
+      "_origin": "ast",
+      "community": 34,
+      "community_name": "us6_add_activity_integration_test.dart",
+      "file_type": "code",
+      "norm_label": "uint8list",
+      "source_file": null,
+      "source_location": null
+    },
+    {
       "id": "test_e2e_us6_e2e_test",
       "label": "us6_e2e_test.dart",
       "_origin": "ast",
@@ -4478,18 +5121,7 @@
       "file_type": "code",
       "norm_label": "datauri",
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L53"
-    },
-    {
-      "id": "lib_image_picker_service_defaultimagepickerservice",
-      "label": "DefaultImagePickerService",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "image_picker_service.dart",
-      "file_type": "code",
-      "norm_label": "defaultimagepickerservice",
-      "source_file": "lib/image_picker_service.dart",
-      "source_location": "L62"
+      "source_location": "L50"
     },
     {
       "id": "lib_image_picker_service_encoded",
@@ -4500,7 +5132,7 @@
       "file_type": "code",
       "norm_label": "encoded",
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L52"
+      "source_location": "L49"
     },
     {
       "id": "lib_image_picker_service_encodeimagetodatauri",
@@ -4523,17 +5155,6 @@
       "norm_label": "filename",
       "source_file": "lib/image_picker_service.dart",
       "source_location": "L16"
-    },
-    {
-      "id": "lib_image_picker_service_imagepickerservice",
-      "label": "ImagePickerService",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "image_picker_service.dart",
-      "file_type": "code",
-      "norm_label": "imagepickerservice",
-      "source_file": "lib/image_picker_service.dart",
-      "source_location": "L20"
     },
     {
       "id": "lib_image_picker_service_inferimagemimetype",
@@ -4599,7 +5220,7 @@
       "file_type": "code",
       "norm_label": "picker",
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L65"
+      "source_location": "L62"
     },
     {
       "id": "lib_image_picker_service_pickimage",
@@ -4631,39 +5252,6 @@
       "community_name": "image_picker_service.dart",
       "file_type": "code",
       "norm_label": "return",
-      "source_file": null,
-      "source_location": null
-    },
-    {
-      "id": "test_e2e_us6_e2e_test_fakeimagepickerservice",
-      "label": "_FakeImagePickerService",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "image_picker_service.dart",
-      "file_type": "code",
-      "norm_label": "_fakeimagepickerservice",
-      "source_file": "test/e2e/us6_e2e_test.dart",
-      "source_location": "L91"
-    },
-    {
-      "id": "test_integration_us6_add_activity_integration_test_fakeimagepickerservice",
-      "label": "_FakeImagePickerService",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "image_picker_service.dart",
-      "file_type": "code",
-      "norm_label": "_fakeimagepickerservice",
-      "source_file": "test/integration/us6_add_activity_integration_test.dart",
-      "source_location": "L60"
-    },
-    {
-      "id": "uint8list",
-      "label": "Uint8List",
-      "_origin": "ast",
-      "community": 36,
-      "community_name": "image_picker_service.dart",
-      "file_type": "code",
-      "norm_label": "uint8list",
       "source_file": null,
       "source_location": null
     },
@@ -5762,13 +6350,13 @@
       "source_location": "L53"
     },
     {
-      "id": "list",
-      "label": "List",
+      "id": "package_dev_mobile_flutter_miage_main_dart",
+      "label": "package:dev_mobile_flutter_miage/main.dart",
       "_origin": "ast",
       "community": 41,
       "community_name": "us3_e2e_test.dart",
       "file_type": "code",
-      "norm_label": "list",
+      "norm_label": "package:dev_mobile_flutter_miage/main.dart",
       "source_file": null,
       "source_location": null
     },
@@ -6001,7 +6589,7 @@
       "file_type": "code",
       "norm_label": "icon",
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L197"
+      "source_location": "L206"
     },
     {
       "id": "lib_pages_activity_detail_page_isadding",
@@ -6023,7 +6611,7 @@
       "file_type": "code",
       "norm_label": "label",
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L198"
+      "source_location": "L207"
     },
     {
       "id": "lib_pages_activity_detail_page_onaddtocart",
@@ -6056,7 +6644,7 @@
       "file_type": "code",
       "norm_label": "value",
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L199"
+      "source_location": "L208"
     },
     {
       "id": "lib_pages_activity_detail_page_valuekey",
@@ -6067,7 +6655,7 @@
       "file_type": "code",
       "norm_label": "valuekey",
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L200"
+      "source_location": "L209"
     },
     {
       "id": "package_dev_mobile_flutter_miage_widgets_activity_image_dart",
@@ -6085,7 +6673,7 @@
       "label": "DocumentSnapshot",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "documentsnapshot",
       "source_file": null,
@@ -6096,9 +6684,20 @@
       "label": "Map",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "map",
+      "source_file": null,
+      "source_location": null
+    },
+    {
+      "id": "package_dev_mobile_flutter_miage_activity_repository_dart",
+      "label": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "_origin": "ast",
+      "community": 43,
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "file_type": "code",
+      "norm_label": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "source_file": null,
       "source_location": null
     },
@@ -6107,7 +6706,7 @@
       "label": "String get",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "string get",
       "source_file": null,
@@ -6118,7 +6717,7 @@
       "label": "us3_cart_model_test.dart",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "us3_cart_model_test.dart",
       "source_file": "test/unit/us3_cart_model_test.dart",
@@ -6129,7 +6728,7 @@
       "label": "_data",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "_data",
       "source_file": "test/unit/us3_cart_model_test.dart",
@@ -6140,7 +6739,7 @@
       "label": "_FakeDocumentSnapshot",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "_fakedocumentsnapshot",
       "source_file": "test/unit/us3_cart_model_test.dart",
@@ -6151,7 +6750,7 @@
       "label": "_id",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "_id",
       "source_file": "test/unit/us3_cart_model_test.dart",
@@ -6162,7 +6761,7 @@
       "label": "main",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "main",
       "source_file": "test/unit/us3_cart_model_test.dart",
@@ -6173,7 +6772,7 @@
       "label": "noSuchMethod",
       "_origin": "ast",
       "community": 43,
-      "community_name": "us3_cart_model_test.dart",
+      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
       "file_type": "code",
       "norm_label": "nosuchmethod",
       "source_file": "test/unit/us3_cart_model_test.dart",
@@ -6345,24 +6944,24 @@
       "source_location": "L4"
     },
     {
-      "id": "formatexception",
-      "label": "FormatException",
+      "id": "dart_typed_data",
+      "label": "dart:typed_data",
       "_origin": "ast",
       "community": 46,
-      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "community_name": "us6_activity_classifier_test.dart",
       "file_type": "code",
-      "norm_label": "formatexception",
+      "norm_label": "dart:typed_data",
       "source_file": null,
       "source_location": null
     },
     {
-      "id": "package_dev_mobile_flutter_miage_activity_repository_dart",
-      "label": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "id": "formatexception",
+      "label": "FormatException",
       "_origin": "ast",
       "community": 46,
-      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "community_name": "us6_activity_classifier_test.dart",
       "file_type": "code",
-      "norm_label": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "norm_label": "formatexception",
       "source_file": null,
       "source_location": null
     },
@@ -6371,7 +6970,7 @@
       "label": "package:dev_mobile_flutter_miage/image_classifier.dart",
       "_origin": "ast",
       "community": 46,
-      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "community_name": "us6_activity_classifier_test.dart",
       "file_type": "code",
       "norm_label": "package:dev_mobile_flutter_miage/image_classifier.dart",
       "source_file": null,
@@ -6382,7 +6981,7 @@
       "label": "package:dev_mobile_flutter_miage/image_picker_service.dart",
       "_origin": "ast",
       "community": 46,
-      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "community_name": "us6_activity_classifier_test.dart",
       "file_type": "code",
       "norm_label": "package:dev_mobile_flutter_miage/image_picker_service.dart",
       "source_file": null,
@@ -6393,7 +6992,7 @@
       "label": "us6_activity_classifier_test.dart",
       "_origin": "ast",
       "community": 46,
-      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "community_name": "us6_activity_classifier_test.dart",
       "file_type": "code",
       "norm_label": "us6_activity_classifier_test.dart",
       "source_file": "test/unit/us6_activity_classifier_test.dart",
@@ -6404,22 +7003,11 @@
       "label": "main",
       "_origin": "ast",
       "community": 46,
-      "community_name": "package:dev_mobile_flutter_miage/activity_repository.dart",
+      "community_name": "us6_activity_classifier_test.dart",
       "file_type": "code",
       "norm_label": "main",
       "source_file": "test/unit/us6_activity_classifier_test.dart",
       "source_location": "L8"
-    },
-    {
-      "id": "dart_typed_data",
-      "label": "dart:typed_data",
-      "_origin": "ast",
-      "community": 47,
-      "community_name": "package:flutter/material.dart",
-      "file_type": "code",
-      "norm_label": "dart:typed_data",
-      "source_file": null,
-      "source_location": null
     },
     {
       "id": "lib_widgets_activity_image",
@@ -6433,6 +7021,17 @@
       "source_location": null
     },
     {
+      "id": "lib_widgets_activity_image_activityimage",
+      "label": "ActivityImage",
+      "_origin": "ast",
+      "community": 47,
+      "community_name": "package:flutter/material.dart",
+      "file_type": "code",
+      "norm_label": "activityimage",
+      "source_file": "lib/widgets/activity_image.dart",
+      "source_location": "L5"
+    },
+    {
       "id": "lib_widgets_activity_image_build",
       "label": "build",
       "_origin": "ast",
@@ -6441,7 +7040,7 @@
       "file_type": "code",
       "norm_label": "build",
       "source_file": "lib/widgets/activity_image.dart",
-      "source_location": "L30"
+      "source_location": "L27"
     },
     {
       "id": "lib_widgets_activity_image_buildplaceholder",
@@ -6474,7 +7073,7 @@
       "file_type": "code",
       "norm_label": "_trydecodedatauri",
       "source_file": "lib/widgets/activity_image.dart",
-      "source_location": "L20"
+      "source_location": "L17"
     },
     {
       "id": "package_flutter_material_dart",
@@ -6488,158 +7087,48 @@
       "source_location": null
     },
     {
-      "id": "lib_auth_repository_appuser",
-      "label": "AppUser",
+      "id": "lib_image_picker_service_defaultimagepickerservice",
+      "label": "DefaultImagePickerService",
       "_origin": "ast",
       "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
+      "community_name": "ImagePickerService",
       "file_type": "code",
-      "norm_label": "appuser",
-      "source_file": "lib/auth_repository.dart",
-      "source_location": "L49"
+      "norm_label": "defaultimagepickerservice",
+      "source_file": "lib/image_picker_service.dart",
+      "source_location": "L59"
     },
     {
-      "id": "package_dev_mobile_flutter_miage_pages_profile_page_dart",
-      "label": "package:dev_mobile_flutter_miage/pages/profile_page.dart",
+      "id": "lib_image_picker_service_imagepickerservice",
+      "label": "ImagePickerService",
       "_origin": "ast",
       "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
+      "community_name": "ImagePickerService",
       "file_type": "code",
-      "norm_label": "package:dev_mobile_flutter_miage/pages/profile_page.dart",
-      "source_file": null,
-      "source_location": null
+      "norm_label": "imagepickerservice",
+      "source_file": "lib/image_picker_service.dart",
+      "source_location": "L20"
     },
     {
-      "id": "package_dev_mobile_flutter_miage_user_repository_dart",
-      "label": "package:dev_mobile_flutter_miage/user_repository.dart",
+      "id": "test_e2e_us6_e2e_test_fakeimagepickerservice",
+      "label": "_FakeImagePickerService",
       "_origin": "ast",
       "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
+      "community_name": "ImagePickerService",
       "file_type": "code",
-      "norm_label": "package:dev_mobile_flutter_miage/user_repository.dart",
-      "source_file": null,
-      "source_location": null
+      "norm_label": "_fakeimagepickerservice",
+      "source_file": "test/e2e/us6_e2e_test.dart",
+      "source_location": "L91"
     },
     {
-      "id": "test_integration_us5_profile_integration_test",
-      "label": "us5_profile_integration_test.dart",
+      "id": "test_integration_us6_add_activity_integration_test_fakeimagepickerservice",
+      "label": "_FakeImagePickerService",
       "_origin": "ast",
       "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
+      "community_name": "ImagePickerService",
       "file_type": "code",
-      "norm_label": "us5_profile_integration_test.dart",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": null
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_fetchcallcount",
-      "label": "fetchCallCount",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "fetchcallcount",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L17"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_fetchuser",
-      "label": "fetchUser",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "fetchuser",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L22"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_initialuser",
-      "label": "initialUser",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "initialuser",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L42"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_lastupdateduser",
-      "label": "lastUpdatedUser",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "lastupdateduser",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L19"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_main",
-      "label": "main",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "main",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L41"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_storeduser",
-      "label": "storedUser",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "storeduser",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L14"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_throwonfetch",
-      "label": "throwOnFetch",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "throwonfetch",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L15"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_throwonupdate",
-      "label": "throwOnUpdate",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "throwonupdate",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L16"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_updatecallcount",
-      "label": "updateCallCount",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "updatecallcount",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L18"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_updateuser",
-      "label": "updateUser",
-      "_origin": "ast",
-      "community": 48,
-      "community_name": "us5_profile_integration_test.dart",
-      "file_type": "code",
-      "norm_label": "updateuser",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L31"
+      "norm_label": "_fakeimagepickerservice",
+      "source_file": "test/integration/us6_add_activity_integration_test.dart",
+      "source_location": "L60"
     },
     {
       "id": "lib_image_classifier_stub",
@@ -6697,13 +7186,13 @@
       "source_location": null
     },
     {
-      "id": "package_dev_mobile_flutter_miage_main_dart",
-      "label": "package:dev_mobile_flutter_miage/main.dart",
+      "id": "list",
+      "label": "List",
       "_origin": "ast",
       "community": 5,
       "community_name": "widget_test.dart",
       "file_type": "code",
-      "norm_label": "package:dev_mobile_flutter_miage/main.dart",
+      "norm_label": "list",
       "source_file": null,
       "source_location": null
     },
@@ -6805,347 +7294,6 @@
       "norm_label": "string?",
       "source_file": null,
       "source_location": null
-    },
-    {
-      "id": "lib_activity_repository_activityrepository",
-      "label": "ActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "activityrepository",
-      "source_file": "lib/activity_repository.dart",
-      "source_location": "L70"
-    },
-    {
-      "id": "lib_activity_repository_firestoreactivityrepository",
-      "label": "FirestoreActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "firestoreactivityrepository",
-      "source_file": "lib/activity_repository.dart",
-      "source_location": "L75"
-    },
-    {
-      "id": "test_e2e_us3_e2e_test_fakeactivityrepository",
-      "label": "_FakeActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "_fakeactivityrepository",
-      "source_file": "test/e2e/us3_e2e_test.dart",
-      "source_location": "L27"
-    },
-    {
-      "id": "test_e2e_us4_e2e_test_fakeactivityrepository",
-      "label": "_FakeActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "_fakeactivityrepository",
-      "source_file": "test/e2e/us4_e2e_test.dart",
-      "source_location": "L27"
-    },
-    {
-      "id": "test_e2e_us5_e2e_test_fakeactivityrepository",
-      "label": "_FakeActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "_fakeactivityrepository",
-      "source_file": "test/e2e/us5_e2e_test.dart",
-      "source_location": "L68"
-    },
-    {
-      "id": "test_e2e_us6_e2e_test_fakeactivityrepository",
-      "label": "_FakeActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "_fakeactivityrepository",
-      "source_file": "test/e2e/us6_e2e_test.dart",
-      "source_location": "L46"
-    },
-    {
-      "id": "test_integration_us3_activity_detail_integration_test_fakeactivityrepository",
-      "label": "_FakeActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "_fakeactivityrepository",
-      "source_file": "test/integration/us3_activity_detail_integration_test.dart",
-      "source_location": "L12"
-    },
-    {
-      "id": "test_integration_us6_add_activity_integration_test_fakeactivityrepository",
-      "label": "_FakeActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "_fakeactivityrepository",
-      "source_file": "test/integration/us6_add_activity_integration_test.dart",
-      "source_location": "L17"
-    },
-    {
-      "id": "test_widget_test_fakeactivityrepository",
-      "label": "FakeActivityRepository",
-      "_origin": "ast",
-      "community": 51,
-      "community_name": "ActivityRepository",
-      "file_type": "code",
-      "norm_label": "fakeactivityrepository",
-      "source_file": "test/widget_test.dart",
-      "source_location": "L23"
-    },
-    {
-      "id": "firebasefirestore",
-      "label": "FirebaseFirestore?",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "firebasefirestore?",
-      "source_file": null,
-      "source_location": null
-    },
-    {
-      "id": "firebasefirestore_get",
-      "label": "FirebaseFirestore get",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "firebasefirestore get",
-      "source_file": null,
-      "source_location": null
-    },
-    {
-      "id": "lib_user_repository",
-      "label": "user_repository.dart",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "user_repository.dart",
-      "source_file": "lib/user_repository.dart",
-      "source_location": null
-    },
-    {
-      "id": "lib_user_repository_db",
-      "label": "_db",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "_db",
-      "source_file": "lib/user_repository.dart",
-      "source_location": "L16"
-    },
-    {
-      "id": "lib_user_repository_fetchuser",
-      "label": "fetchUser",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "fetchuser",
-      "source_file": "lib/user_repository.dart",
-      "source_location": "L6"
-    },
-    {
-      "id": "lib_user_repository_firestore",
-      "label": "firestore",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "firestore",
-      "source_file": "lib/user_repository.dart",
-      "source_location": "L14"
-    },
-    {
-      "id": "lib_user_repository_firestoreuserrepository",
-      "label": "FirestoreUserRepository",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "firestoreuserrepository",
-      "source_file": "lib/user_repository.dart",
-      "source_location": "L11"
-    },
-    {
-      "id": "lib_user_repository_updateuser",
-      "label": "updateUser",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "updateuser",
-      "source_file": "lib/user_repository.dart",
-      "source_location": "L8"
-    },
-    {
-      "id": "lib_user_repository_userrepository",
-      "label": "UserRepository",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "userrepository",
-      "source_file": "lib/user_repository.dart",
-      "source_location": "L5"
-    },
-    {
-      "id": "package_cloud_firestore_cloud_firestore_dart",
-      "label": "package:cloud_firestore/cloud_firestore.dart",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "package:cloud_firestore/cloud_firestore.dart",
-      "source_file": null,
-      "source_location": null
-    },
-    {
-      "id": "test_e2e_us5_e2e_test_fakeuserrepository",
-      "label": "_FakeUserRepository",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "_fakeuserrepository",
-      "source_file": "test/e2e/us5_e2e_test.dart",
-      "source_location": "L52"
-    },
-    {
-      "id": "test_e2e_us6_e2e_test_fakeuserrepository",
-      "label": "_FakeUserRepository",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "_fakeuserrepository",
-      "source_file": "test/e2e/us6_e2e_test.dart",
-      "source_location": "L34"
-    },
-    {
-      "id": "test_integration_us5_profile_integration_test_fakeuserrepository",
-      "label": "FakeUserRepository",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "fakeuserrepository",
-      "source_file": "test/integration/us5_profile_integration_test.dart",
-      "source_location": "L7"
-    },
-    {
-      "id": "test_integration_us6_add_activity_integration_test_fakeuserrepository",
-      "label": "_FakeUserRepository",
-      "_origin": "ast",
-      "community": 52,
-      "community_name": "user_repository.dart",
-      "file_type": "code",
-      "norm_label": "_fakeuserrepository",
-      "source_file": "test/integration/us6_add_activity_integration_test.dart",
-      "source_location": "L48"
-    },
-    {
-      "id": "lib_cart_repository_cartrepository",
-      "label": "CartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "cartrepository",
-      "source_file": "lib/cart_repository.dart",
-      "source_location": "L84"
-    },
-    {
-      "id": "lib_cart_repository_firestorecartrepository",
-      "label": "FirestoreCartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "firestorecartrepository",
-      "source_file": "lib/cart_repository.dart",
-      "source_location": "L103"
-    },
-    {
-      "id": "test_e2e_us3_e2e_test_fakecartrepository",
-      "label": "_FakeCartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "_fakecartrepository",
-      "source_file": "test/e2e/us3_e2e_test.dart",
-      "source_location": "L39"
-    },
-    {
-      "id": "test_e2e_us4_e2e_test_fakecartrepository",
-      "label": "_FakeCartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "_fakecartrepository",
-      "source_file": "test/e2e/us4_e2e_test.dart",
-      "source_location": "L39"
-    },
-    {
-      "id": "test_e2e_us5_e2e_test_fakecartrepository",
-      "label": "_FakeCartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "_fakecartrepository",
-      "source_file": "test/e2e/us5_e2e_test.dart",
-      "source_location": "L86"
-    },
-    {
-      "id": "test_e2e_us6_e2e_test_fakecartrepository",
-      "label": "_FakeCartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "_fakecartrepository",
-      "source_file": "test/e2e/us6_e2e_test.dart",
-      "source_location": "L72"
-    },
-    {
-      "id": "test_integration_us3_activity_detail_integration_test_fakecartrepository",
-      "label": "_FakeCartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "_fakecartrepository",
-      "source_file": "test/integration/us3_activity_detail_integration_test.dart",
-      "source_location": "L24"
-    },
-    {
-      "id": "test_integration_us4_cart_integration_test_fakecartrepository",
-      "label": "_FakeCartRepository",
-      "_origin": "ast",
-      "community": 53,
-      "community_name": "CartRepository",
-      "file_type": "code",
-      "norm_label": "_fakecartrepository",
-      "source_file": "test/integration/us4_cart_integration_test.dart",
-      "source_location": "L12"
     },
     {
       "id": "icondata",
@@ -7255,7 +7403,7 @@
       "file_type": "code",
       "norm_label": "_activitiesfuture",
       "source_file": "lib/main.dart",
-      "source_location": "L342"
+      "source_location": "L374"
     },
     {
       "id": "lib_main_activity",
@@ -7266,7 +7414,7 @@
       "file_type": "code",
       "norm_label": "activity",
       "source_file": "lib/main.dart",
-      "source_location": "L567"
+      "source_location": "L599"
     },
     {
       "id": "lib_main_activityrepository",
@@ -7310,7 +7458,7 @@
       "file_type": "code",
       "norm_label": "_buildactivitiestab",
       "source_file": "lib/main.dart",
-      "source_location": "L412"
+      "source_location": "L444"
     },
     {
       "id": "lib_main_buildbody",
@@ -7321,7 +7469,7 @@
       "file_type": "code",
       "norm_label": "_buildbody",
       "source_file": "lib/main.dart",
-      "source_location": "L490"
+      "source_location": "L522"
     },
     {
       "id": "lib_main_cartreloadtoken",
@@ -7332,7 +7480,7 @@
       "file_type": "code",
       "norm_label": "_cartreloadtoken",
       "source_file": "lib/main.dart",
-      "source_location": "L340"
+      "source_location": "L372"
     },
     {
       "id": "lib_main_cartrepository",
@@ -7344,6 +7492,17 @@
       "norm_label": "cartrepository",
       "source_file": "lib/main.dart",
       "source_location": "L59"
+    },
+    {
+      "id": "lib_main_clearerror",
+      "label": "_clearError",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "main.dart",
+      "file_type": "code",
+      "norm_label": "_clearerror",
+      "source_file": "lib/main.dart",
+      "source_location": "L119"
     },
     {
       "id": "lib_main_createstate",
@@ -7365,7 +7524,7 @@
       "file_type": "code",
       "norm_label": "_currentuser",
       "source_file": "lib/main.dart",
-      "source_location": "L341"
+      "source_location": "L373"
     },
     {
       "id": "lib_main_dispose",
@@ -7420,7 +7579,7 @@
       "file_type": "code",
       "norm_label": "initstate",
       "source_file": "lib/main.dart",
-      "source_location": "L345"
+      "source_location": "L377"
     },
     {
       "id": "lib_main_isloading",
@@ -7453,7 +7612,7 @@
       "file_type": "code",
       "norm_label": "_loadactivities",
       "source_file": "lib/main.dart",
-      "source_location": "L351"
+      "source_location": "L383"
     },
     {
       "id": "lib_main_logincontroller",
@@ -7467,6 +7626,28 @@
       "source_location": "L106"
     },
     {
+      "id": "lib_main_loginpage",
+      "label": "LoginPage",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "main.dart",
+      "file_type": "code",
+      "norm_label": "loginpage",
+      "source_file": "lib/main.dart",
+      "source_location": "L83"
+    },
+    {
+      "id": "lib_main_loginpagestate",
+      "label": "_LoginPageState",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "main.dart",
+      "file_type": "code",
+      "norm_label": "_loginpagestate",
+      "source_file": "lib/main.dart",
+      "source_location": "L105"
+    },
+    {
       "id": "lib_main_main",
       "label": "main",
       "_origin": "ast",
@@ -7476,6 +7657,28 @@
       "norm_label": "main",
       "source_file": "lib/main.dart",
       "source_location": "L29"
+    },
+    {
+      "id": "lib_main_nextpage",
+      "label": "NextPage",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "main.dart",
+      "file_type": "code",
+      "norm_label": "nextpage",
+      "source_file": "lib/main.dart",
+      "source_location": "L346"
+    },
+    {
+      "id": "lib_main_nextpagestate",
+      "label": "_NextPageState",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "main.dart",
+      "file_type": "code",
+      "norm_label": "_nextpagestate",
+      "source_file": "lib/main.dart",
+      "source_location": "L370"
     },
     {
       "id": "lib_main_obscurepassword",
@@ -7497,7 +7700,7 @@
       "file_type": "code",
       "norm_label": "_onactivitytapped",
       "source_file": "lib/main.dart",
-      "source_location": "L394"
+      "source_location": "L426"
     },
     {
       "id": "lib_main_onaddactivitypressed",
@@ -7508,7 +7711,7 @@
       "file_type": "code",
       "norm_label": "_onaddactivitypressed",
       "source_file": "lib/main.dart",
-      "source_location": "L373"
+      "source_location": "L405"
     },
     {
       "id": "lib_main_onconnectpressed",
@@ -7519,7 +7722,7 @@
       "file_type": "code",
       "norm_label": "_onconnectpressed",
       "source_file": "lib/main.dart",
-      "source_location": "L119"
+      "source_location": "L127"
     },
     {
       "id": "lib_main_onlogout",
@@ -7530,7 +7733,7 @@
       "file_type": "code",
       "norm_label": "_onlogout",
       "source_file": "lib/main.dart",
-      "source_location": "L357"
+      "source_location": "L389"
     },
     {
       "id": "lib_main_ontap",
@@ -7541,7 +7744,7 @@
       "file_type": "code",
       "norm_label": "ontap",
       "source_file": "lib/main.dart",
-      "source_location": "L568"
+      "source_location": "L600"
     },
     {
       "id": "lib_main_passwordcontroller",
@@ -7563,7 +7766,7 @@
       "file_type": "code",
       "norm_label": "_selectedindex",
       "source_file": "lib/main.dart",
-      "source_location": "L339"
+      "source_location": "L371"
     },
     {
       "id": "lib_main_user",
@@ -7574,7 +7777,7 @@
       "file_type": "code",
       "norm_label": "user",
       "source_file": "lib/main.dart",
-      "source_location": "L326"
+      "source_location": "L358"
     },
     {
       "id": "lib_main_userrepository",
@@ -7665,6 +7868,28 @@
       "source_location": null
     },
     {
+      "id": "state",
+      "label": "State",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "main.dart",
+      "file_type": "code",
+      "norm_label": "state",
+      "source_file": null,
+      "source_location": null
+    },
+    {
+      "id": "statefulwidget",
+      "label": "StatefulWidget",
+      "_origin": "ast",
+      "community": 6,
+      "community_name": "main.dart",
+      "file_type": "code",
+      "norm_label": "statefulwidget",
+      "source_file": null,
+      "source_location": null
+    },
+    {
       "id": "test_integration_us6_add_activity_integration_test_main",
       "label": "main",
       "_origin": "ast",
@@ -7674,22 +7899,6 @@
       "norm_label": "main",
       "source_file": "test/integration/us6_add_activity_integration_test.dart",
       "source_location": "L82"
-    },
-    {
-      "id": "docs_us_us_01_interface_de_login",
-      "label": "US-01-Interface-de-login.md",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Index.md",
-      "file_type": "document",
-      "frontmatter": {
-        "id": "US#1",
-        "mvp": "true"
-      },
-      "node_kind": "page",
-      "norm_label": "us-01-interface-de-login.md",
-      "source_file": ".docs/US/US-01-Interface-de-login.md",
-      "source_location": "L1"
     },
     {
       "id": "docs_us_us_02_liste_des_activites",
@@ -7734,42 +7943,6 @@
       "norm_label": "index.md",
       "source_file": ".docs/US/Index.md",
       "source_location": "L1"
-    },
-    {
-      "id": "docs_us_us_01_interface_de_login_crit\u00e8res_d_acceptation",
-      "label": "Crit\u00e8res d\u2019acceptation",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Index.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "criteres d\u2019acceptation",
-      "source_file": ".docs/US/US-01-Interface-de-login.md",
-      "source_location": "L10"
-    },
-    {
-      "id": "docs_us_us_01_interface_de_login_mvp_interface_de_login",
-      "label": "[MVP] Interface de login",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Index.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "[mvp] interface de login",
-      "source_file": ".docs/US/US-01-Interface-de-login.md",
-      "source_location": "L6"
-    },
-    {
-      "id": "docs_us_us_01_interface_de_login_source",
-      "label": "Source",
-      "_origin": "ast",
-      "community": 7,
-      "community_name": "Index.md",
-      "file_type": "document",
-      "node_kind": "heading",
-      "norm_label": "source",
-      "source_file": ".docs/US/US-01-Interface-de-login.md",
-      "source_location": "L19"
     },
     {
       "id": "docs_us_us_02_liste_des_activites_crit\u00e8res_d_acceptation",
@@ -7974,7 +8147,7 @@
       "node_kind": "heading",
       "norm_label": "acces au sujet du tp \u2014 2026-11-05 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L90"
+      "source_location": "L104"
     },
     {
       "id": "docs_cahier_des_charges_ajout_d_une_activit\u00e9_us_06_ajouter_une_activite_us_6_2026_11_19_statut_livr\u00e9",
@@ -7986,7 +8159,7 @@
       "node_kind": "heading",
       "norm_label": "ajout d\u2019une activite ([[us-06-ajouter-une-activite|us#6]]) \u2014 2026-11-19 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L20"
+      "source_location": "L34"
     },
     {
       "id": "docs_cahier_des_charges_cahier_des_charges",
@@ -8010,7 +8183,7 @@
       "node_kind": "heading",
       "norm_label": "detail d\u2019une activite ([[us-03-detail-d-une-activite|us#3]]) \u2014 2026-11-19 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L41"
+      "source_location": "L55"
     },
     {
       "id": "docs_cahier_des_charges_fonctionnalit\u00e9_aaaa_mm_jj_statut_propos\u00e9_en_cours_livr\u00e9",
@@ -8034,7 +8207,7 @@
       "node_kind": "heading",
       "norm_label": "graphe de connaissances graphify \u2014 2026-11-05 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L83"
+      "source_location": "L97"
     },
     {
       "id": "docs_cahier_des_charges_guide_de_lancement_macos_2026_11_05_statut_livr\u00e9",
@@ -8046,7 +8219,7 @@
       "node_kind": "heading",
       "norm_label": "guide de lancement macos \u2014 2026-11-05 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L69"
+      "source_location": "L83"
     },
     {
       "id": "docs_cahier_des_charges_interface_de_login_us_01_interface_de_login_us_1_2026_11_05_statut_livr\u00e9",
@@ -8058,7 +8231,7 @@
       "node_kind": "heading",
       "norm_label": "interface de login ([[us-01-interface-de-login|us#1]]) \u2014 2026-11-05 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L55"
+      "source_location": "L69"
     },
     {
       "id": "docs_cahier_des_charges_int\u00e9gration_du_setup_d_agents_ia_2026_11_05_statut_livr\u00e9",
@@ -8070,7 +8243,7 @@
       "node_kind": "heading",
       "norm_label": "integration du setup d\u2019agents ia \u2014 2026-11-05 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L76"
+      "source_location": "L90"
     },
     {
       "id": "docs_cahier_des_charges_le_panier_us_04_panier_us_4_2026_11_19_statut_livr\u00e9",
@@ -8082,7 +8255,7 @@
       "node_kind": "heading",
       "norm_label": "le panier ([[us-04-panier|us#4]]) \u2014 2026-11-19 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L34"
+      "source_location": "L48"
     },
     {
       "id": "docs_cahier_des_charges_liste_des_activit\u00e9s_us_02_liste_des_activites_us_2_2026_11_05_statut_livr\u00e9",
@@ -8094,7 +8267,7 @@
       "node_kind": "heading",
       "norm_label": "liste des activites ([[us-02-liste-des-activites|us#2]]) \u2014 2026-11-05 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L48"
+      "source_location": "L62"
     },
     {
       "id": "docs_cahier_des_charges_profil_utilisateur_us_05_profil_utilisateur_us_5_2026_11_19_statut_livr\u00e9",
@@ -8106,7 +8279,19 @@
       "node_kind": "heading",
       "norm_label": "profil utilisateur ([[us-05-profil-utilisateur|us#5]]) \u2014 2026-11-19 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L27"
+      "source_location": "L41"
+    },
+    {
+      "id": "docs_cahier_des_charges_readme_de_lancement_et_compte_de_test_2026_11_19_statut_livr\u00e9",
+      "label": "README de lancement et compte de test \u2014 2026-11-19 \u2014 statut: livr\u00e9",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "Cahier des charges",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "readme de lancement et compte de test \u2014 2026-11-19 \u2014 statut: livre",
+      "source_file": ".docs/Cahier des charges.md",
+      "source_location": "L20"
     },
     {
       "id": "docs_cahier_des_charges_refonte_ui_ux_globale_2026_11_19_statut_livr\u00e9",
@@ -8117,6 +8302,18 @@
       "file_type": "document",
       "node_kind": "heading",
       "norm_label": "refonte ui/ux globale \u2014 2026-11-19 \u2014 statut: livre",
+      "source_file": ".docs/Cahier des charges.md",
+      "source_location": "L27"
+    },
+    {
+      "id": "docs_cahier_des_charges_refonte_ui_v2_design_system_ui_ux_pro_max_2026_12_17_statut_livr\u00e9",
+      "label": "Refonte UI v2 (design system ui-ux-pro-max) \u2014 2026-12-17 \u2014 statut: livr\u00e9",
+      "_origin": "ast",
+      "community": 9,
+      "community_name": "Cahier des charges",
+      "file_type": "document",
+      "node_kind": "heading",
+      "norm_label": "refonte ui v2 (design system ui-ux-pro-max) \u2014 2026-12-17 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
       "source_location": "L13"
     },
@@ -8130,7 +8327,7 @@
       "node_kind": "heading",
       "norm_label": "verification visuelle des interfaces \u2014 2026-11-05 \u2014 statut: livre",
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L62"
+      "source_location": "L76"
     },
     {
       "id": "docs_mise_en_place_des_agents_initialiser_les_outils_sur_une_machine",
@@ -10014,7 +10211,7 @@
       "confidence_score": 1.0,
       "context": "route_object",
       "source_file": "lib/main.dart",
-      "source_location": "L396",
+      "source_location": "L428",
       "weight": 1.0
     },
     {
@@ -10290,7 +10487,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L404",
+      "source_location": "L401",
       "weight": 1.0
     },
     {
@@ -10326,7 +10523,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L59",
+      "source_location": "L56",
       "weight": 1.0
     },
     {
@@ -10338,7 +10535,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L65",
+      "source_location": "L62",
       "weight": 1.0
     },
     {
@@ -10374,7 +10571,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/main.dart",
-      "source_location": "L326",
+      "source_location": "L358",
       "weight": 1.0
     },
     {
@@ -10386,31 +10583,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/main.dart",
-      "source_location": "L342",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_main",
-      "target": "lib_activity_repository_activity",
-      "relation": "references",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "variable_type",
-      "source_file": "lib/main.dart",
-      "source_location": "L567",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_main",
-      "target": "voidcallback",
-      "relation": "references",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "context": "variable_type",
-      "source_file": "lib/main.dart",
-      "source_location": "L568",
+      "source_location": "L374",
       "weight": 1.0
     },
     {
@@ -10451,6 +10624,18 @@
     },
     {
       "source": "lib_main",
+      "target": "lib_activity_repository_activity",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "variable_type",
+      "source_file": "lib/main.dart",
+      "source_location": "L599",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_main",
       "target": "lib_user_repository_userrepository",
       "relation": "references",
       "_origin": "ast",
@@ -10459,6 +10644,18 @@
       "context": "variable_type",
       "source_file": "lib/main.dart",
       "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_main",
+      "target": "voidcallback",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "context": "variable_type",
+      "source_file": "lib/main.dart",
+      "source_location": "L600",
       "weight": 1.0
     },
     {
@@ -10530,7 +10727,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L197",
+      "source_location": "L206",
       "weight": 1.0
     },
     {
@@ -10542,7 +10739,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L200",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -10638,7 +10835,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L190",
+      "source_location": "L203",
       "weight": 1.0
     },
     {
@@ -10650,7 +10847,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L192",
+      "source_location": "L205",
       "weight": 1.0
     },
     {
@@ -10746,19 +10943,19 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L12",
+      "source_location": "L19",
       "weight": 1.0
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "static_themedata_get",
+      "target": "static_final_themedata",
       "relation": "references",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L29",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -10770,7 +10967,7 @@
       "confidence_score": 1.0,
       "context": "variable_type",
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L7",
+      "source_location": "L8",
       "weight": 1.0
     },
     {
@@ -11253,7 +11450,18 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_refonte_ui_ux_globale_2026_11_19_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_acc\u00e8s_au_sujet_du_tp_2026_11_05_statut_livr\u00e9",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".docs/Cahier des charges.md",
+      "source_location": "L104",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_des_charges_cahier_des_charges",
+      "target": "docs_cahier_des_charges_refonte_ui_v2_design_system_ui_ux_pro_max_2026_12_17_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11264,7 +11472,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_ajout_d_une_activit\u00e9_us_06_ajouter_une_activite_us_6_2026_11_19_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_readme_de_lancement_et_compte_de_test_2026_11_19_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11275,7 +11483,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_profil_utilisateur_us_05_profil_utilisateur_us_5_2026_11_19_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_refonte_ui_ux_globale_2026_11_19_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11286,7 +11494,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_le_panier_us_04_panier_us_4_2026_11_19_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_ajout_d_une_activit\u00e9_us_06_ajouter_une_activite_us_6_2026_11_19_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11297,7 +11505,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_d\u00e9tail_d_une_activit\u00e9_us_03_detail_d_une_activite_us_3_2026_11_19_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_profil_utilisateur_us_05_profil_utilisateur_us_5_2026_11_19_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11308,7 +11516,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_liste_des_activit\u00e9s_us_02_liste_des_activites_us_2_2026_11_05_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_le_panier_us_04_panier_us_4_2026_11_19_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11319,7 +11527,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_interface_de_login_us_01_interface_de_login_us_1_2026_11_05_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_d\u00e9tail_d_une_activit\u00e9_us_03_detail_d_une_activite_us_3_2026_11_19_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11341,7 +11549,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_v\u00e9rification_visuelle_des_interfaces_2026_11_05_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_liste_des_activit\u00e9s_us_02_liste_des_activites_us_2_2026_11_05_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11352,7 +11560,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_guide_de_lancement_macos_2026_11_05_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_interface_de_login_us_01_interface_de_login_us_1_2026_11_05_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11363,7 +11571,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_int\u00e9gration_du_setup_d_agents_ia_2026_11_05_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_v\u00e9rification_visuelle_des_interfaces_2026_11_05_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11374,7 +11582,7 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_graphe_de_connaissances_graphify_2026_11_05_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_guide_de_lancement_macos_2026_11_05_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11385,13 +11593,24 @@
     },
     {
       "source": "docs_cahier_des_charges_cahier_des_charges",
-      "target": "docs_cahier_des_charges_acc\u00e8s_au_sujet_du_tp_2026_11_05_statut_livr\u00e9",
+      "target": "docs_cahier_des_charges_int\u00e9gration_du_setup_d_agents_ia_2026_11_05_statut_livr\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".docs/Cahier des charges.md",
       "source_location": "L90",
+      "weight": 1.0
+    },
+    {
+      "source": "docs_cahier_des_charges_cahier_des_charges",
+      "target": "docs_cahier_des_charges_graphe_de_connaissances_graphify_2026_11_05_statut_livr\u00e9",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": ".docs/Cahier des charges.md",
+      "source_location": "L97",
       "weight": 1.0
     },
     {
@@ -11968,7 +12187,7 @@
     },
     {
       "source": "readme",
-      "target": "readme_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -11978,36 +12197,124 @@
       "weight": 1.0
     },
     {
-      "source": "readme_tp_d\u00e9veloppement_mobile_miage",
-      "target": "readme_documentation",
+      "source": "readme_compte_de_test",
+      "target": "readme_parcours_conseill\u00e9",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L14",
+      "source_location": "L47",
       "weight": 1.0
     },
     {
-      "source": "readme_tp_d\u00e9veloppement_mobile_miage",
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
       "target": "readme_agents_ia",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L20",
+      "source_location": "L105",
       "weight": 1.0
     },
     {
-      "source": "readme_tp_d\u00e9veloppement_mobile_miage",
-      "target": "readme_d\u00e9marrer",
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_lancer_l_application",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L19",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_compte_de_test",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L34",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_pr\u00e9requis",
       "relation": "contains",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
       "source_location": "L5",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_tests",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L57",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_mode_sombre",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L66",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_donn\u00e9es_firestore",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L70",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_structure",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L80",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_d\u00e9pannage",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L92",
+      "weight": 1.0
+    },
+    {
+      "source": "readme_miactivit\u00e9_tp_d\u00e9veloppement_mobile_miage",
+      "target": "readme_documentation",
+      "relation": "contains",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L99",
       "weight": 1.0
     },
     {
@@ -13316,7 +13623,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L319",
+      "source_location": "L316",
       "weight": 1.0
     },
     {
@@ -13327,7 +13634,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L334",
+      "source_location": "L331",
       "weight": 1.0
     },
     {
@@ -13338,7 +13645,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L361",
+      "source_location": "L358",
       "weight": 1.0
     },
     {
@@ -13349,7 +13656,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L397",
+      "source_location": "L394",
       "weight": 1.0
     },
     {
@@ -13360,7 +13667,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L403",
+      "source_location": "L400",
       "weight": 1.0
     },
     {
@@ -13371,7 +13678,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L404",
+      "source_location": "L401",
       "weight": 1.0
     },
     {
@@ -13536,7 +13843,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L52",
+      "source_location": "L49",
       "weight": 1.0
     },
     {
@@ -13547,7 +13854,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L53",
+      "source_location": "L50",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_image_picker_service",
+      "target": "lib_image_picker_service_defaultimagepickerservice",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/image_picker_service.dart",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -13563,24 +13881,13 @@
     },
     {
       "source": "lib_image_picker_service",
-      "target": "lib_image_picker_service_defaultimagepickerservice",
-      "relation": "defines",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "lib/image_picker_service.dart",
-      "source_location": "L62",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_image_picker_service",
       "target": "lib_image_picker_service_picker",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L65",
+      "source_location": "L62",
       "weight": 1.0
     },
     {
@@ -13684,13 +13991,24 @@
     },
     {
       "source": "lib_main",
-      "target": "lib_main_onconnectpressed",
+      "target": "lib_main_clearerror",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
       "source_location": "L119",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_main",
+      "target": "lib_main_onconnectpressed",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/main.dart",
+      "source_location": "L127",
       "weight": 1.0
     },
     {
@@ -13723,7 +14041,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L314",
+      "source_location": "L346",
       "weight": 1.0
     },
     {
@@ -13734,7 +14052,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L326",
+      "source_location": "L358",
       "weight": 1.0
     },
     {
@@ -13745,7 +14063,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L338",
+      "source_location": "L370",
       "weight": 1.0
     },
     {
@@ -13756,7 +14074,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L339",
+      "source_location": "L371",
       "weight": 1.0
     },
     {
@@ -13767,7 +14085,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L340",
+      "source_location": "L372",
       "weight": 1.0
     },
     {
@@ -13778,7 +14096,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L341",
+      "source_location": "L373",
       "weight": 1.0
     },
     {
@@ -13789,7 +14107,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L342",
+      "source_location": "L374",
       "weight": 1.0
     },
     {
@@ -13800,7 +14118,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L345",
+      "source_location": "L377",
       "weight": 1.0
     },
     {
@@ -13811,7 +14129,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L351",
+      "source_location": "L383",
       "weight": 1.0
     },
     {
@@ -13822,7 +14140,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L357",
+      "source_location": "L389",
       "weight": 1.0
     },
     {
@@ -13833,7 +14151,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L373",
+      "source_location": "L405",
       "weight": 1.0
     },
     {
@@ -13844,7 +14162,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L394",
+      "source_location": "L426",
       "weight": 1.0
     },
     {
@@ -13855,7 +14173,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L412",
+      "source_location": "L444",
       "weight": 1.0
     },
     {
@@ -13877,40 +14195,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L490",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_main",
-      "target": "lib_main_activitylistitem",
-      "relation": "defines",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "lib/main.dart",
-      "source_location": "L560",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_main",
-      "target": "lib_main_activity",
-      "relation": "defines",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "lib/main.dart",
-      "source_location": "L567",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_main",
-      "target": "lib_main_ontap",
-      "relation": "defines",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "lib/main.dart",
-      "source_location": "L568",
+      "source_location": "L522",
       "weight": 1.0
     },
     {
@@ -13948,6 +14233,28 @@
     },
     {
       "source": "lib_main",
+      "target": "lib_main_activitylistitem",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/main.dart",
+      "source_location": "L592",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_main",
+      "target": "lib_main_activity",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/main.dart",
+      "source_location": "L599",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_main",
       "target": "lib_main_userrepository",
       "relation": "defines",
       "_origin": "ast",
@@ -13955,6 +14262,17 @@
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
       "source_location": "L60",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_main",
+      "target": "lib_main_ontap",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/main.dart",
+      "source_location": "L600",
       "weight": 1.0
     },
     {
@@ -14042,7 +14360,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L189",
+      "source_location": "L198",
       "weight": 1.0
     },
     {
@@ -14053,7 +14371,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L197",
+      "source_location": "L206",
       "weight": 1.0
     },
     {
@@ -14064,7 +14382,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L198",
+      "source_location": "L207",
       "weight": 1.0
     },
     {
@@ -14075,7 +14393,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L199",
+      "source_location": "L208",
       "weight": 1.0
     },
     {
@@ -14086,7 +14404,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L200",
+      "source_location": "L209",
       "weight": 1.0
     },
     {
@@ -14432,17 +14750,6 @@
     },
     {
       "source": "lib_pages_cart_page",
-      "target": "lib_pages_cart_page_cartitemcard",
-      "relation": "defines",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L182",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_pages_cart_page",
       "target": "lib_pages_cart_page_createstate",
       "relation": "defines",
       "_origin": "ast",
@@ -14454,13 +14761,24 @@
     },
     {
       "source": "lib_pages_cart_page",
+      "target": "lib_pages_cart_page_cartitemcard",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/pages/cart_page.dart",
+      "source_location": "L195",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_pages_cart_page",
       "target": "lib_pages_cart_page_item",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L190",
+      "source_location": "L203",
       "weight": 1.0
     },
     {
@@ -14471,7 +14789,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L191",
+      "source_location": "L204",
       "weight": 1.0
     },
     {
@@ -14482,7 +14800,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L192",
+      "source_location": "L205",
       "weight": 1.0
     },
     {
@@ -14872,7 +15190,7 @@
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_appspacing",
+      "target": "lib_theme_app_theme_orange",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14883,7 +15201,7 @@
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_xs",
+      "target": "lib_theme_app_theme_slate50",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14894,7 +15212,7 @@
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_sm",
+      "target": "lib_theme_app_theme_slate200",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14905,7 +15223,7 @@
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_md",
+      "target": "lib_theme_app_theme_slate600",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14916,7 +15234,7 @@
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_lg",
+      "target": "lib_theme_app_theme_slate900",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14927,18 +15245,18 @@
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_xl",
+      "target": "lib_theme_app_theme_appspacing",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L16",
+      "source_location": "L18",
       "weight": 1.0
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_appradius",
+      "target": "lib_theme_app_theme_xs",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14949,7 +15267,51 @@
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_kcontentmaxwidth",
+      "target": "lib_theme_app_theme_sm",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L20",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_theme_app_theme",
+      "target": "lib_theme_app_theme_md",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L21",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_theme_app_theme",
+      "target": "lib_theme_app_theme_lg",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L22",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_theme_app_theme",
+      "target": "lib_theme_app_theme_xl",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L23",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_theme_app_theme",
+      "target": "lib_theme_app_theme_appradius",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
@@ -14960,13 +15322,35 @@
     },
     {
       "source": "lib_theme_app_theme",
+      "target": "lib_theme_app_theme_appshadow",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L33",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_theme_app_theme",
+      "target": "lib_theme_app_theme_kcontentmaxwidth",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L42",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_theme_app_theme",
       "target": "lib_theme_app_theme_apptheme",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L28",
+      "source_location": "L44",
       "weight": 1.0
     },
     {
@@ -14977,7 +15361,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L29",
+      "source_location": "L45",
       "weight": 1.0
     },
     {
@@ -14988,7 +15372,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L30",
+      "source_location": "L46",
       "weight": 1.0
     },
     {
@@ -14999,7 +15383,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L32",
+      "source_location": "L48",
       "weight": 1.0
     },
     {
@@ -15010,29 +15394,29 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/theme/app_theme.dart",
-      "source_location": "L6",
-      "weight": 1.0
-    },
-    {
-      "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_indigo",
-      "relation": "defines",
-      "_origin": "ast",
-      "confidence": "EXTRACTED",
-      "confidence_score": 1.0,
-      "source_file": "lib/theme/app_theme.dart",
       "source_location": "L7",
       "weight": 1.0
     },
     {
       "source": "lib_theme_app_theme",
-      "target": "lib_theme_app_theme_orange",
+      "target": "lib_theme_app_theme_navy",
       "relation": "defines",
       "_origin": "ast",
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/theme/app_theme.dart",
       "source_location": "L8",
+      "weight": 1.0
+    },
+    {
+      "source": "lib_theme_app_theme",
+      "target": "lib_theme_app_theme_blue",
+      "relation": "defines",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "lib/theme/app_theme.dart",
+      "source_location": "L9",
       "weight": 1.0
     },
     {
@@ -15120,7 +15504,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/widgets/activity_image.dart",
-      "source_location": "L20",
+      "source_location": "L17",
       "weight": 1.0
     },
     {
@@ -15131,7 +15515,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/widgets/activity_image.dart",
-      "source_location": "L30",
+      "source_location": "L27",
       "weight": 1.0
     },
     {
@@ -16902,7 +17286,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L397",
+      "source_location": "L394",
       "weight": 1.0
     },
     {
@@ -16913,7 +17297,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_classifier.dart",
-      "source_location": "L334",
+      "source_location": "L331",
       "weight": 1.0
     },
     {
@@ -16924,7 +17308,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/image_picker_service.dart",
-      "source_location": "L62",
+      "source_location": "L59",
       "weight": 1.0
     },
     {
@@ -18739,7 +19123,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L560",
+      "source_location": "L592",
       "weight": 1.0
     },
     {
@@ -18783,7 +19167,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L314",
+      "source_location": "L346",
       "weight": 1.0
     },
     {
@@ -18794,7 +19178,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L338",
+      "source_location": "L370",
       "weight": 1.0
     },
     {
@@ -18827,7 +19211,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/activity_detail_page.dart",
-      "source_location": "L189",
+      "source_location": "L198",
       "weight": 1.0
     },
     {
@@ -18860,7 +19244,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/pages/cart_page.dart",
-      "source_location": "L182",
+      "source_location": "L195",
       "weight": 1.0
     },
     {
@@ -19355,7 +19739,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": ".docs/Cahier des charges.md",
-      "source_location": "L73",
+      "source_location": "L87",
       "weight": 1.0
     },
     {
@@ -19476,7 +19860,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "lib/main.dart",
-      "source_location": "L338",
+      "source_location": "L370",
       "weight": 1.0
     },
     {
@@ -19531,7 +19915,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L16",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -19542,7 +19926,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L16",
+      "source_location": "L101",
       "weight": 1.0
     },
     {
@@ -19553,7 +19937,7 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L22",
+      "source_location": "L107",
       "weight": 1.0
     },
     {
@@ -19564,7 +19948,18 @@
       "confidence": "EXTRACTED",
       "confidence_score": 1.0,
       "source_file": "README.md",
-      "source_location": "L22",
+      "source_location": "L107",
+      "weight": 1.0
+    },
+    {
+      "source": "readme",
+      "target": "docs_lancer_l_application_macos",
+      "relation": "references",
+      "_origin": "ast",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "README.md",
+      "source_location": "L15",
       "weight": 1.0
     },
     {
@@ -19737,5 +20132,5 @@
     }
   ],
   "hyperedges": [],
-  "built_at_commit": "7fc70ff6a2ee14e8a2c5d8b9da8741ad7756ff45"
+  "built_at_commit": "f41811873b09dd9cf6350146be0351c23f378e07"
 }

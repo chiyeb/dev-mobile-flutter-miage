@@ -10,6 +10,13 @@ Une section par fonctionnalité ou changement, ajouté ou proposé.
 - **Hors périmètre** :
 -->
 
+## Refonte UI v2 (design system ui-ux-pro-max) — 2026-12-17 — statut: livré
+
+- **Besoin** : refaire toute l’interface à partir du design system généré par le skill ui-ux-pro-max (« leisure activity booking »), sans changer le comportement de [[US-01-Interface-de-login|US#1]] à [[US-06-Ajouter-une-activite|US#6]].
+- **Règles métier** : style minimal « Swiss » ; primaire navy `#1E3A8A` (confiance), secondaire bleu `#3B82F6`, CTA orange `#C2410C` (au lieu de `#EA580C` proposé, pour garder un contraste ≥ 4,5:1 avec du texte blanc), neutres slate ; titres d’app alignés à gauche ; en-têtes dégradés navy→bleu sur login et profil ; prix en pastille orange dans la liste ; infos du détail regroupées dans une carte ; total du panier dans une carte surélevée avec nombre d’activités ; survol des champs quasi neutre pour ne pas confondre champ éditable et lecture seule.
+- **Critères d’acceptation** : clés, libellés et types de widgets utilisés par les tests inchangés ; 51 tests verts ; `flutter analyze` sans erreur ; vérification visuelle Chrome à 375 px (login, liste, détail, panier, profil, ajout d’activité).
+- **Hors périmètre** : polices personnalisées (pas de nouvelle dépendance), cartes image pleine largeur (incompatibles avec les tests US#2 qui attendent 3 activités visibles), animations, mode sombre revérifié visuellement.
+
 ## README de lancement et compte de test — 2026-11-19 — statut: livré
 
 - **Besoin** : permettre à n’importe qui de lancer l’application et de la tester sans accès à la console Firebase.

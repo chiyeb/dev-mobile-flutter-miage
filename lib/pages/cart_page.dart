@@ -147,20 +147,33 @@ class _CartPageState extends State<CartPage> {
             Container(
               key: const Key('cart_total_section'),
               width: double.infinity,
+              margin: const EdgeInsets.all(AppSpacing.md),
               decoration: BoxDecoration(
                 color: colorScheme.surfaceContainerLowest,
-                border: Border(
-                  top: BorderSide(color: colorScheme.outlineVariant),
-                ),
+                borderRadius: BorderRadius.circular(AppRadius.md),
+                border: Border.all(color: colorScheme.outlineVariant),
+                boxShadow: appShadow(colorScheme),
               ),
               padding: const EdgeInsets.symmetric(
                 horizontal: AppSpacing.lg,
-                vertical: AppSpacing.md,
+                vertical: AppSpacing.md + 4,
               ),
               child: Row(
                 mainAxisAlignment: MainAxisAlignment.spaceBetween,
                 children: [
-                  Text('Total général', style: theme.textTheme.titleMedium),
+                  Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text('Total général', style: theme.textTheme.titleMedium),
+                      Text(
+                        '${_items.length} activité${_items.length > 1 ? 's' : ''}',
+                        style: theme.textTheme.bodySmall?.copyWith(
+                          color: colorScheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ],
+                  ),
                   Text(
                     totalFormatted,
                     key: const Key('cart_total'),
@@ -205,8 +218,8 @@ class _CartItemCard extends StatelessWidget {
             ClipRRect(
               borderRadius: BorderRadius.circular(AppRadius.sm),
               child: SizedBox(
-                width: 84,
-                height: 84,
+                width: 72,
+                height: 72,
                 child: ActivityImage(imageUrl: item.imageUrl),
               ),
             ),
@@ -247,7 +260,7 @@ class _CartItemCard extends StatelessWidget {
                   Text(
                     item.formattedPrice,
                     style: theme.textTheme.titleSmall?.copyWith(
-                      color: colorScheme.primary,
+                      color: colorScheme.tertiary,
                       fontWeight: FontWeight.w800,
                     ),
                   ),
